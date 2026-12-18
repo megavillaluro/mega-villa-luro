@@ -467,7 +467,7 @@ function lastUpdate(){if(YEAR!==2026)return 'Archivo histórico · temporada '+Y
   const gl={}; ORDER.forEach(t=>Object.values(S[t].ros).forEach(r=>r.forEach(p=>{gl[p[0]]=(gl[p[0]]||0)+p[2];})));
   const top=Object.entries(gl).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0],'es')).slice(0,15);
   let pos=0,prev=null; const tt=top.map((p,i)=>{if(p[1]!==prev){pos=i+1;prev=p[1];} return '<tr><td class="rank-num">'+pos+'</td><td>'+esc(p[0])+'</td><td class="c rank-goles">'+p[1]+'</td></tr>';}).join('\n');
-  const cal=['rojo','blanco','negro','violeta','verde','infantiles','adultas'].map(t=>{
+  const cal=['rojo','blanco','negro','violeta','verde','infantiles','adultas'].filter(t=>S[t].ms.length>0).map(t=>{
     const ms=S[t].ms, li=ms.reduce((a,m)=>m.iso>a?m.iso:a,''), lm=ms.filter(m=>m.iso===li), c=r=>lm.filter(m=>m.res===r).length;
     const cnt={}; lm.forEach(m=>{cnt[m.liga]=(cnt[m.liga]||0)+1;}); const liga=Object.entries(cnt).sort((a,b)=>b[1]-a[1])[0][0];
     const nm=S[t].cfg.title.replace('Mega Villa Luro ','').replace('Mega ','');
