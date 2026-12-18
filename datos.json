@@ -6181,6 +6181,15 @@
     3,
     1,
     "G"
+   ],
+   [
+    "2026-12-04",
+    "LAFA",
+    "Sólido FC",
+    "Adultas",
+    2,
+    6,
+    "P"
    ]
   ],
   "infantiles": [
@@ -9145,11 +9154,6 @@
    ],
    "FF 2016/2017": [
     [
-     "Gelsomino, Gregorio",
-     1,
-     100
-    ],
-    [
      "Grillo, Clementina",
      23,
      31
@@ -9528,27 +9532,27 @@
    "Adultas": [
     [
      "Retamozo, Evelyn",
-     20,
+     21,
      18
     ],
     [
      "Ishihara, Jimena",
-     20,
-     11
+     21,
+     12
     ],
     [
      "Conditi, Cecilia",
-     21,
+     22,
      9
     ],
     [
      "Carenas, Vanesa",
-     19,
+     20,
      4
     ],
     [
      "Pomar, Jeanette",
-     16,
+     17,
      3
     ],
     [
@@ -9558,12 +9562,12 @@
     ],
     [
      "Devicenzi, Analía",
-     20,
+     21,
      1
     ],
     [
      "Curi, Valentina",
-     11,
+     12,
      1
     ],
     [
@@ -9573,7 +9577,7 @@
     ],
     [
      "Apasa, Agustina",
-     19,
+     20,
      0
     ],
     [
@@ -9929,5 +9933,6 @@
     ]
    ]
   }
- }
+ },
+ "actualizado_en": "2026-12-18T14:23:25+00:00"
 }
