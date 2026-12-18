@@ -250,29 +250,20 @@ tbody tr:hover td{background:var(--bg3)}
 .offline-legend span{display:inline-flex;align-items:center;gap:4px;white-space:nowrap}
 .offline-legend i{display:inline-block;width:9px;height:9px;border-radius:2px}
 .season-picker{display:flex;align-items:center;gap:8px;white-space:nowrap;font-size:13px;font-weight:700;color:var(--tx);padding:6px 8px}.season-picker select{font:inherit;border:1px solid var(--bd);border-radius:9px;padding:8px 10px;background:var(--bg2);color:var(--tx);cursor:pointer;max-width:105px}@media(max-width:700px){.season-picker{font-size:11px;gap:4px;padding:3px}.season-picker select{padding:6px 4px}}
+.nav-search{border:1px solid var(--bd);border-radius:11px;padding:9px 13px;background:var(--bg2);color:var(--tx);font-weight:700;cursor:pointer;white-space:nowrap}.nav-logo{cursor:pointer}.home-team-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:12px;margin:18px 0 25px}.home-team-btn{display:flex;align-items:center;gap:12px;text-align:left;border:1px solid var(--bd);border-radius:15px;padding:16px;background:var(--bg2);color:var(--tx);font-weight:800;font-size:15px;cursor:pointer;box-shadow:0 2px 8px #00000009}.home-team-btn:hover{transform:translateY(-2px);border-color:var(--mu)}.home-team-btn i{height:24px;width:7px;border-radius:8px;flex-shrink:0}.home-back{display:block;margin:12px 0 20px;padding:9px 15px;border:1px solid var(--bd);background:var(--bg2);color:var(--tx);border-radius:9px;cursor:pointer;font-weight:700}.history-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:15px}.history-card{border:1px solid var(--bd);border-radius:12px;padding:15px;background:var(--bg2)}.history-card h3{margin:0 0 9px}.history-card p{margin:5px 0}.nav{gap:12px}@media(max-width:650px){.nav-logo-text{font-size:13px}.nav-search{font-size:12px;padding:7px}.home-team-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.home-team-btn{padding:12px;font-size:13px}}
 </style>
 </head>
 <body>
 
 <nav class="nav">
-  <div class="nav-logo">
+  <div class="nav-logo" onclick="showPg('inicio')" role="button" tabindex="0" onkeydown="if(event.key==='Enter')showPg('inicio')">
     <div class="logo-mark" role="img" aria-label="Escudo de Mega Villa Luro"></div>
     <div class="logo-text">
       <div class="nav-logo-text">Mega Villa Luro</div>
       <div class="nav-logo-sub" id="nav-season">Temporada 2026</div>
     </div>
   </div>
-  <div class="tabs">
-    <button class="ntab" id="tab-buscar" onclick="showPg('buscar')">🔎 Jugadores</button>
-      <button class="ntab on" id="tab-inicio" onclick="showPg('inicio')">Inicio</button>
-    <button class="ntab" id="tab-infantiles" onclick="showPg('infantiles')">Infantiles</button>
-    <button class="ntab" id="tab-blanco" onclick="showPg('blanco')">Blanco</button>
-    <button class="ntab" id="tab-negro" onclick="showPg('negro')">Negro</button>
-    <button class="ntab" id="tab-rojo" onclick="showPg('rojo')">Rojo</button>
-    <button class="ntab" id="tab-violeta" onclick="showPg('violeta')">Violeta</button>
-    <button class="ntab" id="tab-verde" onclick="showPg('verde')">Verde</button>
-    <button class="ntab" id="tab-adultas" onclick="showPg('adultas')">Adultas</button>
-  </div>
+  <button class="nav-search" id="tab-buscar" onclick="showPg('buscar')" aria-label="Buscar jugadores de todas las temporadas">🔎 Jugadores</button>
   <label class="season-picker" for="season-select">Temporada <select id="season-select" aria-label="Seleccionar temporada" onchange="changeSeason(this.value)"><option>2026</option><option>2025</option><option>2024</option><option>2023</option><option>2022</option></select></label>
   <div class="theme-toggle" id="theme-toggle" onclick="toggleTheme()" title="Cambiar tema" role="button" aria-label="Cambiar tema claro u oscuro">
     <span class="toggle-icon" id="toggle-icon">🌙</span>
@@ -483,7 +474,30 @@ function lastUpdate(){if(YEAR!==2026)return 'Archivo histórico · temporada '+Y
 
   // Buscador global: agrupa todas las apariciones y goles por nombre, equipo y categoría.
   const normName=v=>String(v).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/\s+/g,' ').trim();
-  let playerIndex=[],selectedPlayer='';
+  let playerIndex=[],selectedPlayer='',allPlayerIndex=[],historyLoaded=false;
+  const canonicalName=name=>{const a=String(name).split(',');const n=a.length===2?a[1]+' '+a[0]:name;return normName(n).split(/\s+/).filter(Boolean).sort().join(' ');};
+  async function loadHistoricalPlayers(){
+    const seasons=await Promise.allSettled([2022,2023,2024,2025,2026].map(async year=>{
+      if(year===YEAR)return {year,data:BASE};
+      const url=year===2026?'./datos.json':'./datos_'+year+'.json';
+      const res=await fetch(url+'?v='+Date.now(),{cache:'no-store'});if(!res.ok)throw Error('No se pudo cargar '+year);return {year,data:await res.json()};
+    }));
+    const map=new Map();
+    for(const result of seasons){if(result.status!=='fulfilled'){console.warn(result.reason);continue;}
+      const {year,data}=result.value;
+      for(const [team,categories] of Object.entries(data.roster||{})){
+        for(const [cat,players] of Object.entries(categories||{}))for(const row of players){
+          const [name,pj,goles]=row;const key=canonicalName(name);if(!key)continue;
+          if(!map.has(key))map.set(key,{name,entries:[],history:[],pj:0,goles:0});
+          const v=map.get(key);v.history.push({year,team,cat,pj,goles});v.pj+=pj;v.goles+=goles;
+        }
+      }
+    }
+    allPlayerIndex=[...map.values()].sort((a,b)=>a.name.localeCompare(b.name,'es'));
+    historyLoaded=true;
+    const inp=document.getElementById('player-search');if(inp)filterPlayers();
+  }
+
   function rebuildPlayerIndex(S){
     const names=new Map();
     ORDER.forEach(t=>Object.entries(S[t].ros).forEach(([cat,players])=>players.forEach(p=>{
@@ -494,7 +508,7 @@ function lastUpdate(){if(YEAR!==2026)return 'Archivo histórico · temporada '+Y
     playerIndex=[...names.values()].sort((a,b)=>a.name.localeCompare(b.name,'es'));
   }
   function searchPage(){
-    return `<div class="pg" id="pg-buscar"><div class="phdr"><div class="phdr-logo" style="background-color:var(--pitch)"></div><div><div class="phdr-ttl">Buscar jugadores</div><div class="phdr-sub">Estadísticas individuales · Temporada 2026 · Todos los equipos</div></div></div>
+    return `<div class="pg" id="pg-buscar"><div class="phdr"><div class="phdr-logo" style="background-color:var(--pitch)"></div><div><div class="phdr-ttl">Buscar jugadores</div><div class="phdr-sub">Estadísticas individuales · Temporadas 2022–2026 · Todos los equipos</div></div></div>
     <div class="search-panel"><label for="player-search" class="stt" style="display:block">Nombre o apellido</label>
     <input id="player-search" class="search-input" type="search" placeholder="Ej.: Chaves, Augusto" autocomplete="off" oninput="filterPlayers()" aria-controls="player-results">
     <div class="search-note" id="player-count" aria-live="polite"></div><div id="player-results" class="search-results"></div></div>
@@ -502,18 +516,24 @@ function lastUpdate(){if(YEAR!==2026)return 'Archivo histórico · temporada '+Y
   }
   function filterPlayers(){
     const inp=document.getElementById('player-search');if(!inp)return;
-    const q=normName(inp.value), matches=q?playerIndex.filter(p=>normName(p.name).includes(q)):[];
+    const q=normName(inp.value), tokens=q.split(/\s+/).filter(Boolean), source=historyLoaded?allPlayerIndex:playerIndex, matches=q?source.filter(p=>{const n=canonicalName(p.name);return normName(p.name).includes(q)||tokens.every(w=>n.includes(w));}):[];
     document.getElementById('player-count').textContent=q?(matches.length+' coincidencia'+(matches.length===1?'':'s')+(matches.length>80?' · Mostrando las primeras 80':'')):'Escribí un nombre o apellido para buscar.';
     const box=document.getElementById('player-results');box.replaceChildren();
     matches.slice(0,80).forEach(p=>{
       const b=document.createElement('button');b.type='button';b.className='player-choice'+(selectedPlayer===normName(p.name)?' selected':'');
       const n=document.createElement('span');n.textContent=p.name;
-      const meta=document.createElement('small');meta.textContent=p.goles+' goles';b.append(n,meta);
+      const meta=document.createElement('small');meta.textContent=p.goles+' goles · '+p.pj+' partidos';b.append(n,meta);
       b.addEventListener('click',()=>{selectedPlayer=normName(p.name);showPlayer(p);filterPlayers();});box.appendChild(b);
     });
     if(q&&!matches.length)document.getElementById('player-profile').innerHTML='<div class="card cb">No se encontraron jugadores con ese nombre.</div>';
   }
   function showPlayer(p){
+    if(p.history){
+      const byYear=new Map();for(const e of p.history){const v=byYear.get(e.year)||{pj:0,goles:0,entries:[]};v.pj+=e.pj;v.goles+=e.goles;v.entries.push(e);byYear.set(e.year,v);}
+      const cards=[...byYear.entries()].sort((a,b)=>b[0]-a[0]).map(([year,v])=>`<div class="history-card"><h3>Temporada ${year}</h3><p><b>${v.pj}</b> partidos · <b>${v.goles}</b> goles</p>${v.entries.map(e=>`<p>${esc((BASE.teams[e.team]||{}).title||e.team)} · ${esc(e.cat)}: ${e.pj} PJ, ${e.goles} goles</p>`).join('')}<button class="home-back" onclick="changeSeason('${year}')">Ver temporada ${year}</button></div>`).join('');
+      document.getElementById('player-profile').innerHTML=`<div class="stt">${esc(p.name)} · Historial 2022–2026</div><div class="cat-kpis"><div class="cat-kpi"><div class="kl">Partidos totales</div><div class="kv">${p.pj}</div></div><div class="cat-kpi"><div class="kl">Goles totales</div><div class="kv">${p.goles}</div></div><div class="cat-kpi"><div class="kl">Temporadas</div><div class="kv">${byYear.size}</div></div></div><div class="history-grid">${cards}</div>`;return;
+    }
+
     const byTeam=new Map();p.entries.forEach(e=>{
       const v=byTeam.get(e.team)||{pj:0,goles:0};v.pj+=e.pj;v.goles+=e.goles;byTeam.set(e.team,v);
     });
@@ -560,7 +580,12 @@ function renderAll(){
   
   const S=buildState(); window.__S=S;
   rebuildPlayerIndex(S);
+    const available=ORDER.filter(t=>S[t].ms.length>0||Object.values(S[t].ros).some(v=>v.length>0));
+    const cards='<section class="sec"><div class="stt">Elegí una tira · Temporada '+YEAR+'</div><div class="home-team-grid">'+available.map(t=>'<button class="home-team-btn" onclick="showPg(\''+t+'\')"><i style="background:'+S[t].cfg.color+'"></i>'+esc(S[t].cfg.title.replace('Mega Villa Luro ','').replace('Mega ',''))+'</button>').join('')+'</div></section>';
     document.getElementById('app').innerHTML=inicioPage(S)+searchPage()+ORDER.map(t=>teamPage(S,t)).join('');
+    const inicio=document.getElementById('pg-inicio');inicio.insertAdjacentHTML('afterbegin',cards);
+    ORDER.forEach(t=>{const pg=document.getElementById('pg-'+t);if(pg)pg.insertAdjacentHTML('afterbegin','<button class="home-back" onclick="showPg(\'inicio\')">← Volver al inicio</button>');});
+
   Object.keys(cur.sub).forEach(t=>{
     const k=cur.sub[t]; if(k==='general') return;
     const pg=document.getElementById('pg-'+t); const el=document.getElementById(t+'-'+k); if(!pg||!el) return;
@@ -568,7 +593,7 @@ function renderAll(){
     pg.querySelectorAll('.sub-content').forEach(c=>c.style.display='none'); el.style.display='block';
   });
   showPg(document.getElementById('pg-'+cur.page)?cur.page:'inicio',false);
-    if(selectedPlayer){const p=playerIndex.find(p=>normName(p.name)===selectedPlayer);if(p)showPlayer(p);}
+    if(selectedPlayer){const p=(historyLoaded?allPlayerIndex:playerIndex).find(p=>normName(p.name)===selectedPlayer);if(p)showPlayer(p);}
   document.getElementById('mcount').textContent=manual.length;
 }
 function cv(n){return getComputedStyle(document.documentElement).getPropertyValue(n).trim();}
@@ -719,6 +744,7 @@ window.addEventListener('DOMContentLoaded',async()=>{
   document.getElementById('season-select').value=String(YEAR);document.getElementById('nav-season').textContent='Temporada '+YEAR;
   if(YEAR!==2026) BASE.actualizado_en=null;
   renderAll();
+  loadHistoricalPlayers().catch(console.error);
   countUp(document.getElementById('pg-inicio'));
   if(!storageOK) toast('Este navegador no permite guardar datos: los resultados cargados se perderán al cerrar');
 });
