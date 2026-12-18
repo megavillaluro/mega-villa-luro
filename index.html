@@ -249,6 +249,7 @@ tbody tr:hover td{background:var(--bg3)}
 .offline-legend{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;font-size:11px;color:var(--mu);line-height:1.4}
 .offline-legend span{display:inline-flex;align-items:center;gap:4px;white-space:nowrap}
 .offline-legend i{display:inline-block;width:9px;height:9px;border-radius:2px}
+.season-picker{display:flex;align-items:center;gap:8px;white-space:nowrap;font-size:13px;font-weight:700;color:var(--tx);padding:6px 8px}.season-picker select{font:inherit;border:1px solid var(--bd);border-radius:9px;padding:8px 10px;background:var(--bg2);color:var(--tx);cursor:pointer;max-width:105px}@media(max-width:700px){.season-picker{font-size:11px;gap:4px;padding:3px}.season-picker select{padding:6px 4px}}
 </style>
 </head>
 <body>
@@ -258,7 +259,7 @@ tbody tr:hover td{background:var(--bg3)}
     <div class="logo-mark" role="img" aria-label="Escudo de Mega Villa Luro"></div>
     <div class="logo-text">
       <div class="nav-logo-text">Mega Villa Luro</div>
-      <div class="nav-logo-sub">Temporada 2026</div>
+      <div class="nav-logo-sub" id="nav-season">Temporada 2026</div>
     </div>
   </div>
   <div class="tabs">
@@ -272,6 +273,7 @@ tbody tr:hover td{background:var(--bg3)}
     <button class="ntab" id="tab-verde" onclick="showPg('verde')">Verde</button>
     <button class="ntab" id="tab-adultas" onclick="showPg('adultas')">Adultas</button>
   </div>
+  <label class="season-picker" for="season-select">Temporada <select id="season-select" aria-label="Seleccionar temporada" onchange="changeSeason(this.value)"><option>2026</option><option>2025</option><option>2024</option><option>2023</option><option>2022</option></select></label>
   <div class="theme-toggle" id="theme-toggle" onclick="toggleTheme()" title="Cambiar tema" role="button" aria-label="Cambiar tema claro u oscuro">
     <span class="toggle-icon" id="toggle-icon">🌙</span>
   </div>
@@ -330,7 +332,9 @@ tbody tr:hover td{background:var(--bg3)}
 <script>
 let BASE=null;
   const ORDER=['infantiles','blanco','negro','rojo','violeta','verde','adultas'];
-const KEY='mvl-manual-v1';
+const YEAR=(()=>{const n=Number(new URLSearchParams(location.search).get('temporada'));return n>=2022&&n<=2026?n:2026})();
+const KEY='mvl-manual-v1-'+YEAR;
+function changeSeason(y){const u=new URL(location.href);u.searchParams.set('temporada',y);location.href=u.href;}
 const DIAS=['lunes','martes','miércoles','jueves','viernes','sábado','domingo'];
 let storageOK=true, manual=[];
 try{ manual=JSON.parse(localStorage.getItem(KEY)||'[]'); if(!Array.isArray(manual)) manual=[]; }catch(e){ storageOK=false; manual=[]; }
@@ -452,7 +456,7 @@ function teamPage(S,t){
   return h+'</div>';
 }
 
-function lastUpdate(){if(!BASE.actualizado_en)return 'pendiente de sincronización';return new Date(BASE.actualizado_en).toLocaleString('es-AR',{timeZone:'America/Argentina/Buenos_Aires',day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit',hour12:false})+' (Argentina)';}
+function lastUpdate(){if(YEAR!==2026)return 'Archivo histórico · temporada '+YEAR;if(!BASE.actualizado_en)return 'pendiente de sincronización';return new Date(BASE.actualizado_en).toLocaleString('es-AR',{timeZone:'America/Argentina/Buenos_Aires',day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit',hour12:false})+' (Argentina)';}
   function inicioPage(S){
   const all=[].concat(...ORDER.map(t=>S[t].ms)), s=stats(all);
   const last=all.reduce((a,m)=>m.iso>a?m.iso:a,'');
@@ -469,7 +473,7 @@ function lastUpdate(){if(!BASE.actualizado_en)return 'pendiente de sincronizaci�
     const nm=S[t].cfg.title.replace('Mega Villa Luro ','').replace('Mega ','');
     return '<div class="cal-item"><span class="cal-date">'+ddmm(li)+'</span><span class="cal-team">'+nm+' · '+c('G')+'G '+c('E')+'E '+c('P')+'P</span><span class="cal-liga">'+esc(liga)+'</span><span class="cal-status st-jugado">Jugado</span></div>';}).join('\n');
   const pct=x=>s.pj?(x/s.pj*100).toFixed(1):"0.0";
-  return '<div class="pg" id="pg-inicio"><div class="phdr"><div class="phdr-logo" role="img" aria-label="Escudo de Mega Villa Luro" style="background-color:var(--pitch)"></div><div><div class="phdr-ttl">Mega Villa Luro · Temporada 2026</div><div class="phdr-sub">Resumen general · Última actualización: ' +lastUpdate()+'</div></div><div class="phdr-badges"><span class="badge badge-g">'+names.size+' jugadores con partidos</span><span class="badge badge-n">7 equipos</span></div></div>'+
+  return '<div class="pg" id="pg-inicio"><div class="phdr"><div class="phdr-logo" role="img" aria-label="Escudo de Mega Villa Luro" style="background-color:var(--pitch)"></div><div><div class="phdr-ttl">Mega Villa Luro · Temporada 2026</div><div class="phdr-sub">Resumen general · Última actualización: \' +lastUpdate()+\'</div></div><div class="phdr-badges"><span class="badge badge-g">'+names.size+' jugadores con partidos</span><span class="badge badge-n">7 equipos</span></div></div>'+
   '<div class="sec"><div class="stt">Indicadores generales</div><div class="kpis kpis-6"><div class="kpi"><div class="kl">Partidos</div><div class="kv">'+s.pj+'</div><div class="ks">Todos los equipos</div></div><div class="kpi green"><div class="kl">Victorias</div><div class="kv">'+s.g+'</div><div class="ks">'+pct(s.g)+'%</div></div><div class="kpi amber"><div class="kl">Empates</div><div class="kv">'+s.e+'</div><div class="ks">'+pct(s.e)+'%</div></div><div class="kpi red"><div class="kl">Derrotas</div><div class="kv">'+s.p+'</div><div class="ks">'+pct(s.p)+'%</div></div><div class="kpi"><div class="kl">GF</div><div class="kv">'+s.gf+'</div><div class="ks">Goles a favor</div></div><div class="kpi"><div class="kl">GC</div><div class="kv">'+s.gc+'</div><div class="ks">Goles en contra</div></div></div></div>'+
   '<div class="g3"><div class="sec"><div class="stt">Rendimiento por equipo</div><div class="card"><div class="tw"><table class="summary-table"><thead><tr><th>Equipo</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>%V</th></tr></thead><tbody>\n'+trs+'\n</tbody></table></div><div class="tfoot">'+s.pj+' partidos · temporada 2026</div></div></div>'+
   '<div class="sec"><div class="stt">Top goleadores</div><div class="card"><div class="tw"><table><thead><tr><th>#</th><th>Jugador</th><th class="c">⚽</th></tr></thead><tbody>\n'+tt+'\n</tbody></table></div><div class="tfoot">Todos los equipos · temporada 2026</div></div></div></div>'+
@@ -707,11 +711,13 @@ function importManual(inp){
 }
 
 window.addEventListener('DOMContentLoaded',async()=>{
-    try {const response=await fetch('./datos.json?v='+Date.now(),{cache:'no-store'});if(!response.ok)throw Error('HTTP '+response.status);BASE=await response.json();if(!BASE.matches||!BASE.roster||!BASE.teams)throw Error('Datos incompletos');}
+    try {const response=await fetch((YEAR===2026?'./datos.json':'./datos_'+YEAR+'.json')+'?v='+Date.now(),{cache:'no-store'});if(!response.ok)throw Error('HTTP '+response.status);BASE=await response.json();if(!BASE.matches||!BASE.roster||!BASE.teams)throw Error('Datos incompletos');}
     catch(error){document.getElementById('app').innerHTML='<div style="padding:32px">No se pudieron cargar las estadísticas. Intentá actualizar la página más tarde.</div>';console.error(error);return;}
 
   let saved='light'; try{saved=localStorage.getItem('mvl-theme')||'light';}catch(e){}
   if(saved==='dark'){document.documentElement.setAttribute('data-theme','dark');$('toggle-icon').textContent='☀️';}
+  document.getElementById('season-select').value=String(YEAR);document.getElementById('nav-season').textContent='Temporada '+YEAR;
+  if(YEAR!==2026) BASE.actualizado_en=null;
   renderAll();
   countUp(document.getElementById('pg-inicio'));
   if(!storageOK) toast('Este navegador no permite guardar datos: los resultados cargados se perderán al cerrar');
