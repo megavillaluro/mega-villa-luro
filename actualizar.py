@@ -63,5 +63,6 @@ def main():
    text=raw.decode('utf-8-sig')
   if text.lstrip().lower().startswith(('<!doctype html','<html')):raise ValueError('Google devolvió HTML, no CSV. Revisar permisos.')
  path=ROOT/'datos.json';old=json.loads(path.read_text(encoding='utf8'));new=build(text,old)
+ new['actualizado_en']=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds')
  path.write_text(json.dumps(new,ensure_ascii=False,indent=1)+'\n',encoding='utf8')
 if __name__=='__main__':main()
