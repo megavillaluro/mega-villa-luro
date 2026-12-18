@@ -1655,15 +1655,6 @@
     "G"
    ],
    [
-    "2026-10-17",
-    "FEFI",
-    "Juventud de Liniers",
-    "2019",
-    0,
-    3,
-    "P"
-   ],
-   [
     "2026-10-24",
     "FEFI",
     "Nuevos Guerreros",
@@ -6365,6 +6356,15 @@
     "P"
    ],
    [
+    "2026-10-17",
+    "Amistoso",
+    "Juventud de Liniers",
+    "2019",
+    0,
+    3,
+    "P"
+   ],
+   [
     "2026-10-24",
     "Amistoso",
     "Nuevos Guerreros",
@@ -7163,68 +7163,6 @@
     ],
     [
      "Trinks, Dante",
-     1,
-     0
-    ]
-   ],
-   "2019": [
-    [
-     "Girardi, Bruno",
-     2,
-     0
-    ],
-    [
-     "Medina, Mateo",
-     2,
-     0
-    ],
-    [
-     "Apollonio, Joaquín",
-     1,
-     0
-    ],
-    [
-     "Bautista, Valentino",
-     1,
-     0
-    ],
-    [
-     "Candiotto, Tiziano",
-     1,
-     0
-    ],
-    [
-     "Castiñera, Nicolás",
-     1,
-     0
-    ],
-    [
-     "Formoso, Lautaro",
-     1,
-     0
-    ],
-    [
-     "Fotorello, Francisco",
-     1,
-     0
-    ],
-    [
-     "Garro, Marcos",
-     1,
-     0
-    ],
-    [
-     "Herrera Cáceres, Milo",
-     1,
-     0
-    ],
-    [
-     "Mascolo, Mateo",
-     1,
-     0
-    ],
-    [
-     "Ramírez, Lorenzo",
      1,
      0
     ]
@@ -8049,23 +7987,6 @@
     ],
     [
      "Tavolaro, Gennaro",
-     1,
-     0
-    ]
-   ],
-   "2019": [
-    [
-     "Bautista, Valentino",
-     1,
-     0
-    ],
-    [
-     "Castiñera, Nicolás",
-     1,
-     0
-    ],
-    [
-     "Mascolo, Mateo",
      1,
      0
     ]
@@ -9626,17 +9547,17 @@
    "2019": [
     [
      "Girardi, Bruno",
-     9,
+     11,
      6
     ],
     [
      "Castiñera, Nicolás",
-     3,
+     5,
      4
     ],
     [
      "Formoso, Lautaro",
-     3,
+     4,
      2
     ],
     [
@@ -9646,12 +9567,12 @@
     ],
     [
      "Medina, Mateo",
-     7,
+     9,
      1
     ],
     [
      "Candiotto, Tiziano",
-     5,
+     6,
      1
     ],
     [
@@ -9661,7 +9582,7 @@
     ],
     [
      "Mascolo, Mateo",
-     7,
+     9,
      0
     ],
     [
@@ -9671,6 +9592,11 @@
     ],
     [
      "Ramírez, Lorenzo",
+     5,
+     0
+    ],
+    [
+     "Bautista, Valentino",
      4,
      0
     ],
@@ -9680,12 +9606,12 @@
      0
     ],
     [
-     "Allegretti, Giovanni",
-     2,
+     "Fotorello, Francisco",
+     3,
      0
     ],
     [
-     "Bautista, Valentino",
+     "Allegretti, Giovanni",
      2,
      0
     ],
@@ -9695,13 +9621,18 @@
      0
     ],
     [
-     "Fotorello, Francisco",
+     "Herrera Cáceres, Milo",
      2,
      0
     ],
     [
      "Salerno, Bautista",
      2,
+     0
+    ],
+    [
+     "Apollonio, Joaquín",
+     1,
      0
     ],
     [
@@ -9715,7 +9646,7 @@
      0
     ],
     [
-     "Herrera Cáceres, Milo",
+     "Garro, Marcos",
      1,
      0
     ],
@@ -9934,5 +9865,5 @@
    ]
   }
  },
- "actualizado_en": "2026-12-18T18:51:27+00:00"
+ "actualizado_en": "2026-12-18T22:44:33+00:00"
 }
