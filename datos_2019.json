@@ -1,0 +1,36 @@
+{
+  "actualizado_en": null,
+  "matches": {
+    "infantiles": [
+      ["2019-11-05", "Amistoso", "First Club", "2012", 8, 3, "G"],
+      ["2019-06-22", "Amistoso", "Euskal Echea", "2012", 9, 4, "G"],
+      ["2019-07-20", "Amistoso", "Ins. Sudamer.", "2012", 2, 4, "P"],
+      ["2019-03-08", "Amistoso", "Marathon", "2012", 0, 3, "P"],
+      ["2019-03-08", "Amistoso", "Marathon", "2013", 5, 1, "G"],
+      ["2019-08-17", "Amistoso", "Velez Norte", "2012", 7, 3, "G"],
+      ["2019-09-21", "Amistoso", "Children's", "2012", 7, 8, "P"],
+      ["2019-10-19", "Amistoso", "Master Fútbol", "2012", 9, 3, "G"],
+      ["2019-10-26", "Amistoso", "Jogo Bonito", "2012", 5, 5, "E"],
+      ["2019-10-26", "Amistoso", "Jogo Bonito", "2013", 5, 6, "P"],
+      ["2019-02-11", "Amistoso", "Argentina 2000", "2012", 3, 2, "G"],
+      ["2019-11-30", "Amistoso", "Velez Norte", "2012", 4, 1, "G"]
+    ],
+    "blanco": [],
+    "negro": [],
+    "rojo": [],
+    "violeta": [
+      ["2019-10-26", "Amistoso", "Jogo Bonito", "Femenino", 5, 6, "P"]
+    ],
+    "verde": [],
+    "adultas": []
+  },
+  "roster": {
+    "infantiles": {},
+    "blanco": {},
+    "negro": {},
+    "rojo": {},
+    "violeta": {},
+    "verde": {},
+    "adultas": {}
+  }
+}
