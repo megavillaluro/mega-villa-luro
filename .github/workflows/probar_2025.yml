@@ -1,0 +1,22 @@
+name: Probar lectura Google Sheets 2025 (sin publicar)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Leer y comparar 2025
+        run: python probar_2025.py
+      - name: Guardar resultados de prueba
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: auditoria-2025
+          path: salida_prueba_2025/
+          if-no-files-found: warn
