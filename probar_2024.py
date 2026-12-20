@@ -1,0 +1,65 @@
+#!/usr/bin/env python3
+"""Lectura de Google Sheets 2024, sin publicar cambios."""
+import csv,json,os,re,sys,urllib.request
+from pathlib import Path
+from collections import defaultdict
+from datetime import datetime
+ID='1-cywuZMv7raM-UhgGPv8Yam2oY8pcWIUTewJLy9-okI'
+GID='1912888925'
+TEAMS=('infantiles','blanco','negro','rojo','violeta','verde','adultas')
+URL=f'https://docs.google.com/spreadsheets/d/{ID}/export?format=csv&gid={GID}'
+def team(v):
+ s=str(v or '').casefold()
+ return next((t for t in TEAMS if t in s),None)
+def cat(v):
+ s=str(v or '').strip()
+ return re.sub(r'\.0$','',s) if re.fullmatch(r'\d+\.0',s) else s
+def iso(v):
+ s=str(v or '').strip()
+ for fmt in ('%d/%m/%Y','%Y-%m-%d','%d/%m/%y','%m/%d/%Y'):
+  try:return datetime.strptime(s,fmt).date().isoformat()
+  except ValueError:pass
+ return None
+def num(v):
+ s=str(v or '').strip()
+ return int(float(s)) if re.fullmatch(r'\d+(?:\.0+)?',s) else None
+def run():
+ output=Path(os.getenv('OUTPUT_DIR','salida_prueba_2024'));output.mkdir(parents=True,exist_ok=True)
+ src=os.getenv('CSV_LOCAL')
+ if src:text=Path(src).read_text(encoding='utf-8-sig')
+ else:
+  req=urllib.request.Request(URL,headers={'User-Agent':'MegaVillaLuro-Auditoria/1.0'})
+  with urllib.request.urlopen(req,timeout=35) as r:text=r.read().decode('utf-8-sig')
+ if '<html' in text[:500].lower():raise ValueError('Google devolvio HTML; comprobar acceso')
+ rows=list(csv.reader(text.splitlines()))
+ if not rows or max(map(len,rows))<18:raise ValueError('Se esperaban columnas A:R')
+ matches={t:[] for t in TEAMS};players={t:defaultdict(lambda:defaultdict(lambda:[0,0])) for t in TEAMS}
+ problems=[];absences=0;participations=0
+ for n,row in enumerate(rows,1):
+  r=row+['']*max(0,18-len(row))
+  dt=iso(r[0]);t=team(r[1]);name=r[6].strip();g=r[7].strip()
+  if dt and t and name:
+   val=num(g)
+   if val is not None:
+    a=players[t][cat(r[5])][name];a[0]+=1;a[1]+=val;participations+=1
+   elif g.upper() in ('NO','LES'):absences+=1
+   else:problems.append(f'Fila {n}: asistencia/goles no reconocidos')
+  dt=iso(r[9]);t=team(r[10]);gf=num(r[15]);gc=num(r[16])
+  if dt and t:
+   if gf is None or gc is None:problems.append(f'Fila {n}: resultado no numerico')
+   else:matches[t].append([dt,r[11].strip(),r[13].strip(),cat(r[14]),gf,gc,'G' if gf>gc else 'P' if gf<gc else 'E'])
+ if problems:raise ValueError('; '.join(problems[:8]))
+ total=sum(map(len,matches.values()))
+ if total<1 or participations<1:raise ValueError('Datos insuficientes')
+ baseline=Path(os.getenv('BASELINE','datos_2024.json'))
+ old=json.loads(baseline.read_text(encoding='utf-8')) if baseline.exists() else None
+ if not old or not old.get('teams'):raise ValueError('Falta datos_2024.json de referencia')
+ roster={t:{c:[[name,*values] for name,values in sorted(p.items())] for c,p in players[t].items()} for t in TEAMS}
+ result={'temporada':2024,'fuente':'Google Sheets 2024 | Base de Datos','teams':old['teams'],'matches':matches,'roster':roster}
+ (output/'datos_2024_prueba.json').write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf-8')
+ summary={'temporada':2024,'partidos':total,'por_tira':{t:len(matches[t]) for t in TEAMS},'participaciones':participations,'ausencias_NO_LES':absences,'comparacion_partidos':{t:{'actual':len(old['matches'].get(t,[])),'prueba':len(matches[t])} for t in TEAMS}}
+ (output/'informe_2024.json').write_text(json.dumps(summary,ensure_ascii=False,indent=2),encoding='utf-8')
+ print(json.dumps(summary,ensure_ascii=False,indent=2))
+if __name__=='__main__':
+ try:run()
+ except Exception as exc:print('ERROR:',exc,file=sys.stderr);sys.exit(1)
