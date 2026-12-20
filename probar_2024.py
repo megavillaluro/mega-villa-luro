@@ -46,6 +46,7 @@ def run():
  for n,row in enumerate(rows,1):
   r=row+['']*max(0,18-len(row))
   dt=iso(r[0]);t=team(r[1]);name=r[6].strip();g=r[7].strip()
+  if n>2 and r[6].strip() and r[1].strip() and (not dt or not t):problems.append(f'Fila {n}: jugador sin fecha/tira valida')
   if dt and t and name:
    val=num(g)
    if val is not None:
@@ -53,13 +54,12 @@ def run():
    elif g.upper() in ('NO','LES'):absences+=1
    else:problems.append(f'Fila {n}: asistencia/goles no reconocidos')
   dt=iso(r[9]);t=team(r[10]);gf=num(r[15]);gc=num(r[16])
+  if n>2 and (r[15].strip() or r[16].strip()) and (not dt or not t):problems.append(f'Fila {n}: partido sin fecha/tira valida')
   if dt and t:
    if gf is None or gc is None:problems.append(f'Fila {n}: resultado no numerico')
    else:matches[t].append([dt,r[11].strip(),r[13].strip(),cat(r[14]),gf,gc,'G' if gf>gc else 'P' if gf<gc else 'E'])
  if problems:raise ValueError('; '.join(problems[:8]))
  total=sum(map(len,matches.values()))
- if total!=583 or participations!=4395:
-  print('CONTROL: partidos=',total,'esperados=583; participaciones=',participations,'esperadas=4395',file=sys.stderr)
  if total<1 or participations<1:
   print('DIAGNOSTICO: partidos=',total,'participaciones=',participations,'primeras fechas A/J=',[(r[0] if len(r)>0 else '',r[9] if len(r)>9 else '') for r in rows[2:6]],file=sys.stderr)
   raise ValueError('Datos insuficientes: revisar formato de fechas o gid de la pestaña')

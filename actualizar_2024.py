@@ -1,28 +1,45 @@
 #!/usr/bin/env python3
-"""Actualiza solo nombres de 2024 cuando los totales y partidos permanecen iguales."""
-import collections,json,os
+"""Sincronizacion completa de 2024 desde Google Sheets; conserva metadatos."""
+import json, os, tempfile
 from pathlib import Path
+from collections import Counter
+from datetime import datetime, timezone
 import probar_2024
-ROOT=Path(__file__).resolve().parent
-BASE=ROOT/'datos_2024.json'
-if not BASE.is_file():raise SystemExit('ERROR: falta datos_2024.json')
-old=json.loads(BASE.read_text(encoding='utf-8'))
-if old.get('temporada') not in (None,2024):raise SystemExit('ERROR: temporada incorrecta')
-os.environ['BASELINE']=str(BASE)
-os.environ['OUTPUT_DIR']=str(ROOT/'salida_prueba_2024')
-probar_2024.run()
-new=json.loads((ROOT/'salida_prueba_2024'/'datos_2024_prueba.json').read_text(encoding='utf-8'))
-def matches(d):
- def key(m):
-  m=list(m)
-  m[1]=str(m[1]).strip().casefold().removeprefix('liga ')
-  return tuple(m)
- return {t:collections.Counter(key(m) for m in d['matches'].get(t,[])) for t in probar_2024.TEAMS}
-def totals(d):return {t:(sum(int(p[1]) for rs in d['roster'].get(t,{}).values() for p in rs),sum(int(p[2]) for rs in d['roster'].get(t,{}).values() for p in rs)) for t in probar_2024.TEAMS}
-if matches(old)!=matches(new):raise SystemExit('BLOQUEADO: cambiaron partidos, resultados o categorias')
-if totals(old)!=totals(new):raise SystemExit('BLOQUEADO: cambiaron participaciones o goles por tira')
-if old['roster']==new['roster']:print('Sin cambios en 2024')
-else:
- old['roster']=new['roster']
- BASE.write_text(json.dumps(old,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
- print('Actualizado datos_2024.json: solo registros de jugadores')
+
+TARGET=Path('datos_2024.json')
+def metrics(data):
+    matches=data['matches']; roster=data['roster']
+    return {'partidos':sum(len(v) for v in matches.values()),
+            'participaciones':sum(int(p[1]) for cats in roster.values() for entries in cats.values() for p in entries),
+            'goles_individuales':sum(int(p[2]) for cats in roster.values() for entries in cats.values() for p in entries)}
+def main():
+    if not TARGET.is_file():raise ValueError('Falta datos_2024.json')
+    old=json.loads(TARGET.read_text(encoding='utf-8'))
+    os.environ['BASELINE']=str(TARGET)
+    os.environ['OUTPUT_DIR']=tempfile.mkdtemp(prefix='mega2024_')
+    probar_2024.run()
+    generated=json.loads((Path(os.environ['OUTPUT_DIR'])/'datos_2024_prueba.json').read_text(encoding='utf-8'))
+    before,after=metrics(old),metrics(generated)
+    print('ANTES:',before,'DESPUES:',after)
+    if after['partidos']<1 or after['participaciones']<1:raise ValueError('Base vacia; no se publica')
+    new=dict(old)
+    new['matches']=generated['matches']
+    new['roster']=generated['roster']
+    new['fuente']=generated['fuente']
+    # No actualizar fecha si no cambiaron los datos.
+    if all(new.get(k)==old.get(k) for k in ('matches','roster','fuente')):
+        print('SIN CAMBIOS; se conserva el JSON actual')
+        return
+    new['actualizado_en']=datetime.now(timezone.utc).isoformat(timespec='seconds')
+    fd,tmp=tempfile.mkstemp(prefix='.datos_2024_',suffix='.tmp',dir='.')
+    try:
+        with os.fdopen(fd,'w',encoding='utf-8') as f:
+            json.dump(new,f,ensure_ascii=False,indent=2)
+            f.write('\n')
+            f.flush();os.fsync(f.fileno())
+        os.replace(tmp,TARGET)
+    finally:
+        if os.path.exists(tmp):os.unlink(tmp)
+    print('PUBLICACION PREPARADA: datos_2024.json')
+if __name__=='__main__':
+    main()
