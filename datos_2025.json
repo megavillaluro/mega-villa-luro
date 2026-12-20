@@ -1,1 +1,8548 @@
-{"temporada":2025,"fuente":"Mega Villa Luro 2025 _ Base.xlsx | Base de Datos","teams":{"infantiles":{"icon":"⚽","color":"#cca300","title":"Mega Infantiles","sub":"Temporada 2025","fem":false},"blanco":{"icon":"⚽","color":"#ffffff","title":"Mega Villa Luro Blanco","sub":"Temporada 2025","fem":false},"negro":{"icon":"⚽","color":"#111111","title":"Mega Villa Luro Negro","sub":"Temporada 2025","fem":false},"rojo":{"icon":"⚽","color":"#d81e2d","title":"Mega Villa Luro Rojo","sub":"Temporada 2025","fem":false},"violeta":{"icon":"⚽","color":"#cb6ce6","title":"Mega Villa Luro Violeta","sub":"Temporada 2025","fem":true},"verde":{"icon":"⚽","color":"#1e8e4e","title":"Mega Villa Luro Verde","sub":"Temporada 2025","fem":false},"adultas":{"icon":"⚽","color":"#8c52ff","title":"Mega Villa Luro Adultas","sub":"Temporada 2025","fem":true}},"matches":{"infantiles":[["2025-03-29","Amistoso","Club Añasco","2018",0,4,"P"],["2025-04-05","Amistoso","Toque y Toque","2018",5,2,"G"],["2025-04-12","Amistoso","Marathon","2018",1,3,"P"],["2025-05-10","EFA","Marathon","2018",2,4,"P"],["2025-06-21","Amistoso","Villa Mitre","2018",5,0,"G"],["2025-06-28","Amistoso","Club Leones","2018",4,4,"E"],["2025-09-13","Amistoso","Master Fútbol","2018",0,0,"E"],["2025-09-27","Amistoso","Villa Mitre","2018",4,2,"G"],["2025-10-11","Amistoso","Claridad","2018",3,3,"E"],["2025-11-01","Amistoso","Agronomía Central","2018",1,2,"P"],["2025-11-08","Amistoso","Gral. Villa Mitre","2018",2,5,"P"],["2025-11-29","Amistoso","Club Leones","2018",4,0,"G"],["2025-12-06","Amistoso","Club Leones","2018",3,1,"G"]],"blanco":[["2025-03-15","Amistoso","Club Leones","2012",1,5,"P"],["2025-03-15","Amistoso","Club Leones","2013",4,5,"P"],["2025-03-15","Amistoso","Club Leones","2014",3,2,"G"],["2025-03-15","Amistoso","Club Leones","2015",0,8,"P"],["2025-03-15","Amistoso","Club Leones","2016",0,6,"P"],["2025-03-15","Amistoso","Club Leones","2017",2,1,"G"],["2025-03-22","EFA","Instituto Orsino","2013",1,3,"P"],["2025-03-22","EFA","Instituto Orsino","2014",1,5,"P"],["2025-03-22","EFA","Instituto Orsino","2015",1,6,"P"],["2025-03-22","EFA","Instituto Orsino","2016",2,2,"E"],["2025-03-22","EFA","Instituto Orsino","2017",7,2,"G"],["2025-03-29","EFA","Asociación Española","2012",3,7,"P"],["2025-03-29","EFA","Asociación Española","2013",2,6,"P"],["2025-03-29","EFA","Asociación Española","2014",1,2,"P"],["2025-03-29","EFA","Asociación Española","2015",0,2,"P"],["2025-03-29","EFA","Asociación Española","2016",3,4,"P"],["2025-04-05","EFA","Toque y Toque","2012",3,2,"G"],["2025-04-05","EFA","Toque y Toque","2013",2,2,"E"],["2025-04-05","EFA","Toque y Toque","2014",4,6,"P"],["2025-04-05","EFA","Toque y Toque","2015",3,5,"P"],["2025-04-05","EFA","Toque y Toque","2016",9,1,"G"],["2025-04-12","EFA","Marathon","2012",1,4,"P"],["2025-04-12","EFA","Marathon","2013",0,4,"P"],["2025-04-12","EFA","Marathon","2014",1,1,"E"],["2025-04-12","EFA","Marathon","2015",1,5,"P"],["2025-04-12","EFA","Marathon","2016",3,3,"E"],["2025-04-26","EFA","Juventud de Monte Castro","2012",3,3,"E"],["2025-04-26","EFA","Juventud de Monte Castro","2013",2,2,"E"],["2025-04-26","EFA","Juventud de Monte Castro","2014",2,4,"P"],["2025-04-26","EFA","Juventud de Monte Castro","2015",3,0,"G"],["2025-04-26","EFA","Juventud de Monte Castro","2016",4,7,"P"],["2025-05-10","EFA","Marathon","2012",1,6,"P"],["2025-05-10","EFA","Marathon","2013",0,6,"P"],["2025-05-10","EFA","Marathon","2014",0,1,"P"],["2025-05-10","EFA","Marathon","2015",1,6,"P"],["2025-05-10","EFA","Marathon","2016",7,1,"G"],["2025-05-17","EFA","Asociación Española","2012",1,6,"P"],["2025-05-17","EFA","Asociación Española","2013",3,4,"P"],["2025-05-17","EFA","Asociación Española","2014",2,6,"P"],["2025-05-17","EFA","Asociación Española","2015",3,0,"G"],["2025-05-17","EFA","Asociación Española","2016",6,1,"G"],["2025-05-31","EFA","Unión Argentina","2012",3,6,"P"],["2025-05-31","EFA","Unión Argentina","2013",4,1,"G"],["2025-05-31","EFA","Unión Argentina","2014",2,4,"P"],["2025-05-31","EFA","Unión Argentina","2015",2,1,"G"],["2025-05-31","EFA","Unión Argentina","2016",3,6,"P"],["2025-05-31","EFA","Unión Argentina","2017",2,9,"P"],["2025-06-07","EFA","Club Añasco","2012",1,10,"P"],["2025-06-07","EFA","Club Añasco","2013",0,5,"P"],["2025-06-07","EFA","Club Añasco","2014",1,3,"P"],["2025-06-07","EFA","Club Añasco","2015",0,3,"P"],["2025-06-07","EFA","Club Añasco","2016",3,3,"E"],["2025-06-14","Amistoso","Master Fútbol","2012",8,4,"G"],["2025-06-14","Amistoso","Master Fútbol","2013",1,4,"P"],["2025-06-14","Amistoso","Master Fútbol","2014",4,3,"G"],["2025-06-14","Amistoso","Master Fútbol","2015",8,5,"G"],["2025-06-14","Amistoso","Master Fútbol","2016",0,6,"P"],["2025-06-14","Amistoso","Master Fútbol","2017",1,6,"P"],["2025-06-21","EFA","Toque y Toque","2012",1,3,"P"],["2025-06-21","EFA","Toque y Toque","2013",3,1,"G"],["2025-06-21","EFA","Toque y Toque","2014",7,3,"G"],["2025-06-21","EFA","Toque y Toque","2015",5,4,"G"],["2025-06-21","EFA","Toque y Toque","2016",1,5,"P"],["2025-06-21","EFA","Toque y Toque","2017",3,4,"P"],["2025-06-28","EFA","Club Leones","2012",1,7,"P"],["2025-06-28","EFA","Club Leones","2013",3,1,"G"],["2025-06-28","EFA","Club Leones","2014",1,6,"P"],["2025-06-28","EFA","Club Leones","2015",0,3,"P"],["2025-06-28","EFA","Club Leones","2016",5,1,"G"],["2025-07-05","EFA","Unión Argentina","2012",4,9,"P"],["2025-07-05","EFA","Unión Argentina","2013",2,3,"P"],["2025-07-05","EFA","Unión Argentina","2014",1,2,"P"],["2025-07-05","EFA","Unión Argentina","2015",1,4,"P"],["2025-07-05","EFA","Unión Argentina","2016",1,7,"P"],["2025-07-05","EFA","Unión Argentina","2017",4,5,"P"],["2025-07-12","EFA","Unión Argentina","2012",2,2,"E"],["2025-07-12","EFA","Unión Argentina","2013",2,1,"G"],["2025-07-12","EFA","Unión Argentina","2014",4,2,"G"],["2025-07-12","EFA","Unión Argentina","2015",1,5,"P"],["2025-07-12","EFA","Unión Argentina","2016",3,11,"P"],["2025-07-12","EFA","Unión Argentina","2017",1,2,"P"],["2025-08-09","EFA","Toque y Toque","2012",2,5,"P"],["2025-08-09","EFA","Toque y Toque","2013",6,1,"G"],["2025-08-09","EFA","Toque y Toque","2014",3,2,"G"],["2025-08-09","EFA","Toque y Toque","2015",3,6,"P"],["2025-08-09","EFA","Toque y Toque","2016",5,2,"G"],["2025-08-09","EFA","Toque y Toque","2017",3,0,"G"],["2025-08-16","Amistoso","Juventud de Villa del Parque","2013",7,2,"G"],["2025-08-16","Amistoso","Juventud de Villa del Parque","2014",4,6,"P"],["2025-08-16","Amistoso","Juventud de Villa del Parque","2015",4,6,"P"],["2025-08-16","Amistoso","Juventud de Villa del Parque","2016",1,5,"P"],["2025-08-16","Amistoso","Juventud de Villa del Parque","2017",5,11,"P"],["2025-08-23","EFA","Toque y Toque","2012",1,4,"P"],["2025-08-23","EFA","Toque y Toque","2013",7,2,"G"],["2025-08-23","EFA","Toque y Toque","2014",3,4,"P"],["2025-08-23","EFA","Toque y Toque","2015",4,5,"P"],["2025-08-23","EFA","Toque y Toque","2016",8,2,"G"],["2025-08-23","EFA","Toque y Toque","2017",2,2,"E"],["2025-08-30","EFA","Juventud de Monte Castro","2012",2,3,"P"],["2025-08-30","EFA","Juventud de Monte Castro","2013",3,1,"G"],["2025-08-30","EFA","Juventud de Monte Castro","2014",0,4,"P"],["2025-08-30","EFA","Juventud de Monte Castro","2015",1,1,"E"],["2025-08-30","EFA","Juventud de Monte Castro","2016",4,1,"G"],["2025-08-30","EFA","Juventud de Monte Castro","2017",2,4,"P"],["2025-09-06","EFA","Club Leones","2012",3,3,"E"],["2025-09-06","EFA","Club Leones","2013",5,5,"E"],["2025-09-06","EFA","Club Leones","2014",0,2,"P"],["2025-09-06","EFA","Club Leones","2015",2,3,"P"],["2025-09-06","EFA","Club Leones","2016",2,1,"G"],["2025-09-06","EFA","Club Leones","2017",6,3,"G"],["2025-09-13","Amistoso","Master Fútbol","2012",4,3,"G"],["2025-09-13","Amistoso","Master Fútbol","2013",0,1,"P"],["2025-09-13","Amistoso","Master Fútbol","2014",1,4,"P"],["2025-09-13","Amistoso","Master Fútbol","2015",4,3,"G"],["2025-09-13","Amistoso","Master Fútbol","2016",1,3,"P"],["2025-09-13","Amistoso","Master Fútbol","2017",1,4,"P"],["2025-09-20","EFA","Unión Argentina","2012",1,4,"P"],["2025-09-20","EFA","Unión Argentina","2013",4,0,"G"],["2025-09-20","EFA","Unión Argentina","2014",0,6,"P"],["2025-09-20","EFA","Unión Argentina","2015",4,2,"G"],["2025-09-20","EFA","Unión Argentina","2016",2,5,"P"],["2025-09-20","EFA","Unión Argentina","2017",2,4,"P"],["2025-09-27","EFA","Añasco","2012",2,5,"P"],["2025-09-27","EFA","Añasco","2013",0,6,"P"],["2025-09-27","EFA","Añasco","2014",0,5,"P"],["2025-09-27","EFA","Añasco","2015",2,7,"P"],["2025-09-27","EFA","Añasco","2016",0,7,"P"],["2025-10-04","EFA","Asociación Española","2012",2,5,"P"],["2025-10-04","EFA","Asociación Española","2013",2,3,"P"],["2025-10-04","EFA","Asociación Española","2014",0,6,"P"],["2025-10-04","EFA","Asociación Española","2015",1,5,"P"],["2025-10-04","EFA","Asociación Española","2016",1,4,"P"],["2025-10-18","EFA","Marathon","2012",0,11,"P"],["2025-10-18","EFA","Marathon","2013",2,3,"P"],["2025-10-18","EFA","Marathon","2014",1,8,"P"],["2025-10-18","EFA","Marathon","2015",3,1,"G"],["2025-10-18","EFA","Marathon","2016",4,3,"G"],["2025-10-18","EFA","Marathon","2017",4,3,"G"],["2025-10-25","EFA","Toque y Toque","2012",4,2,"G"],["2025-10-25","EFA","Toque y Toque","2013",3,2,"G"],["2025-10-25","EFA","Toque y Toque","2014",0,3,"P"],["2025-10-25","EFA","Toque y Toque","2015",2,5,"P"],["2025-10-25","EFA","Toque y Toque","2016",4,3,"G"],["2025-10-25","EFA","Toque y Toque","2017",0,8,"P"],["2025-11-01","EFA","Agronomía Central","2012",5,7,"P"],["2025-11-01","EFA","Agronomía Central","2013",0,6,"P"],["2025-11-01","EFA","Agronomía Central","2014",3,11,"P"],["2025-11-01","EFA","Agronomía Central","2015",0,1,"P"],["2025-11-01","EFA","Agronomía Central","2016",3,2,"G"],["2025-11-08","EFA","Juventud Unida VDP","2013",2,3,"P"],["2025-11-08","EFA","Juventud Unida VDP","2014",6,2,"G"],["2025-11-08","EFA","Juventud Unida VDP","2015",5,7,"P"],["2025-11-08","EFA","Juventud Unida VDP","2016",3,5,"P"],["2025-11-08","EFA","Juventud Unida VDP","2017",0,8,"P"],["2025-11-29","EFA","Club Leones","2012",1,7,"P"],["2025-11-29","EFA","Club Leones","2013",1,0,"G"],["2025-11-29","EFA","Club Leones","2014",1,1,"E"],["2025-11-29","EFA","Club Leones","2016",2,2,"E"],["2025-11-29","EFA","Club Leones","2016",2,4,"P"],["2025-12-06","EFA","Club Leones","2012",7,1,"G"],["2025-12-06","EFA","Club Leones","2013",1,3,"P"],["2025-12-06","EFA","Club Leones","2014",0,7,"P"],["2025-12-06","EFA","Club Leones","2016",1,3,"P"],["2025-12-06","EFA","Club Leones","2016",1,5,"P"],["2025-12-06","EFA","Club Leones","2017",1,5,"P"]],"negro":[["2025-03-15","Amistoso","Añasco","2012",5,3,"G"],["2025-03-15","Amistoso","Añasco","2013",3,2,"G"],["2025-03-15","Amistoso","Añasco","2014",3,3,"E"],["2025-03-15","Amistoso","Añasco","2015",3,4,"P"],["2025-03-15","Amistoso","Añasco","2016",7,2,"G"],["2025-03-22","UEFI","Bethania","2012",6,3,"G"],["2025-03-22","UEFI","Bethania","2013",4,2,"G"],["2025-03-22","UEFI","Bethania","2014",11,2,"G"],["2025-03-22","UEFI","Bethania","2015",6,6,"E"],["2025-03-22","UEFI","Bethania","2016",2,2,"E"],["2025-03-29","Amistoso","C. A. Independiente","2012",2,4,"P"],["2025-03-29","Amistoso","C. A. Independiente","2013",1,3,"P"],["2025-03-29","Amistoso","C. A. Independiente","2014",4,4,"E"],["2025-03-29","Amistoso","C. A. Independiente","2015",1,7,"P"],["2025-03-29","Amistoso","C. A. Independiente","2016",2,2,"E"],["2025-04-05","Amistoso","River Plate Chacabuco N","2012",0,4,"P"],["2025-04-05","Amistoso","River Plate Chacabuco N","2013",0,5,"P"],["2025-04-05","Amistoso","River Plate Chacabuco N","2014",0,4,"P"],["2025-04-05","Amistoso","River Plate Chacabuco N","2015",1,4,"P"],["2025-04-05","Amistoso","River Plate Chacabuco N","2016",0,0,"E"],["2025-04-05","Amistoso","River Plate Chacabuco N","2017",4,1,"G"],["2025-04-12","UEFI","Bethania","2012",2,3,"P"],["2025-04-12","UEFI","Bethania","2013",8,5,"G"],["2025-04-12","UEFI","Bethania","2014",10,0,"G"],["2025-04-12","UEFI","Bethania","2015",3,11,"P"],["2025-04-12","UEFI","Bethania","2016",5,10,"P"],["2025-04-12","UEFI","Bethania","2017",5,2,"G"],["2025-04-26","UEFI","AMF Cárdenas","2012",0,10,"P"],["2025-04-26","UEFI","AMF Cárdenas","2013",5,6,"P"],["2025-04-26","UEFI","AMF Cárdenas","2014",2,3,"P"],["2025-04-26","UEFI","AMF Cárdenas","2015",2,9,"P"],["2025-04-26","UEFI","AMF Cárdenas","2016",3,6,"P"],["2025-04-26","UEFI","AMF Cárdenas","2017",3,2,"G"],["2025-05-10","UEFI","CAVI","2012",8,3,"G"],["2025-05-10","UEFI","CAVI","2013",6,4,"G"],["2025-05-10","UEFI","CAVI","2014",8,1,"G"],["2025-05-10","UEFI","CAVI","2015",7,2,"G"],["2025-05-10","UEFI","CAVI","2016",8,7,"G"],["2025-05-10","UEFI","CAVI","2017",4,0,"G"],["2025-05-17","UEFI","River Plate Alberti","2012",5,3,"G"],["2025-05-17","UEFI","River Plate Alberti","2013",0,2,"P"],["2025-05-17","UEFI","River Plate Alberti","2014",4,1,"G"],["2025-05-17","UEFI","River Plate Alberti","2015",2,7,"P"],["2025-05-17","UEFI","River Plate Alberti","2016",1,9,"P"],["2025-05-17","UEFI","River Plate Alberti","2017",0,3,"P"],["2025-05-31","UEFI","Santa Lucía","2012",8,4,"G"],["2025-05-31","UEFI","Santa Lucía","2013",2,4,"P"],["2025-05-31","UEFI","Santa Lucía","2014",4,2,"G"],["2025-05-31","UEFI","Santa Lucía","2015",1,7,"P"],["2025-05-31","UEFI","Santa Lucía","2016",4,0,"G"],["2025-05-31","UEFI","Santa Lucía","2017",5,4,"G"],["2025-06-07","UEFI","River Plate Const. Rojo","2012",1,5,"P"],["2025-06-07","UEFI","River Plate Const. Rojo","2013",2,12,"P"],["2025-06-07","UEFI","River Plate Const. Rojo","2014",4,10,"P"],["2025-06-07","UEFI","River Plate Const. Rojo","2015",3,12,"P"],["2025-06-07","UEFI","River Plate Const. Rojo","2016",2,13,"P"],["2025-06-07","UEFI","River Plate Const. Rojo","2017",2,10,"P"],["2025-06-21","UEFI","El Playón de La Boca","2012",2,3,"P"],["2025-06-21","UEFI","El Playón de La Boca","2013",2,4,"P"],["2025-06-21","UEFI","El Playón de La Boca","2014",9,1,"G"],["2025-06-21","UEFI","El Playón de La Boca","2015",2,2,"E"],["2025-06-21","UEFI","El Playón de La Boca","2016",1,3,"P"],["2025-06-21","UEFI","El Playón de La Boca","2017",2,3,"P"],["2025-06-28","UEFI","CAVI Celeste","2012",2,10,"P"],["2025-06-28","UEFI","CAVI Celeste","2013",2,6,"P"],["2025-06-28","UEFI","CAVI Celeste","2014",4,1,"G"],["2025-06-28","UEFI","CAVI Celeste","2015",2,4,"P"],["2025-06-28","UEFI","CAVI Celeste","2016",2,2,"E"],["2025-06-28","UEFI","CAVI Celeste","2017",0,4,"P"],["2025-07-05","UEFI","Fátima","2012",4,3,"G"],["2025-07-05","UEFI","Fátima","2013",4,6,"P"],["2025-07-05","UEFI","Fátima","2014",6,3,"G"],["2025-07-05","UEFI","Fátima","2015",6,3,"G"],["2025-07-05","UEFI","Fátima","2016",3,0,"G"],["2025-07-05","UEFI","Fátima","2017",1,4,"P"],["2025-07-12","UEFI","River Plate Flores","2012",2,6,"P"],["2025-07-12","UEFI","River Plate Flores","2013",0,5,"P"],["2025-07-12","UEFI","River Plate Flores","2014",1,3,"P"],["2025-07-12","UEFI","River Plate Flores","2015",4,2,"G"],["2025-07-12","UEFI","River Plate Flores","2016",0,3,"P"],["2025-07-12","UEFI","River Plate Flores","2017",0,3,"P"],["2025-08-09","UEFI","La Fábrica","2012",4,3,"G"],["2025-08-09","UEFI","La Fábrica","2013",1,2,"P"],["2025-08-09","UEFI","La Fábrica","2014",8,1,"G"],["2025-08-09","UEFI","La Fábrica","2015",8,0,"G"],["2025-08-09","UEFI","La Fábrica","2016",3,4,"P"],["2025-08-09","UEFI","La Fábrica","2017",4,4,"E"],["2025-08-16","UEFI","Flores Club","2012",5,2,"G"],["2025-08-16","UEFI","Flores Club","2013",2,6,"P"],["2025-08-16","UEFI","Flores Club","2014",1,2,"P"],["2025-08-16","UEFI","Flores Club","2015",5,4,"G"],["2025-08-16","UEFI","Flores Club","2016",2,5,"P"],["2025-08-16","UEFI","Flores Club","2017",7,0,"G"],["2025-08-30","UEFI","Escuela Fili Dei","2012",5,3,"G"],["2025-08-30","UEFI","Escuela Fili Dei","2013",3,1,"G"],["2025-08-30","UEFI","Escuela Fili Dei","2014",3,2,"G"],["2025-08-30","UEFI","Escuela Fili Dei","2015",3,1,"G"],["2025-08-30","UEFI","Escuela Fili Dei","2016",3,4,"P"],["2025-08-30","UEFI","Escuela Fili Dei","2017",1,0,"G"],["2025-09-06","UEFI","AMC Cárdenas","2012",8,8,"E"],["2025-09-06","UEFI","AMC Cárdenas","2013",2,2,"E"],["2025-09-06","UEFI","AMC Cárdenas","2014",7,1,"G"],["2025-09-06","UEFI","AMC Cárdenas","2015",3,5,"P"],["2025-09-06","UEFI","AMC Cárdenas","2016",2,5,"P"],["2025-09-06","UEFI","AMC Cárdenas","2017",4,0,"G"],["2025-09-13","UEFI","CAVI Celeste","2012",2,4,"P"],["2025-09-13","UEFI","CAVI Celeste","2013",4,2,"G"],["2025-09-13","UEFI","CAVI Celeste","2014",3,1,"G"],["2025-09-13","UEFI","CAVI Celeste","2015",3,4,"P"],["2025-09-13","UEFI","CAVI Celeste","2016",2,3,"P"],["2025-09-13","UEFI","CAVI Celeste","2017",1,2,"P"],["2025-09-20","UEFI","Vélez Norte","2012",7,1,"G"],["2025-09-20","UEFI","Vélez Norte","2013",0,5,"P"],["2025-09-20","UEFI","Vélez Norte","2014",3,3,"E"],["2025-09-20","UEFI","Vélez Norte","2015",2,4,"P"],["2025-09-20","UEFI","Vélez Norte","2016",3,0,"G"],["2025-09-20","UEFI","Vélez Norte","2017",0,9,"P"],["2025-09-27","UEFI","River Plate Const. Blanco","2012",1,3,"P"],["2025-09-27","UEFI","River Plate Const. Blanco","2013",5,1,"G"],["2025-09-27","UEFI","River Plate Const. Blanco","2014",12,2,"G"],["2025-09-27","UEFI","River Plate Const. Blanco","2015",2,2,"E"],["2025-09-27","UEFI","River Plate Const. Blanco","2016",1,2,"P"],["2025-09-27","UEFI","River Plate Const. Blanco","2017",2,3,"P"],["2025-10-04","UEFI","Master Fútbol","2012",3,0,"G"],["2025-10-04","UEFI","Master Fútbol","2013",1,3,"P"],["2025-10-04","UEFI","Master Fútbol","2014",4,2,"G"],["2025-10-04","UEFI","Master Fútbol","2015",5,1,"G"],["2025-10-04","UEFI","Master Fútbol","2016",1,4,"P"],["2025-10-04","UEFI","Master Fútbol","2017",0,8,"P"],["2025-10-10","UEFI","River Plate Const. Blanco","2012",1,9,"P"],["2025-10-10","UEFI","River Plate Const. Blanco","2013",2,9,"P"],["2025-10-10","UEFI","River Plate Const. Blanco","2014",3,2,"G"],["2025-10-10","UEFI","River Plate Const. Blanco","2015",2,5,"P"],["2025-10-10","UEFI","River Plate Const. Blanco","2016",2,5,"P"],["2025-10-10","UEFI","River Plate Const. Blanco","2017",2,4,"P"],["2025-10-18","UEFI","Defensores de Chacarita","2012",1,4,"P"],["2025-10-18","UEFI","Defensores de Chacarita","2013",0,4,"P"],["2025-10-18","UEFI","Defensores de Chacarita","2014",12,0,"G"],["2025-10-18","UEFI","Defensores de Chacarita","2015",7,0,"G"],["2025-10-18","UEFI","Defensores de Chacarita","2016",2,5,"P"],["2025-10-18","UEFI","Defensores de Chacarita","2017",2,5,"P"],["2025-11-01","UEFI","Botines de Oro","2012",4,3,"G"],["2025-11-01","UEFI","Botines de Oro","2013",1,1,"E"],["2025-11-01","UEFI","Botines de Oro","2014",1,4,"P"],["2025-11-01","UEFI","Botines de Oro","2015",1,7,"P"],["2025-11-01","UEFI","Botines de Oro","2016",1,5,"P"],["2025-11-01","UEFI","Botines de Oro","2017",1,10,"P"],["2025-11-08","Amistoso","Marathon","2012",2,4,"P"],["2025-11-08","Amistoso","Marathon","2013",2,4,"P"],["2025-11-08","Amistoso","Marathon","2014",9,3,"G"],["2025-11-08","Amistoso","Marathon","2015",3,3,"E"],["2025-11-08","Amistoso","Marathon","2016",2,2,"E"],["2025-11-08","Amistoso","Marathon","2017",3,4,"P"],["2025-11-29","UEFI","River Plate Alberti","2012",3,3,"E"],["2025-11-29","UEFI","River Plate Alberti","2013",4,2,"G"],["2025-11-29","UEFI","River Plate Alberti","2014",4,4,"E"],["2025-11-29","UEFI","River Plate Alberti","2015",2,5,"P"],["2025-11-29","UEFI","River Plate Alberti","2016",1,5,"P"],["2025-11-29","UEFI","River Plate Alberti","2017",2,4,"P"],["2025-12-06","UEFI","Don Napoleón","2012",1,1,"E"],["2025-12-06","UEFI","Don Napoleón","2013",1,1,"E"],["2025-12-06","UEFI","Don Napoleón","2014",1,3,"P"],["2025-12-06","UEFI","Don Napoleón","2015",1,1,"E"],["2025-12-06","UEFI","Don Napoleón","2016",1,1,"E"],["2025-12-06","UEFI","Don Napoleón","2017",1,1,"E"],["2025-12-13","Amistoso","Marathon","2012",3,3,"E"],["2025-12-13","Amistoso","Marathon","2013",0,3,"P"],["2025-12-13","Amistoso","Marathon","2014",5,5,"E"],["2025-12-13","Amistoso","Marathon","2015",3,4,"P"],["2025-12-13","Amistoso","Marathon","2016",4,3,"G"],["2025-12-13","Amistoso","Marathon","2017",1,1,"E"]],"rojo":[["2025-02-22","Amistoso","Club Leones","2012",0,7,"P"],["2025-02-22","Amistoso","Club Leones","2013",4,2,"G"],["2025-02-22","Amistoso","Club Leones","2014",3,1,"G"],["2025-02-22","Amistoso","Club Leones","2015",3,4,"P"],["2025-02-22","Amistoso","Club Leones","2016",2,4,"P"],["2025-02-22","Amistoso","Club Leones","2017",2,3,"P"],["2025-03-08","Amistoso","Flores Club","2012",4,1,"G"],["2025-03-08","Amistoso","Flores Club","2013",4,2,"G"],["2025-03-08","Amistoso","Flores Club","2014",0,1,"P"],["2025-03-08","Amistoso","Flores Club","2015",2,2,"E"],["2025-03-08","Amistoso","Flores Club","2016",3,2,"G"],["2025-03-08","Amistoso","Flores Club","2017",0,5,"P"],["2025-03-15","Amistoso","Suela Dorada","2012",6,5,"G"],["2025-03-15","Amistoso","Suela Dorada","2013",4,4,"E"],["2025-03-15","Amistoso","Suela Dorada","2014",2,0,"G"],["2025-03-15","Amistoso","Suela Dorada","2015",4,4,"E"],["2025-03-15","Amistoso","Suela Dorada","2016",2,1,"G"],["2025-03-15","Amistoso","Suela Dorada","2017",1,2,"P"],["2025-03-29","Amistoso","Club Añasco","2012",2,6,"P"],["2025-03-29","Amistoso","Club Añasco","2013",3,5,"P"],["2025-03-29","Amistoso","Club Añasco","2014",4,4,"E"],["2025-03-29","Amistoso","Club Añasco","2015",3,4,"P"],["2025-03-29","Amistoso","Club Añasco","2016",1,7,"P"],["2025-03-29","Amistoso","Club Añasco","2017",3,4,"P"],["2025-04-05","Amistoso","River Plate Chacabuco R","2012",4,6,"P"],["2025-04-05","Amistoso","River Plate Chacabuco R","2013",8,7,"G"],["2025-04-05","Amistoso","River Plate Chacabuco R","2014",4,5,"P"],["2025-04-05","Amistoso","River Plate Chacabuco R","2015",2,4,"P"],["2025-04-05","Amistoso","River Plate Chacabuco R","2016",2,0,"G"],["2025-04-05","Amistoso","River Plate Chacabuco R","2017",4,4,"E"],["2025-04-12","TABI","Círculo Belgrano","2012",8,2,"G"],["2025-04-12","TABI","Círculo Belgrano","2013",8,5,"G"],["2025-04-12","TABI","Círculo Belgrano","2014",3,3,"E"],["2025-04-12","TABI","Círculo Belgrano","2015",5,6,"P"],["2025-04-12","TABI","Círculo Belgrano","2016",1,3,"P"],["2025-04-12","TABI","Círculo Belgrano","2017",3,0,"G"],["2025-04-18","TABI","Círculo Belgrano","2012",0,1,"P"],["2025-04-18","TABI","Círculo Belgrano","2013",1,12,"P"],["2025-04-18","TABI","Círculo Belgrano","2014",4,1,"G"],["2025-04-18","TABI","Círculo Belgrano","2015",3,4,"P"],["2025-04-18","TABI","Círculo Belgrano","2016",1,8,"P"],["2025-04-18","TABI","Círculo Belgrano","2017",1,1,"E"],["2025-04-26","TABI","Racing Club (VDP)","2012",7,0,"G"],["2025-04-26","TABI","Racing Club (VDP)","2013",9,4,"G"],["2025-04-26","TABI","Racing Club (VDP)","2014",1,0,"G"],["2025-04-26","TABI","Racing Club (VDP)","2015",7,0,"G"],["2025-04-26","TABI","Racing Club (VDP)","2016",8,1,"G"],["2025-04-26","TABI","Racing Club (VDP)","2017",8,0,"G"],["2025-05-10","TABI","Círculo Belgrano","2012",8,3,"G"],["2025-05-10","TABI","Círculo Belgrano","2013",5,3,"G"],["2025-05-10","TABI","Círculo Belgrano","2014",1,3,"P"],["2025-05-10","TABI","Círculo Belgrano","2015",0,3,"P"],["2025-05-10","TABI","Círculo Belgrano","2016",2,2,"E"],["2025-05-10","TABI","Círculo Belgrano","2017",5,7,"P"],["2025-05-17","TABI","Suela Dorada","2012",3,5,"P"],["2025-05-17","TABI","Suela Dorada","2013",5,3,"G"],["2025-05-17","TABI","Suela Dorada","2014",0,4,"P"],["2025-05-17","TABI","Suela Dorada","2015",1,3,"P"],["2025-05-17","TABI","Suela Dorada","2016",1,2,"P"],["2025-05-17","TABI","Suela Dorada","2017",0,2,"P"],["2025-05-24","TABI","Bajo Flores","2012",4,3,"G"],["2025-05-24","TABI","Bajo Flores","2013",5,2,"G"],["2025-05-24","TABI","Bajo Flores","2014",0,1,"P"],["2025-05-24","TABI","Bajo Flores","2015",1,0,"G"],["2025-05-24","TABI","Bajo Flores","2016",5,1,"G"],["2025-05-24","TABI","Bajo Flores","2017",3,1,"G"],["2025-06-07","TABI","Alvear Club","2012",2,1,"G"],["2025-06-07","TABI","Alvear Club","2013",7,2,"G"],["2025-06-07","TABI","Alvear Club","2014",3,2,"G"],["2025-06-07","TABI","Alvear Club","2015",1,1,"E"],["2025-06-07","TABI","Alvear Club","2016",5,1,"G"],["2025-06-07","TABI","Alvear Club","2017",2,0,"G"],["2025-06-14","TABI","El Lucero","2012",4,6,"P"],["2025-06-14","TABI","El Lucero","2013",12,1,"G"],["2025-06-14","TABI","El Lucero","2014",3,5,"P"],["2025-06-14","TABI","El Lucero","2015",3,2,"G"],["2025-06-14","TABI","El Lucero","2016",2,4,"P"],["2025-06-14","TABI","El Lucero","2017",3,0,"G"],["2025-06-21","Amistoso","Villa Mitre","2012",6,3,"G"],["2025-06-21","Amistoso","Villa Mitre","2013",7,3,"G"],["2025-06-21","Amistoso","Villa Mitre","2014",3,5,"P"],["2025-06-21","Amistoso","Villa Mitre","2015",4,2,"G"],["2025-06-21","Amistoso","Villa Mitre","2016",5,1,"G"],["2025-06-21","Amistoso","Villa Mitre","2017",1,4,"P"],["2025-06-28","TABI","Claridad","2012",3,4,"P"],["2025-06-28","TABI","Claridad","2013",6,0,"G"],["2025-06-28","TABI","Claridad","2014",5,0,"G"],["2025-06-28","TABI","Claridad","2015",4,0,"G"],["2025-06-28","TABI","Claridad","2016",3,1,"G"],["2025-06-28","TABI","Claridad","2017",5,1,"G"],["2025-07-05","Amistoso","River Plate Flores","2012",5,3,"G"],["2025-07-05","Amistoso","River Plate Flores","2013",6,2,"G"],["2025-07-05","Amistoso","River Plate Flores","2014",5,4,"G"],["2025-07-05","Amistoso","River Plate Flores","2015",4,2,"G"],["2025-07-05","Amistoso","River Plate Flores","2016",9,0,"G"],["2025-07-05","Amistoso","River Plate Flores","2017",1,0,"G"],["2025-08-09","Amistoso","Suela Dorada","2012",1,4,"P"],["2025-08-09","Amistoso","Suela Dorada","2013",1,4,"P"],["2025-08-09","Amistoso","Suela Dorada","2014",6,1,"G"],["2025-08-09","Amistoso","Suela Dorada","2015",1,3,"P"],["2025-08-09","Amistoso","Suela Dorada","2016",1,3,"P"],["2025-08-09","Amistoso","Suela Dorada","2017",1,3,"P"],["2025-08-23","TABI","Bajo Flores","2012",1,2,"P"],["2025-08-23","TABI","Bajo Flores","2013",10,1,"G"],["2025-08-23","TABI","Bajo Flores","2014",4,6,"P"],["2025-08-23","TABI","Bajo Flores","2015",4,1,"G"],["2025-08-23","TABI","Bajo Flores","2016",2,1,"G"],["2025-08-23","TABI","Bajo Flores","2017",3,1,"G"],["2025-08-30","TABI","Círculo General Belgrano","2012",4,0,"G"],["2025-08-30","TABI","Círculo General Belgrano","2013",8,0,"G"],["2025-08-30","TABI","Círculo General Belgrano","2014",4,0,"G"],["2025-08-30","TABI","Círculo General Belgrano","2015",1,4,"P"],["2025-08-30","TABI","Círculo General Belgrano","2016",1,2,"P"],["2025-08-30","TABI","Círculo General Belgrano","2017",0,4,"P"],["2025-09-06","TABI","El Lucero","2012",3,6,"P"],["2025-09-06","TABI","El Lucero","2013",10,1,"G"],["2025-09-06","TABI","El Lucero","2014",4,1,"G"],["2025-09-06","TABI","El Lucero","2015",7,1,"G"],["2025-09-06","TABI","El Lucero","2016",4,2,"G"],["2025-09-06","TABI","El Lucero","2017",3,0,"G"],["2025-09-13","TABI","Claridad","2012",1,6,"P"],["2025-09-13","TABI","Claridad","2013",7,0,"G"],["2025-09-13","TABI","Claridad","2014",2,0,"G"],["2025-09-13","TABI","Claridad","2015",5,0,"G"],["2025-09-13","TABI","Claridad","2016",4,0,"G"],["2025-09-13","TABI","Claridad","2017",0,2,"P"],["2025-09-20","TABI","Suela Dorada","2012",3,3,"E"],["2025-09-20","TABI","Suela Dorada","2013",3,2,"G"],["2025-09-20","TABI","Suela Dorada","2014",2,4,"P"],["2025-09-20","TABI","Suela Dorada","2015",0,1,"P"],["2025-09-20","TABI","Suela Dorada","2016",1,1,"E"],["2025-09-20","TABI","Suela Dorada","2017",0,4,"P"],["2025-10-04","TABI","Alvear Club","2012",5,2,"G"],["2025-10-04","TABI","Alvear Club","2013",0,3,"P"],["2025-10-04","TABI","Alvear Club","2014",1,2,"P"],["2025-10-04","TABI","Alvear Club","2015",2,1,"G"],["2025-10-04","TABI","Alvear Club","2016",2,0,"G"],["2025-10-04","TABI","Alvear Club","2017",0,4,"P"],["2025-10-04","Amistoso","Alvear Club","2018",3,0,"G"],["2025-10-11","TABI","Claridad","2012",7,8,"P"],["2025-10-11","TABI","Claridad","2013",13,3,"G"],["2025-10-11","TABI","Claridad","2015",8,2,"G"],["2025-10-11","TABI","Claridad","2016",4,1,"G"],["2025-10-11","TABI","Claridad","2017",1,0,"G"],["2025-10-18","TABI","Bajo Flores","2012",3,2,"G"],["2025-10-18","TABI","Bajo Flores","2013",14,1,"G"],["2025-10-18","TABI","Bajo Flores","2014",10,3,"G"],["2025-10-18","TABI","Bajo Flores","2015",6,0,"G"],["2025-10-18","TABI","Bajo Flores","2016",8,2,"G"],["2025-10-18","TABI","Bajo Flores","2017",3,0,"G"],["2025-10-25","TABI","Círculo General Belgrano","2012",6,1,"G"],["2025-10-25","TABI","Círculo General Belgrano","2013",9,0,"G"],["2025-10-25","TABI","Círculo General Belgrano","2014",4,1,"G"],["2025-10-25","TABI","Círculo General Belgrano","2015",1,3,"P"],["2025-10-25","TABI","Círculo General Belgrano","2016",1,2,"P"],["2025-10-25","TABI","Círculo General Belgrano","2017",0,10,"P"],["2025-11-01","TABI","El Lucero","2012",3,6,"P"],["2025-11-01","TABI","El Lucero","2013",6,2,"G"],["2025-11-01","TABI","El Lucero","2014",1,1,"E"],["2025-11-01","TABI","El Lucero","2015",2,1,"G"],["2025-11-01","TABI","El Lucero","2016",0,3,"P"],["2025-11-01","TABI","El Lucero","2017",2,1,"G"],["2025-11-08","TABI","Suela Dorada","2012",5,4,"G"],["2025-11-08","TABI","Suela Dorada","2013",3,2,"G"],["2025-11-08","TABI","Suela Dorada","2014",2,8,"P"],["2025-11-08","TABI","Suela Dorada","2015",2,2,"E"],["2025-11-08","TABI","Suela Dorada","2016",1,3,"P"],["2025-11-08","TABI","Suela Dorada","2017",1,3,"P"],["2025-11-29","TABI","Alvear Club","2012",6,2,"G"],["2025-11-29","TABI","Alvear Club","2013",6,2,"G"],["2025-11-29","TABI","Alvear Club","2014",2,3,"P"],["2025-11-29","TABI","Alvear Club","2015",0,0,"E"],["2025-11-29","TABI","Alvear Club","2016",1,2,"P"],["2025-11-29","TABI","Alvear Club","2017",1,5,"P"],["2025-12-06","TABI","Suela Dorada","2012",1,2,"P"],["2025-12-06","TABI","Suela Dorada","2013",2,1,"G"],["2025-12-06","TABI","Suela Dorada","2014",0,7,"P"],["2025-12-06","TABI","Suela Dorada","2015",1,2,"P"],["2025-12-06","TABI","Suela Dorada","2016",1,2,"P"],["2025-12-06","TABI","Suela Dorada","2017",2,5,"P"]],"violeta":[["2025-03-15","Amistoso","CA Huracán","FF 2009/2010",4,3,"G"],["2025-03-15","Amistoso","CA Huracán","FF 2011/2012",3,1,"G"],["2025-03-15","Amistoso","CA Huracán","FF 2013/2014",1,11,"P"],["2025-03-15","Amistoso","CA Huracán","FF 2014/2015",3,1,"G"],["2025-03-22","LAAMBA","CA Atlanta","FF 2009/2010",4,0,"G"],["2025-03-22","LAAMBA","CA Atlanta","FF 2011/2012",5,0,"G"],["2025-03-22","LAAMBA","CA Atlanta","FF 2013/2014",4,1,"G"],["2025-03-22","LAAMBA","CA Atlanta","FF 2015/2016",2,1,"G"],["2025-03-29","LAAMBA","Defensores Santos Lugares","FF 2009/2010",4,4,"E"],["2025-03-29","LAAMBA","Defensores Santos Lugares","FF 2011/2012",2,1,"G"],["2025-03-29","LAAMBA","Defensores Santos Lugares","FF 2013/2014",3,1,"G"],["2025-03-29","LAAMBA","Defensores Santos Lugares","FF 2015/2016",1,2,"P"],["2025-04-05","Amistoso","Santiaguito de Liniers","FF 2009/2010",3,2,"G"],["2025-04-05","Amistoso","Santiaguito de Liniers","FF 2011/2012",6,0,"G"],["2025-04-05","Amistoso","Santiaguito de Liniers","FF 2013/2014",2,0,"G"],["2025-04-05","Amistoso","Santiaguito de Liniers","FF 2015/2016",1,6,"P"],["2025-04-12","LAAMBA","Fátima","FF 2009/2010",1,4,"P"],["2025-04-12","LAAMBA","Fátima","FF 2011/2012",0,4,"P"],["2025-04-12","LAAMBA","Fátima","FF 2013/2014",0,2,"P"],["2025-04-12","LAAMBA","Fátima","FF 2015/2016",1,3,"P"],["2025-04-26","LAAMBA","CA Atlanta","FF 2009/2010",5,0,"G"],["2025-04-26","LAAMBA","CA Atlanta","FF 2011/2012",6,2,"G"],["2025-04-26","LAAMBA","CA Atlanta","FF 2013/2014",2,3,"P"],["2025-04-26","LAAMBA","CA Atlanta","FF 2015/2016",0,4,"P"],["2025-05-24","LAAMBA","Alvear Club","FF 2009/2010",5,2,"G"],["2025-05-24","LAAMBA","Alvear Club","FF 2011/2012",1,0,"G"],["2025-05-24","LAAMBA","Alvear Club","FF 2013/2014",0,2,"P"],["2025-05-24","LAAMBA","Alvear Club","FF 2015/2016",1,0,"G"],["2025-05-31","LAAMBA","CA Huracán","FF 2009/2010",3,3,"E"],["2025-05-31","LAAMBA","CA Huracán","FF 2011/2012",3,2,"G"],["2025-05-31","LAAMBA","CA Huracán","FF 2013/2014",0,3,"P"],["2025-05-31","LAAMBA","CA Huracán","FF 2015/2016",2,2,"E"],["2025-06-07","LAAMBA","Defensores Santos Lugares","FF 2009/2010",0,3,"P"],["2025-06-07","LAAMBA","Defensores Santos Lugares","FF 2011/2012",2,4,"P"],["2025-06-07","LAAMBA","Defensores Santos Lugares","FF 2013/2014",3,3,"E"],["2025-06-07","LAAMBA","Defensores Santos Lugares","FF 2015/2016",4,1,"G"],["2025-06-14","Amistoso","El Semillero","FF 2009/2010",7,1,"G"],["2025-06-14","Amistoso","El Semillero","FF 2011/2012",4,1,"G"],["2025-06-14","Amistoso","El Semillero","FF 2013/2014",3,0,"G"],["2025-06-14","Amistoso","El Semillero","FF 2016/2017",2,0,"G"],["2025-06-21","LAAMBA","CA Atlanta","FF 2009/2010",5,0,"G"],["2025-06-21","LAAMBA","CA Atlanta","FF 2011/2012",6,0,"G"],["2025-06-21","LAAMBA","CA Atlanta","FF 2013/2014",0,0,"E"],["2025-06-21","LAAMBA","CA Atlanta","FF 2015/2016",3,0,"G"],["2025-06-28","LAAMBA","Alvear Club","FF 2009/2010",5,0,"G"],["2025-06-28","LAAMBA","Alvear Club","FF 2011/2012",6,6,"E"],["2025-06-28","LAAMBA","Alvear Club","FF 2013/2014",2,3,"P"],["2025-06-28","LAAMBA","Alvear Club","FF 2015/2016",1,4,"P"],["2025-06-28","LAAMBA","Alvear Club","FF 2017/2018",1,2,"P"],["2025-07-05","LAAMBA","Talleres Bajo Flores","FF 2009/2010",4,0,"G"],["2025-07-05","LAAMBA","Talleres Bajo Flores","FF 2011/2012",2,1,"G"],["2025-07-05","LAAMBA","Talleres Bajo Flores","FF 2013/2014",0,0,"E"],["2025-07-05","LAAMBA","Talleres Bajo Flores","FF 2015/2016",2,0,"G"],["2025-07-12","LAAMBA","CA Huracán","FF 2009/2010",2,1,"G"],["2025-07-12","LAAMBA","CA Huracán","FF 2011/2012",0,1,"P"],["2025-07-12","LAAMBA","CA Huracán","FF 2013/2014",7,0,"G"],["2025-07-12","LAAMBA","CA Huracán","FF 2015/2016",10,0,"G"],["2025-08-09","LAAMBA","Defensores Santos Lugares","FF 2009/2010",2,2,"E"],["2025-08-09","LAAMBA","Defensores Santos Lugares","FF 2011/2012",6,1,"G"],["2025-08-09","LAAMBA","Defensores Santos Lugares","FF 2013/2014",4,3,"G"],["2025-08-09","LAAMBA","Defensores Santos Lugares","FF 2015/2016",5,3,"G"],["2025-08-23","LAAMBA","Talleres Bajo Flores","FF 2009/2010",3,1,"G"],["2025-08-23","LAAMBA","Talleres Bajo Flores","FF 2011/2012",2,2,"E"],["2025-08-23","LAAMBA","Talleres Bajo Flores","FF 2013/2014",2,2,"E"],["2025-08-23","LAAMBA","Talleres Bajo Flores","FF 2015/2016",3,1,"G"],["2025-08-30","LAAMBA","CA Atlanta","FF 2009/2010",2,2,"E"],["2025-08-30","LAAMBA","CA Atlanta","FF 2011/2012",12,0,"G"],["2025-08-30","LAAMBA","CA Atlanta","FF 2013/2014",4,1,"G"],["2025-08-30","LAAMBA","CA Atlanta","FF 2015/2016",2,0,"G"],["2025-09-07","LAAMBA","Defensores Santos Lugares","FF 2009/2010",2,3,"P"],["2025-09-07","LAAMBA","Defensores Santos Lugares","FF 2011/2012",3,2,"G"],["2025-09-07","LAAMBA","Defensores Santos Lugares","FF 2013/2014",2,3,"P"],["2025-09-07","LAAMBA","Defensores Santos Lugares","FF 2015/2016",6,2,"G"],["2025-09-13","LAAMBA","Alvear Club","FF 2009/2010",2,0,"G"],["2025-09-13","LAAMBA","Alvear Club","FF 2011/2012",2,4,"P"],["2025-09-13","LAAMBA","Alvear Club","FF 2013/2014",0,3,"P"],["2025-09-13","LAAMBA","Alvear Club","FF 2015/2016",2,2,"E"],["2025-09-27","Amistoso","El Semillero","FF 2009/2010",8,0,"G"],["2025-09-27","Amistoso","El Semillero","FF 2011/2012",5,0,"G"],["2025-09-28","LAAMBA","Club Morán","FF 2013/2014",4,2,"G"],["2025-09-28","LAAMBA","Club Morán","FF 2015/2016",0,8,"P"],["2025-10-04","Amistoso","Villa Luro Norte","FF 2009/2010",3,1,"G"],["2025-10-04","Amistoso","Villa Luro Norte","FF 2011/2012",4,4,"E"],["2025-10-04","Amistoso","Villa Luro Norte","FF 2013/2014",3,2,"G"],["2025-10-04","Amistoso","Villa Luro Norte","FF 2015/2016",1,6,"P"],["2025-10-11","LAAMBA","Alvear Club","FF 2011/2012",4,0,"G"],["2025-10-11","LAAMBA","Alvear Club","FF 2013/2014",1,2,"P"],["2025-10-11","LAAMBA","Alvear Club","FF 2015/2016",7,2,"G"],["2025-10-18","LAAMBA","Talleres Bajo Flores","FF 2009/2010",1,0,"G"],["2025-10-18","LAAMBA","Talleres Bajo Flores","FF 2011/2012",1,4,"P"],["2025-10-18","LAAMBA","Talleres Bajo Flores","FF 2013/2014",0,4,"P"],["2025-10-18","LAAMBA","Talleres Bajo Flores","FF 2015/2016",1,1,"E"],["2025-11-01","LAAMBA","CA Atlanta","FF 2009/2010",3,0,"G"],["2025-11-01","LAAMBA","CA Atlanta","FF 2011/2012",2,0,"G"],["2025-11-01","LAAMBA","CA Atlanta","FF 2013/2014",2,0,"G"],["2025-11-08","LAAMBA","Defensores Santos Lugares","FF 2011/2012",3,1,"G"],["2025-11-08","LAAMBA","Defensores Santos Lugares","FF 2013/2014",4,3,"G"],["2025-11-15","LAAMBA","TAZ Juan XXIII","FF 2011/2012",5,3,"G"],["2025-11-15","LAAMBA","TAZ Juan XXIII","FF 2013/2014",3,2,"G"],["2025-11-15","LAAMBA","TAZ Juan XXIII","FF 2015/2016",6,1,"G"],["2025-12-06","Amistoso","CA Gral. Lamadrid","FF 2015/2016",2,2,"E"],["2025-12-06","Amistoso","CA Gral. Lamadrid","FF 2013/2014",0,1,"P"],["2025-12-06","Amistoso","CA Gral. Lamadrid","FF 2011/2012",2,6,"P"],["2025-12-06","Amistoso","CA Gral. Lamadrid","FF 2009/2010",1,3,"P"]],"verde":[["2025-02-22","Amistoso","Club Leones","5ta",3,4,"P"],["2025-02-22","Amistoso","Club Leones","4ta",2,6,"P"],["2025-04-26","Amistoso","Juventud de Monte Castro","5ta",6,1,"G"],["2025-05-17","Amistoso","Asociación Española","5ta",8,7,"G"],["2025-06-14","Amistoso","Master Fútbol","5ta",11,6,"G"],["2025-10-04","Amistoso","Master Fútbol","5ta",3,2,"G"]],"adultas":[]},"roster":{"infantiles":{"2018":[["García, Líam",14,15],["Formoso, Lautaro",9,13],["Ponzo, Estèfano",7,5],["Candiotto, Tiziano",13,3],["González Palacio, Baltazar",6,3],["Carrabs, Dio",9,1],["Chacolla, Isaías",1,1],["Dell Oro Fabricius, Valentino",5,1],["Grinberg, Jairo",3,1],["Bautista, Valentino",1,0],["Cardozo, Luciano",9,0],["Carrizo, Manuel",1,0],["Chung, Lucas",2,0],["Figueroa de los Ríos, Simón",1,0],["Giani, Franco",1,0],["Ibarra Cernea, Bruno",3,0],["Mascolo, Mateo",3,0],["Nuñez, Pilar",3,0],["Palacios, Luciano",1,0],["Ramírez, Lorenzo",9,0],["Ricciardi, Valentino",7,0],["Silva Marzoni, Lohan",1,0],["Torres, Dariel",2,0],["Trinks, Dante",5,0],["Zambrano, Esteban",4,0]]},"blanco":{"2012":[["Carlomagno, Luciano",8,9],["Monti, Francisco",17,9],["Fornés, Joaquín",26,8],["Crigna, Benicio",2,6],["Massa, Gael Tobías",4,4],["Bruni, Lisandro",8,3],["Guido Larrama, Tiziano",24,3],["Gómez, Valentín",4,3],["Martínez, Santiago",1,3],["Carrera, Nicolás",2,2],["Mansilla, Benjamín",1,2],["Novelli, Francisco",21,2],["Olives, Joaquín",19,2],["Yanes, Bautista",3,2],["Balbin, Federico",24,1],["López, Martín",1,1],["Ripoli Romero, Valentino",2,1],["Torres Caramés, Isaías",3,1],["Bonzon, Mariano",1,0],["De Seta, Laureano",1,0],["García Lo Schiavo, Simón",1,0],["García, Sebastián",13,0],["Lencina, Santiago",3,0],["López Genaisir, Tomás",2,0],["Nazzaro, Vito",1,0]],"2013":[["Torres Caramés, Isaías",17,13],["Wahlmann, Simón",8,11],["Lencina, Santiago",29,10],["Villaverde Perazzo, Pedro",25,9],["Campos, Darío",15,7],["Verdugo, Tiziano",22,6],["Anfuso, Francisco",20,5],["López Genaisir, Tomás",20,5],["López, Lautaro",3,5],["Facciuto, Francisco",18,2],["García Lo Schiavo, Simón",26,2],["Fornés, Joaquín",1,0],["Guido Larrama, Tiziano",1,0],["Gómez, Valentín",1,0],["Monti, Francisco",1,0],["Moreno Bartomeu, Augusto",2,0],["Orsi, Felipe",1,0],["Puppi, Pedro",1,0],["Reck Diez, Danilo",1,0],["Rey, Fabricio Gael",6,0],["Sodini, Tomás",9,0],["Tortorello, Lautaro",1,0]],"2014":[["Díaz Palazzo, Francisco",23,17],["Aranda Abad, Tomás",26,6],["Rioja, Daniel",5,4],["Almirón Soler, Tobías",13,3],["García Orozco, Luciano",4,3],["Calzone, Fermín",2,2],["Carrasco, Juan Cruz",3,2],["Chaves, Augusto",1,2],["Lencina, Santiago",2,2],["Messina, Facundo",19,2],["Bledel, Gonzalo",20,1],["García Lo Schiavo, Simón",1,1],["Iglesias, Simón",1,1],["Nicotera, Leonel Bautista",2,1],["Torres Caramés, Isaías",1,1],["Tortosa, Franco",13,1],["Aga, Sebastián",7,0],["Anfuso, Francisco",1,0],["Candiotto, Lautaro",19,0],["Chacolla, Marcos",10,0],["Di Palma, Luca",3,0],["Espínola Iriarte, Cristian",12,0],["Fusi, Agustín",1,0],["Galer, Manuel",2,0],["Garbini Seijo, Ulises",2,0],["Gervasi, Benjamín",1,0],["Nicoletti, Robert",2,0],["Rodríguez Valenti, Benjamín",1,0],["Tejada, Valentino",1,0]],"2015":[["Aga, Sebastián",22,16],["Nicotera, Leonel Bautista",27,10],["Galer, Manuel",24,7],["Lozano Irace, Benjamín",19,7],["Carrasco, Juan Cruz",20,5],["Battistotti, Gino",1,2],["Carrera, Luiggi",1,2],["Pulice, Ciro",1,2],["Rodríguez Valenti, Benjamín",18,2],["Coronel, Ramiro",1,1],["Fontana Ponzo, Bautista",26,1],["Messina, Facundo",1,1],["Tejada, Valentino",22,1],["Viegas Gago, Valentino",1,1],["Cuneo, Tomás",1,0],["D' Eramo, Ramiro",1,0],["Di Meglio, Valentino",27,0],["Gauna Guerra, Benjamín",10,0],["Gervasi, Benjamín",1,0],["Jeandet, Francisco",22,0],["López, Maximiliano",27,0],["Varela, Facundo",3,0]],"2016":[["Morales, Bautista",21,31],["Castilla, Moro",13,17],["Nicotera, Leonel Bautista",8,10],["Cerviño, Franco",13,9],["Pajés Jmelnitsky, Santino",7,4],["Saragó, Noah",10,4],["Carrasco, Juan Cruz",3,2],["Jeandet, Francisco",4,2],["Martínez, Benicio",4,2],["Petersen, Tiberio",2,2],["Robles, Lautaro",25,2],["Didari, Santino",2,1],["Etter Cicerchia, Juan Manuel",3,1],["Rocchi, Simón",1,1],["Rodríguez Valenti, Benjamín",2,1],["Batista, Benjamín",17,0],["Bidoglio, Juan Cruz",1,0],["Camarotta, Benicio",1,0],["Chiófalo, Francisco",26,0],["Di Meglio, Valentino",1,0],["Ferrari, Gianluca",6,0],["Fontana Ponzo, Bautista",1,0],["Galer, Manuel",2,0],["Gauna Guerra, Benjamín",1,0],["González Palacio, Valentín",19,0],["González, Matías Enoc",6,0],["Larrosa Verlini, Joaquín",4,0],["Lozano Irace, Benjamín",1,0],["López, Maximiliano",1,0],["Mansilla, Bautista",1,0],["Matozza Bordón, Ignacio",1,0],["Santamaría, Leonel",2,0],["Tejada, Valentino",1,0]],"2017":[["Formoso, Lautaro",8,8],["Galvagno, Ulises",2,5],["Ramos Miranda, Benjamín",1,5],["García, Líam",9,4],["Morales, Bautista",2,3],["Carrabs, Dio",9,2],["Chacolla, Isaías",7,2],["González Palacio, Baltazar",9,2],["Grillo, Clementina",1,1],["Lanfranco, Benjamín",2,1],["Ponzo, Estèfano",3,1],["Santamaría, Leonel",11,1],["Silva Marzoni, Lohan",2,1],["Torres Caramés, Josué",4,1],["Caimi, Agustín",1,0],["Candiotto, Tiziano",11,0],["Ducasse, Amalia",1,0],["Figueroa de los Ríos, Simón",14,0],["Forcinito, Francesca",1,0],["Francica, Trinidad",1,0],["Giglio, Santino",1,0],["Guerrero, Román",1,0],["Lo Tartaro, Francesco",2,0],["Migliaro, Luca",2,0],["Nigro Unco, Santiago",5,0],["Puleo Rivas, Santiago",2,0],["Queiróz, Agustín",10,0],["Ramírez, Lorenzo",1,0],["Ricciardi, Valentino",1,0],["Rodrigues Correia, Estefanía",1,0],["Sande Feliu, Federico",4,0],["Serra, Pedro",1,0],["Zambrano, Esteban",2,0]]},"negro":{"2012":[["López, Martín",27,19],["Martínez, Santiago",26,13],["Ripoli Romero, Valentino",22,13],["Mansilla, Benjamín",17,12],["Girardi, Matías",24,5],["Nazzaro, Vito",29,4],["Parola, Matías",19,4],["Mener Legiero, Benjamín",23,2],["Badr, Gamal",20,1],["De Seta, Laureano",1,1],["Ayuch, Samir",11,0],["Balbin, Federico",1,0],["Carlomagno, Luciano",1,0],["Guido Larrama, Tiziano",1,0],["Monti, Francisco",1,0],["Tortorello, Lautaro",2,0]],"2013":[["Wahlmann, Simón",20,9],["López Genaisir, Tomás",8,8],["Roldán, Joaquín",16,7],["Moreno Bartomeu, Augusto",17,6],["Aronberg, Thiago",14,4],["Reck Diez, Danilo",3,4],["Torres Caramés, Isaías",4,4],["Mazzini, Eduardo",12,3],["Sodini, Tomás",18,3],["Díaz Steckler, Dante",20,2],["Calzone, Fermín",1,1],["Chaves, Augusto",2,1],["López, Lautaro",1,1],["Orsi, Felipe",2,1],["Regina, Joaquín",13,1],["Robledo Bailán, Benjamín",3,1],["Befaro, Leandro",23,0],["García Lo Schiavo, Simón",1,0],["Lencina, Santiago",1,0],["Rioja, Daniel",1,0],["Tortorello, Lautaro",26,0],["Verdugo, Tiziano",1,0],["Villaverde Perazzo, Pedro",2,0]],"2014":[["Chaves, Augusto",18,30],["Calzone, Fermín",26,24],["Mazzini, Eduardo",27,24],["Gennasi, Gabriel",28,21],["Robledo Bailán, Benjamín",27,11],["Rioja, Daniel",25,6],["Nicoletti, Robert",28,5],["Garbini Seijo, Ulises",29,3],["García Orozco, Luciano",2,2],["Bledel, Gonzalo",1,0],["Borrajo, Pedro",1,0],["Carrera, Luiggi",1,0]],"2015":[["Carrera, Luiggi",24,24],["Battistotti, Gino",24,17],["Pulice, Ciro",25,9],["Bruno Giannini, Máximo",11,5],["Cuneo, Tomás",13,5],["Viegas Gago, Valentino",28,5],["Coronel, Ramiro",27,4],["Martínez Saavedra, León",1,3],["D' Eramo, Ramiro",28,1],["Etter Cicerchia, Juan Manuel",1,1],["Gazzia Stremiz, Juan Pablo",1,1],["Lozano Irace, Benjamín",2,1],["Rioja, Daniel",1,1],["Aga, Sebastián",1,0],["Di Lorenzo, Ramiro",1,0],["Didari, Renzo",1,0],["Didari, Santino",1,0],["Gervasi, Benjamín",2,0],["López, Maximiliano",1,0],["Pettinato, Lucas",1,0],["Tejada, Valentino",2,0],["Varela, Facundo",22,0]],"2016":[["Didari, Santino",25,17],["Etter Cicerchia, Juan Manuel",26,17],["Petersen, Tiberio",15,9],["Befaro, Dante",21,6],["Gennasi, Tiziano",26,3],["Larrosa Verlini, Joaquín",22,2],["Alberti Inés, Lisandro",15,1],["Castilla, Moro",1,1],["Morales, Bautista",2,1],["Sande Feliu, Federico",2,1],["Saragó, Noah",4,1],["Arana, Nicolás",1,0],["Bidoglio, Juan Cruz",1,0],["Caimi, Agustín",1,0],["Didari, Renzo",16,0],["Figueroa de los Ríos, Simón",1,0],["González Palacio, Valentín",2,0],["González, Matías Enoc",14,0],["Lo Tartaro, Francesco",10,0],["Matozza Bordón, Ignacio",1,0],["Rocchi, Simón",1,0],["Serra, Pedro",1,0]],"2017":[["Serra, Pedro",22,20],["Silva Marzoni, Lohan",25,6],["Ramos Miranda, Benjamín",13,4],["Sande Feliu, Federico",10,4],["Caimi, Agustín",2,2],["Etter Cicerchia, Juan Manuel",1,2],["Lanfranco, Benjamín",2,1],["Moraña, Jaco",20,1],["Ponzo, Estèfano",1,1],["Puleo Rivas, Santiago",2,1],["Santamaría, Leonel",13,1],["Bruni, Lorenzo",4,0],["Carrabs, Dio",2,0],["Figueroa de los Ríos, Simón",11,0],["Galvagno, Ulises",1,0],["Giglio, Santino",1,0],["González Palacio, Baltazar",2,0],["Guerrero, Román",17,0],["Lo Tartaro, Francesco",19,0],["Migliaro, Luca",6,0],["Nigro Unco, Santiago",1,0],["Queiróz, Agustín",1,0],["Rossi, Joaquín",1,0]]},"rojo":{"2012":[["Kunzmann, Vigo",22,29],["Ferrer, Bautista",29,20],["Gros, Luca",23,17],["De Seta, Laureano",29,15],["Pane Taján, Pedro",23,7],["Biragnet, Gonzalo",13,6],["Liporace Vahedzian, Valentino",26,6],["Pisandelli, Franco",6,5],["Orsini, Agustín",3,4],["Riondini, Santiago",3,3],["Chiodi, Benjamín",1,1],["López, Lautaro",1,1],["Orsi, Felipe",2,1],["Fornés, Joaquín",1,0],["Girardi, Matías",1,0],["Rondinelli, Gianfranco",1,0],["Videla Marrón, Juan Cruz",21,0]],"2013":[["Gandini, Bruno",27,71],["Reck Diez, Danilo",30,30],["Orsini, Agustín",26,25],["López, Lautaro",25,23],["Riondini, Santiago",26,10],["Kunzmann, Vigo",10,9],["Orsi, Felipe",30,8],["Fortunato Tobio, Marco",11,6],["Azocar González, Noah",5,1],["Chiodi, Benjamín",1,0],["Ferrer, Bautista",2,0],["Fusi, Agustín",4,0],["Gros, Luca",2,0],["Moreno Bartomeu, Augusto",3,0],["Pane Taján, Pedro",1,0],["Tortorello, Lautaro",1,0]],"2014":[["Azocar González, Noah",18,21],["García Orozco, Luciano",25,17],["Ferrer, Mateo",25,9],["Martínez Saavedra, León",26,9],["Di Lorenzo, Ramiro",23,6],["Fusi, Agustín",28,4],["Di Palma, Luca",23,3],["Gloazzo Rombola, Dante",7,3],["Mazzini, Eduardo",1,1],["Reck Diez, Danilo",1,1],["Calzone, Fermín",1,0],["Ferrer, Bautista",1,0],["Garbini Seijo, Ulises",1,0],["Gazzia Stremiz, Juan Pablo",2,0],["Gennasi, Gabriel",1,0],["Iglesias, Simón",11,0],["Moreno Bartomeu, Augusto",1,0],["Nicoletti, Robert",1,0],["Robledo Bailán, Benjamín",3,0],["Álvarez, Mailo",2,0]],"2015":[["Gazzia Stremiz, Juan Pablo",28,21],["Martínez Saavedra, León",29,19],["Ferrer, Mateo",29,15],["Di Lorenzo, Ramiro",28,13],["Gervasi, Benjamín",29,7],["Iglesias, Simón",17,3],["Carrera, Luiggi",2,2],["Pettinato, Lucas",27,2],["Álvarez, Mailo",22,2],["Galer, Manuel",1,1],["Bidoglio, Juan Cruz",1,0],["Carrasco, Juan Cruz",1,0],["Coronel, Ramiro",1,0],["D' Eramo, Ramiro",1,0],["Fusi, Agustín",1,0],["García Orozco, Luciano",1,0],["Matozza Bordón, Ignacio",4,0],["Matozza Bordón, Leandro",1,0]],"2016":[["Rocchi, Simón",29,25],["Bidoglio, Juan Cruz",26,14],["Martínez, Benicio",27,10],["Mansilla, Bautista",17,9],["Mazzini, Agustín",25,9],["Navía, Benjamín",24,5],["Caimi, Agustín",24,3],["Arana, Nicolás",6,1],["Etter Cicerchia, Juan Manuel",2,1],["Gervasi, Benjamín",1,1],["Morales, Bautista",2,1],["Didari, Renzo",1,0],["Didari, Santino",1,0],["Gennasi, Tiziano",1,0],["Martínez Resnikoff, Mateo",1,0],["Matozza Bordón, Ignacio",28,0],["Petersen, Tiberio",1,0],["Puleo Rivas, Santiago",1,0],["Saragó, Noah",1,0]],"2017":[["Caimi, Agustín",24,12],["Lanfranco, Benjamín",16,7],["Ramos Miranda, Benjamín",18,7],["Puleo Rivas, Santiago",19,6],["Rossi, Joaquín",13,6],["Galvagno, Ulises",12,4],["Serra, Pedro",2,3],["Giglio, Santino",15,2],["Chacolla, Isaías",5,1],["Martínez, Benicio",12,1],["Mazzini, Agustín",1,1],["Migliaro, Luca",14,1],["Ponzo, Estèfano",9,1],["Arana, Nicolás",1,0],["Bidoglio, Juan Cruz",1,0],["Carrabs, Dio",5,0],["Dell Oro Fabricius, Valentino",1,0],["Didari, Renzo",1,0],["Didari, Santino",1,0],["Figueroa de los Ríos, Simón",1,0],["Formoso, Lautaro",5,0],["García, Líam",1,0],["Lo Tartaro, Francesco",6,0],["Mansilla, Bautista",5,0],["Moraña, Jaco",1,0],["Navía, Benjamín",1,0],["Nigro Unco, Santiago",1,0],["Rocchi, Simón",1,0],["Sande Feliu, Federico",1,0],["Silva Marzoni, Lohan",3,0]]},"violeta":{"FF 2009/2010":[["Battaglini, Catalina",22,32],["Sotelo, Valentina",22,12],["Cugliari, Francesca",17,11],["Ricciardini, Jazmín",19,8],["García Orozco, Belén",22,6],["Godoy, Diana",23,2],["Mieres, Valentina",1,2],["Santillán, Melani",20,2],["Piacentini Nuñez, Yoko",2,1],["Di Lorenzo, Malena",1,0],["Galeano, Romina",1,0],["Guerra, Valentina",7,0],["Miranda, Milena",20,0]],"FF 2011/2012":[["Battaglini, Catalina",25,35],["Ricciardini, Jazmín",24,20],["García Orozco, Belén",24,11],["Mieres, Valentina",18,5],["González Couyet, Victoria",22,4],["Piacentini Nuñez, Yoko",21,4],["Sotelo, Valentina",8,4],["Medina Ricci, María Pía",21,3],["Carrizo, Renata",1,1],["Martínez, Delfina",21,1],[", Samantha",1,0],["Di Lello, Maite",1,0],["Di Lorenzo, Malena",22,0],["Di Stefano, Morena",18,0],["Draghi, Paloma",1,0],["Godoy, Diana",1,0],["Guerra, Valentina",1,0],["Gutemberg, Sofia",1,0],["Quispe, Valentina",5,0],["Santillán, Melani",1,0]],"FF 2013/2014":[["Cugliari, Federica",22,10],["Irala Godoy, Genesis",17,10],["Carrizo, Renata",26,7],["Caruso, Catalina",23,7],["Gutemberg, Sofia",25,5],["Zanella, Isabella",3,4],["Salvatierra, Isabella",3,3],["Beer, Emma",27,2],["Draghi, Paloma",22,2],["Godoy, Genesis",2,2],["Piacentini Nuñez, Yoko",2,2],["Burgos Noguera, Martina",7,0],["Casazza, Victoria",1,0],["Di Lorenzo, Malena",1,0],["Galvano González, Ludmila",20,0],["Martínez, Delfina",3,0],["Parodi, Matilda",5,0],["Rodríguez, Sophia",1,0]],"FF 2015/2016":[["Salvatierra, Isabella",20,21],["Rodrigues Correia, Estefanía",15,10],["Grillo, Clementina",19,9],["Caruso, Catalina",7,4],["La Ruffa, Felicitas",15,2],["Parodi, Matilda",20,2],["Zanella, Isabella",5,2],["Ducasse, Amalia",13,1],["Francica, Trinidad",8,1],["De Martino, Juana",7,0],["Etter Cicerchia, Esmeralda",7,0],["Forcinito, Francesca",6,0],["Krimer, Helena",1,0],["Luna, Alma",1,0],["Nuñez, Pilar",5,0],["Rodríguez, Julieta",2,0],["Zapata, Camila",1,0]],"FF 2017/2018":[["Rodrigues Correia, Estefanía",1,1],["Caballero, Lucía",1,0],["Ducasse, Amalia",1,0],["Forcinito, Francesca",1,0],["Francica, Trinidad",1,0],["Rodríguez, Julieta",1,0],["Zapata, Camila",1,0]]},"verde":{"4ta":[["Medina, Nicolás",1,1],["Arias, Borja",1,0],["Colli, Bautista",1,0],["Fassi, Giovanni",1,0],["Lediuk, Thomas",1,0],["Reinoso, Santino",1,0],["Salinas, Felipe",1,0]],"5ta":[["Carrera, Nicolás",4,6],["Arias, Borja",5,4],["Cerezo, Manuel",2,4],["Caneda, Santiago",1,3],["Pérez, Francisco",1,3],["Colli, Bautista",1,2],["Fernández Calçada, Gonzalo",3,2],["Nadal, Manuel",1,2],["Fábregas Guzmán, Tomás",1,1],["Medina, Nicolás",2,1],["Barrionuevo, Tiziano",1,0],["Benincasa, Tiago",1,0],["Carrizo Bonelli, Tadeo",1,0],["Crigna, Benicio",1,0],["Fassi, Giovanni",1,0],["Fábregas Guzmán, Matías",2,0],["Gros, Luca",1,0],["Lediuk, Thomas",2,0],["Reinoso, Santino",1,0],["Rocchi, Santino",1,0],["Rocchi, Simón",2,0],["Santillán, Máximo",1,0],["Yanes, Bautista",4,0]]},"adultas":{}}}
+{
+  "temporada": 2025,
+  "fuente": "Mega Villa Luro 2025 _ Base.xlsx | Base de Datos",
+  "teams": {
+    "infantiles": {
+      "icon": "⚽",
+      "color": "#cca300",
+      "title": "Mega Infantiles",
+      "sub": "Temporada 2025",
+      "fem": false
+    },
+    "blanco": {
+      "icon": "⚽",
+      "color": "#ffffff",
+      "title": "Mega Villa Luro Blanco",
+      "sub": "Temporada 2025",
+      "fem": false
+    },
+    "negro": {
+      "icon": "⚽",
+      "color": "#111111",
+      "title": "Mega Villa Luro Negro",
+      "sub": "Temporada 2025",
+      "fem": false
+    },
+    "rojo": {
+      "icon": "⚽",
+      "color": "#d81e2d",
+      "title": "Mega Villa Luro Rojo",
+      "sub": "Temporada 2025",
+      "fem": false
+    },
+    "violeta": {
+      "icon": "⚽",
+      "color": "#cb6ce6",
+      "title": "Mega Villa Luro Violeta",
+      "sub": "Temporada 2025",
+      "fem": true
+    },
+    "verde": {
+      "icon": "⚽",
+      "color": "#1e8e4e",
+      "title": "Mega Villa Luro Verde",
+      "sub": "Temporada 2025",
+      "fem": false
+    },
+    "adultas": {
+      "icon": "⚽",
+      "color": "#8c52ff",
+      "title": "Mega Villa Luro Adultas",
+      "sub": "Temporada 2025",
+      "fem": true
+    }
+  },
+  "matches": {
+    "infantiles": [
+      [
+        "2025-03-29",
+        "Amistoso",
+        "Club Añasco",
+        "2018",
+        0,
+        4,
+        "P"
+      ],
+      [
+        "2025-04-05",
+        "Amistoso",
+        "Toque y Toque",
+        "2018",
+        5,
+        2,
+        "G"
+      ],
+      [
+        "2025-04-12",
+        "Amistoso",
+        "Marathon",
+        "2018",
+        1,
+        3,
+        "P"
+      ],
+      [
+        "2025-05-10",
+        "EFA",
+        "Marathon",
+        "2018",
+        2,
+        4,
+        "P"
+      ],
+      [
+        "2025-06-21",
+        "Amistoso",
+        "Villa Mitre",
+        "2018",
+        5,
+        0,
+        "G"
+      ],
+      [
+        "2025-06-28",
+        "Amistoso",
+        "Club Leones",
+        "2018",
+        4,
+        4,
+        "E"
+      ],
+      [
+        "2025-09-13",
+        "Amistoso",
+        "Master Fútbol",
+        "2018",
+        0,
+        0,
+        "E"
+      ],
+      [
+        "2025-09-27",
+        "Amistoso",
+        "Villa Mitre",
+        "2018",
+        4,
+        2,
+        "G"
+      ],
+      [
+        "2025-10-11",
+        "Amistoso",
+        "Claridad",
+        "2018",
+        3,
+        3,
+        "E"
+      ],
+      [
+        "2025-11-01",
+        "Amistoso",
+        "Agronomía Central",
+        "2018",
+        1,
+        2,
+        "P"
+      ],
+      [
+        "2025-11-08",
+        "Amistoso",
+        "Gral. Villa Mitre",
+        "2018",
+        2,
+        5,
+        "P"
+      ],
+      [
+        "2025-11-29",
+        "Amistoso",
+        "Club Leones",
+        "2018",
+        4,
+        0,
+        "G"
+      ],
+      [
+        "2025-12-06",
+        "Amistoso",
+        "Club Leones",
+        "2018",
+        3,
+        1,
+        "G"
+      ]
+    ],
+    "blanco": [
+      [
+        "2025-03-15",
+        "Amistoso",
+        "Club Leones",
+        "2012",
+        1,
+        5,
+        "P"
+      ],
+      [
+        "2025-03-15",
+        "Amistoso",
+        "Club Leones",
+        "2013",
+        4,
+        5,
+        "P"
+      ],
+      [
+        "2025-03-15",
+        "Amistoso",
+        "Club Leones",
+        "2014",
+        3,
+        2,
+        "G"
+      ],
+      [
+        "2025-03-15",
+        "Amistoso",
+        "Club Leones",
+        "2015",
+        0,
+        8,
+        "P"
+      ],
+      [
+        "2025-03-15",
+        "Amistoso",
+        "Club Leones",
+        "2016",
+        0,
+        6,
+        "P"
+      ],
+      [
+        "2025-03-15",
+        "Amistoso",
+        "Club Leones",
+        "2017",
+        2,
+        1,
+        "G"
+      ],
+      [
+        "2025-03-22",
+        "EFA",
+        "Instituto Orsino",
+        "2013",
+        1,
+        3,
+        "P"
+      ],
+      [
+        "2025-03-22",
+        "EFA",
+        "Instituto Orsino",
+        "2014",
+        1,
+        5,
+        "P"
+      ],
+      [
+        "2025-03-22",
+        "EFA",
+        "Instituto Orsino",
+        "2015",
+        1,
+        6,
+        "P"
+      ],
+      [
+        "2025-03-22",
+        "EFA",
+        "Instituto Orsino",
+        "2016",
+        2,
+        2,
+        "E"
+      ],
+      [
+        "2025-03-22",
+        "EFA",
+        "Instituto Orsino",
+        "2017",
+        7,
+        2,
+        "G"
+      ],
+      [
+        "2025-03-29",
+        "EFA",
+        "Asociación Española",
+        "2012",
+        3,
+        7,
+        "P"
+      ],
+      [
+        "2025-03-29",
+        "EFA",
+        "Asociación Española",
+        "2013",
+        2,
+        6,
+        "P"
+      ],
+      [
+        "2025-03-29",
+        "EFA",
+        "Asociación Española",
+        "2014",
+        1,
+        2,
+        "P"
+      ],
+      [
+        "2025-03-29",
+        "EFA",
+        "Asociación Española",
+        "2015",
+        0,
+        2,
+        "P"
+      ],
+      [
+        "2025-03-29",
+        "EFA",
+        "Asociación Española",
+        "2016",
+        3,
+        4,
+        "P"
+      ],
+      [
+        "2025-04-05",
+        "EFA",
+        "Toque y Toque",
+        "2012",
+        3,
+        2,
+        "G"
+      ],
+      [
+        "2025-04-05",
+        "EFA",
+        "Toque y Toque",
+        "2013",
+        2,
+        2,
+        "E"
+      ],
+      [
+        "2025-04-05",
+        "EFA",
+        "Toque y Toque",
+        "2014",
+        4,
+        6,
+        "P"
+      ],
+      [
+        "2025-04-05",
+        "EFA",
+        "Toque y Toque",
+        "2015",
+        3,
+        5,
+        "P"
+      ],
+      [
+        "2025-04-05",
+        "EFA",
+        "Toque y Toque",
+        "2016",
+        9,
+        1,
+        "G"
+      ],
+      [
+        "2025-04-12",
+        "EFA",
+        "Marathon",
+        "2012",
+        1,
+        4,
+        "P"
+      ],
+      [
+        "2025-04-12",
+        "EFA",
+        "Marathon",
+        "2013",
+        0,
+        4,
+        "P"
+      ],
+      [
+        "2025-04-12",
+        "EFA",
+        "Marathon",
+        "2014",
+        1,
+        1,
+        "E"
+      ],
+      [
+        "2025-04-12",
+        "EFA",
+        "Marathon",
+        "2015",
+        1,
+        5,
+        "P"
+      ],
+      [
+        "2025-04-12",
+        "EFA",
+        "Marathon",
+        "2016",
+        3,
+        3,
+        "E"
+      ],
+      [
+        "2025-04-26",
+        "EFA",
+        "Juventud de Monte Castro",
+        "2012",
+        3,
+        3,
+        "E"
+      ],
+      [
+        "2025-04-26",
+        "EFA",
+        "Juventud de Monte Castro",
+        "2013",
+        2,
+        2,
+        "E"
+      ],
+      [
+        "2025-04-26",
+        "EFA",
+        "Juventud de Monte Castro",
+        "2014",
+        2,
+        4,
+        "P"
+      ],
+      [
+        "2025-04-26",
+        "EFA",
+        "Juventud de Monte Castro",
+        "2015",
+        3,
+        0,
+        "G"
+      ],
+      [
+        "2025-04-26",
+        "EFA",
+        "Juventud de Monte Castro",
+        "2016",
+        4,
+        7,
+        "P"
+      ],
+      [
+        "2025-05-10",
+        "EFA",
+        "Marathon",
+        "2012",
+        1,
+        6,
+        "P"
+      ],
+      [
+        "2025-05-10",
+        "EFA",
+        "Marathon",
+        "2013",
+        0,
+        6,
+        "P"
+      ],
+      [
+        "2025-05-10",
+        "EFA",
+        "Marathon",
+        "2014",
+        0,
+        1,
+        "P"
+      ],
+      [
+        "2025-05-10",
+        "EFA",
+        "Marathon",
+        "2015",
+        1,
+        6,
+        "P"
+      ],
+      [
+        "2025-05-10",
+        "EFA",
+        "Marathon",
+        "2016",
+        7,
+        1,
+        "G"
+      ],
+      [
+        "2025-05-17",
+        "EFA",
+        "Asociación Española",
+        "2012",
+        1,
+        6,
+        "P"
+      ],
+      [
+        "2025-05-17",
+        "EFA",
+        "Asociación Española",
+        "2013",
+        3,
+        4,
+        "P"
+      ],
+      [
+        "2025-05-17",
+        "EFA",
+        "Asociación Española",
+        "2014",
+        2,
+        6,
+        "P"
+      ],
+      [
+        "2025-05-17",
+        "EFA",
+        "Asociación Española",
+        "2015",
+        3,
+        0,
+        "G"
+      ],
+      [
+        "2025-05-17",
+        "EFA",
+        "Asociación Española",
+        "2016",
+        6,
+        1,
+        "G"
+      ],
+      [
+        "2025-05-31",
+        "EFA",
+        "Unión Argentina",
+        "2012",
+        3,
+        6,
+        "P"
+      ],
+      [
+        "2025-05-31",
+        "EFA",
+        "Unión Argentina",
+        "2013",
+        4,
+        1,
+        "G"
+      ],
+      [
+        "2025-05-31",
+        "EFA",
+        "Unión Argentina",
+        "2014",
+        2,
+        4,
+        "P"
+      ],
+      [
+        "2025-05-31",
+        "EFA",
+        "Unión Argentina",
+        "2015",
+        2,
+        1,
+        "G"
+      ],
+      [
+        "2025-05-31",
+        "EFA",
+        "Unión Argentina",
+        "2016",
+        3,
+        6,
+        "P"
+      ],
+      [
+        "2025-05-31",
+        "EFA",
+        "Unión Argentina",
+        "2017",
+        2,
+        9,
+        "P"
+      ],
+      [
+        "2025-06-07",
+        "EFA",
+        "Club Añasco",
+        "2012",
+        1,
+        10,
+        "P"
+      ],
+      [
+        "2025-06-07",
+        "EFA",
+        "Club Añasco",
+        "2013",
+        0,
+        5,
+        "P"
+      ],
+      [
+        "2025-06-07",
+        "EFA",
+        "Club Añasco",
+        "2014",
+        1,
+        3,
+        "P"
+      ],
+      [
+        "2025-06-07",
+        "EFA",
+        "Club Añasco",
+        "2015",
+        0,
+        3,
+        "P"
+      ],
+      [
+        "2025-06-07",
+        "EFA",
+        "Club Añasco",
+        "2016",
+        3,
+        3,
+        "E"
+      ],
+      [
+        "2025-06-14",
+        "Amistoso",
+        "Master Fútbol",
+        "2012",
+        8,
+        4,
+        "G"
+      ],
+      [
+        "2025-06-14",
+        "Amistoso",
+        "Master Fútbol",
+        "2013",
+        1,
+        4,
+        "P"
+      ],
+      [
+        "2025-06-14",
+        "Amistoso",
+        "Master Fútbol",
+        "2014",
+        4,
+        3,
+        "G"
+      ],
+      [
+        "2025-06-14",
+        "Amistoso",
+        "Master Fútbol",
+        "2015",
+        8,
+        5,
+        "G"
+      ],
+      [
+        "2025-06-14",
+        "Amistoso",
+        "Master Fútbol",
+        "2016",
+        0,
+        6,
+        "P"
+      ],
+      [
+        "2025-06-14",
+        "Amistoso",
+        "Master Fútbol",
+        "2017",
+        1,
+        6,
+        "P"
+      ],
+      [
+        "2025-06-21",
+        "EFA",
+        "Toque y Toque",
+        "2012",
+        1,
+        3,
+        "P"
+      ],
+      [
+        "2025-06-21",
+        "EFA",
+        "Toque y Toque",
+        "2013",
+        3,
+        1,
+        "G"
+      ],
+      [
+        "2025-06-21",
+        "EFA",
+        "Toque y Toque",
+        "2014",
+        7,
+        3,
+        "G"
+      ],
+      [
+        "2025-06-21",
+        "EFA",
+        "Toque y Toque",
+        "2015",
+        5,
+        4,
+        "G"
+      ],
+      [
+        "2025-06-21",
+        "EFA",
+        "Toque y Toque",
+        "2016",
+        1,
+        5,
+        "P"
+      ],
+      [
+        "2025-06-21",
+        "EFA",
+        "Toque y Toque",
+        "2017",
+        3,
+        4,
+        "P"
+      ],
+      [
+        "2025-06-28",
+        "EFA",
+        "Club Leones",
+        "2012",
+        1,
+        7,
+        "P"
+      ],
+      [
+        "2025-06-28",
+        "EFA",
+        "Club Leones",
+        "2013",
+        3,
+        1,
+        "G"
+      ],
+      [
+        "2025-06-28",
+        "EFA",
+        "Club Leones",
+        "2014",
+        1,
+        6,
+        "P"
+      ],
+      [
+        "2025-06-28",
+        "EFA",
+        "Club Leones",
+        "2015",
+        0,
+        3,
+        "P"
+      ],
+      [
+        "2025-06-28",
+        "EFA",
+        "Club Leones",
+        "2016",
+        5,
+        1,
+        "G"
+      ],
+      [
+        "2025-07-05",
+        "EFA",
+        "Unión Argentina",
+        "2012",
+        4,
+        9,
+        "P"
+      ],
+      [
+        "2025-07-05",
+        "EFA",
+        "Unión Argentina",
+        "2013",
+        2,
+        3,
+        "P"
+      ],
+      [
+        "2025-07-05",
+        "EFA",
+        "Unión Argentina",
+        "2014",
+        1,
+        2,
+        "P"
+      ],
+      [
+        "2025-07-05",
+        "EFA",
+        "Unión Argentina",
+        "2015",
+        1,
+        4,
+        "P"
+      ],
+      [
+        "2025-07-05",
+        "EFA",
+        "Unión Argentina",
+        "2016",
+        1,
+        7,
+        "P"
+      ],
+      [
+        "2025-07-05",
+        "EFA",
+        "Unión Argentina",
+        "2017",
+        4,
+        5,
+        "P"
+      ],
+      [
+        "2025-07-12",
+        "EFA",
+        "Unión Argentina",
+        "2012",
+        2,
+        2,
+        "E"
+      ],
+      [
+        "2025-07-12",
+        "EFA",
+        "Unión Argentina",
+        "2013",
+        2,
+        1,
+        "G"
+      ],
+      [
+        "2025-07-12",
+        "EFA",
+        "Unión Argentina",
+        "2014",
+        4,
+        2,
+        "G"
+      ],
+      [
+        "2025-07-12",
+        "EFA",
+        "Unión Argentina",
+        "2015",
+        1,
+        5,
+        "P"
+      ],
+      [
+        "2025-07-12",
+        "EFA",
+        "Unión Argentina",
+        "2016",
+        3,
+        11,
+        "P"
+      ],
+      [
+        "2025-07-12",
+        "EFA",
+        "Unión Argentina",
+        "2017",
+        1,
+        2,
+        "P"
+      ],
+      [
+        "2025-08-09",
+        "EFA",
+        "Toque y Toque",
+        "2012",
+        2,
+        5,
+        "P"
+      ],
+      [
+        "2025-08-09",
+        "EFA",
+        "Toque y Toque",
+        "2013",
+        6,
+        1,
+        "G"
+      ],
+      [
+        "2025-08-09",
+        "EFA",
+        "Toque y Toque",
+        "2014",
+        3,
+        2,
+        "G"
+      ],
+      [
+        "2025-08-09",
+        "EFA",
+        "Toque y Toque",
+        "2015",
+        3,
+        6,
+        "P"
+      ],
+      [
+        "2025-08-09",
+        "EFA",
+        "Toque y Toque",
+        "2016",
+        5,
+        2,
+        "G"
+      ],
+      [
+        "2025-08-09",
+        "EFA",
+        "Toque y Toque",
+        "2017",
+        3,
+        0,
+        "G"
+      ],
+      [
+        "2025-08-16",
+        "Amistoso",
+        "Juventud de Villa del Parque",
+        "2013",
+        7,
+        2,
+        "G"
+      ],
+      [
+        "2025-08-16",
+        "Amistoso",
+        "Juventud de Villa del Parque",
+        "2014",
+        4,
+        6,
+        "P"
+      ],
+      [
+        "2025-08-16",
+        "Amistoso",
+        "Juventud de Villa del Parque",
+        "2015",
+        4,
+        6,
+        "P"
+      ],
+      [
+        "2025-08-16",
+        "Amistoso",
+        "Juventud de Villa del Parque",
+        "2016",
+        1,
+        5,
+        "P"
+      ],
+      [
+        "2025-08-16",
+        "Amistoso",
+        "Juventud de Villa del Parque",
+        "2017",
+        5,
+        11,
+        "P"
+      ],
+      [
+        "2025-08-23",
+        "EFA",
+        "Toque y Toque",
+        "2012",
+        1,
+        4,
+        "P"
+      ],
+      [
+        "2025-08-23",
+        "EFA",
+        "Toque y Toque",
+        "2013",
+        7,
+        2,
+        "G"
+      ],
+      [
+        "2025-08-23",
+        "EFA",
+        "Toque y Toque",
+        "2014",
+        3,
+        4,
+        "P"
+      ],
+      [
+        "2025-08-23",
+        "EFA",
+        "Toque y Toque",
+        "2015",
+        4,
+        5,
+        "P"
+      ],
+      [
+        "2025-08-23",
+        "EFA",
+        "Toque y Toque",
+        "2016",
+        8,
+        2,
+        "G"
+      ],
+      [
+        "2025-08-23",
+        "EFA",
+        "Toque y Toque",
+        "2017",
+        2,
+        2,
+        "E"
+      ],
+      [
+        "2025-08-30",
+        "EFA",
+        "Juventud de Monte Castro",
+        "2012",
+        2,
+        3,
+        "P"
+      ],
+      [
+        "2025-08-30",
+        "EFA",
+        "Juventud de Monte Castro",
+        "2013",
+        3,
+        1,
+        "G"
+      ],
+      [
+        "2025-08-30",
+        "EFA",
+        "Juventud de Monte Castro",
+        "2014",
+        0,
+        4,
+        "P"
+      ],
+      [
+        "2025-08-30",
+        "EFA",
+        "Juventud de Monte Castro",
+        "2015",
+        1,
+        1,
+        "E"
+      ],
+      [
+        "2025-08-30",
+        "EFA",
+        "Juventud de Monte Castro",
+        "2016",
+        4,
+        1,
+        "G"
+      ],
+      [
+        "2025-08-30",
+        "EFA",
+        "Juventud de Monte Castro",
+        "2017",
+        2,
+        4,
+        "P"
+      ],
+      [
+        "2025-09-06",
+        "EFA",
+        "Club Leones",
+        "2012",
+        3,
+        3,
+        "E"
+      ],
+      [
+        "2025-09-06",
+        "EFA",
+        "Club Leones",
+        "2013",
+        5,
+        5,
+        "E"
+      ],
+      [
+        "2025-09-06",
+        "EFA",
+        "Club Leones",
+        "2014",
+        0,
+        2,
+        "P"
+      ],
+      [
+        "2025-09-06",
+        "EFA",
+        "Club Leones",
+        "2015",
+        2,
+        3,
+        "P"
+      ],
+      [
+        "2025-09-06",
+        "EFA",
+        "Club Leones",
+        "2016",
+        2,
+        1,
+        "G"
+      ],
+      [
+        "2025-09-06",
+        "EFA",
+        "Club Leones",
+        "2017",
+        6,
+        3,
+        "G"
+      ],
+      [
+        "2025-09-13",
+        "Amistoso",
+        "Master Fútbol",
+        "2012",
+        4,
+        3,
+        "G"
+      ],
+      [
+        "2025-09-13",
+        "Amistoso",
+        "Master Fútbol",
+        "2013",
+        0,
+        1,
+        "P"
+      ],
+      [
+        "2025-09-13",
+        "Amistoso",
+        "Master Fútbol",
+        "2014",
+        1,
+        4,
+        "P"
+      ],
+      [
+        "2025-09-13",
+        "Amistoso",
+        "Master Fútbol",
+        "2015",
+        4,
+        3,
+        "G"
+      ],
+      [
+        "2025-09-13",
+        "Amistoso",
+        "Master Fútbol",
+        "2016",
+        1,
+        3,
+        "P"
+      ],
+      [
+        "2025-09-13",
+        "Amistoso",
+        "Master Fútbol",
+        "2017",
+        1,
+        4,
+        "P"
+      ],
+      [
+        "2025-09-20",
+        "EFA",
+        "Unión Argentina",
+        "2012",
+        1,
+        4,
+        "P"
+      ],
+      [
+        "2025-09-20",
+        "EFA",
+        "Unión Argentina",
+        "2013",
+        4,
+        0,
+        "G"
+      ],
+      [
+        "2025-09-20",
+        "EFA",
+        "Unión Argentina",
+        "2014",
+        0,
+        6,
+        "P"
+      ],
+      [
+        "2025-09-20",
+        "EFA",
+        "Unión Argentina",
+        "2015",
+        4,
+        2,
+        "G"
+      ],
+      [
+        "2025-09-20",
+        "EFA",
+        "Unión Argentina",
+        "2016",
+        2,
+        5,
+        "P"
+      ],
+      [
+        "2025-09-20",
+        "EFA",
+        "Unión Argentina",
+        "2017",
+        2,
+        4,
+        "P"
+      ],
+      [
+        "2025-09-27",
+        "EFA",
+        "Añasco",
+        "2012",
+        2,
+        5,
+        "P"
+      ],
+      [
+        "2025-09-27",
+        "EFA",
+        "Añasco",
+        "2013",
+        0,
+        6,
+        "P"
+      ],
+      [
+        "2025-09-27",
+        "EFA",
+        "Añasco",
+        "2014",
+        0,
+        5,
+        "P"
+      ],
+      [
+        "2025-09-27",
+        "EFA",
+        "Añasco",
+        "2015",
+        2,
+        7,
+        "P"
+      ],
+      [
+        "2025-09-27",
+        "EFA",
+        "Añasco",
+        "2016",
+        0,
+        7,
+        "P"
+      ],
+      [
+        "2025-10-04",
+        "EFA",
+        "Asociación Española",
+        "2012",
+        2,
+        5,
+        "P"
+      ],
+      [
+        "2025-10-04",
+        "EFA",
+        "Asociación Española",
+        "2013",
+        2,
+        3,
+        "P"
+      ],
+      [
+        "2025-10-04",
+        "EFA",
+        "Asociación Española",
+        "2014",
+        0,
+        6,
+        "P"
+      ],
+      [
+        "2025-10-04",
+        "EFA",
+        "Asociación Española",
+        "2015",
+        1,
+        5,
+        "P"
+      ],
+      [
+        "2025-10-04",
+        "EFA",
+        "Asociación Española",
+        "2016",
+        1,
+        4,
+        "P"
+      ],
+      [
+        "2025-10-18",
+        "EFA",
+        "Marathon",
+        "2012",
+        0,
+        11,
+        "P"
+      ],
+      [
+        "2025-10-18",
+        "EFA",
+        "Marathon",
+        "2013",
+        2,
+        3,
+        "P"
+      ],
+      [
+        "2025-10-18",
+        "EFA",
+        "Marathon",
+        "2014",
+        1,
+        8,
+        "P"
+      ],
+      [
+        "2025-10-18",
+        "EFA",
+        "Marathon",
+        "2015",
+        3,
+        1,
+        "G"
+      ],
+      [
+        "2025-10-18",
+        "EFA",
+        "Marathon",
+        "2016",
+        4,
+        3,
+        "G"
+      ],
+      [
+        "2025-10-18",
+        "EFA",
+        "Marathon",
+        "2017",
+        4,
+        3,
+        "G"
+      ],
+      [
+        "2025-10-25",
+        "EFA",
+        "Toque y Toque",
+        "2012",
+        4,
+        2,
+        "G"
+      ],
+      [
+        "2025-10-25",
+        "EFA",
+        "Toque y Toque",
+        "2013",
+        3,
+        2,
+        "G"
+      ],
+      [
+        "2025-10-25",
+        "EFA",
+        "Toque y Toque",
+        "2014",
+        0,
+        3,
+        "P"
+      ],
+      [
+        "2025-10-25",
+        "EFA",
+        "Toque y Toque",
+        "2015",
+        2,
+        5,
+        "P"
+      ],
+      [
+        "2025-10-25",
+        "EFA",
+        "Toque y Toque",
+        "2016",
+        4,
+        3,
+        "G"
+      ],
+      [
+        "2025-10-25",
+        "EFA",
+        "Toque y Toque",
+        "2017",
+        0,
+        8,
+        "P"
+      ],
+      [
+        "2025-11-01",
+        "EFA",
+        "Agronomía Central",
+        "2012",
+        5,
+        7,
+        "P"
+      ],
+      [
+        "2025-11-01",
+        "EFA",
+        "Agronomía Central",
+        "2013",
+        0,
+        6,
+        "P"
+      ],
+      [
+        "2025-11-01",
+        "EFA",
+        "Agronomía Central",
+        "2014",
+        3,
+        11,
+        "P"
+      ],
+      [
+        "2025-11-01",
+        "EFA",
+        "Agronomía Central",
+        "2015",
+        0,
+        1,
+        "P"
+      ],
+      [
+        "2025-11-01",
+        "EFA",
+        "Agronomía Central",
+        "2016",
+        3,
+        2,
+        "G"
+      ],
+      [
+        "2025-11-08",
+        "EFA",
+        "Juventud Unida VDP",
+        "2013",
+        2,
+        3,
+        "P"
+      ],
+      [
+        "2025-11-08",
+        "EFA",
+        "Juventud Unida VDP",
+        "2014",
+        6,
+        2,
+        "G"
+      ],
+      [
+        "2025-11-08",
+        "EFA",
+        "Juventud Unida VDP",
+        "2015",
+        5,
+        7,
+        "P"
+      ],
+      [
+        "2025-11-08",
+        "EFA",
+        "Juventud Unida VDP",
+        "2016",
+        3,
+        5,
+        "P"
+      ],
+      [
+        "2025-11-08",
+        "EFA",
+        "Juventud Unida VDP",
+        "2017",
+        0,
+        8,
+        "P"
+      ],
+      [
+        "2025-11-29",
+        "EFA",
+        "Club Leones",
+        "2012",
+        1,
+        7,
+        "P"
+      ],
+      [
+        "2025-11-29",
+        "EFA",
+        "Club Leones",
+        "2013",
+        1,
+        0,
+        "G"
+      ],
+      [
+        "2025-11-29",
+        "EFA",
+        "Club Leones",
+        "2014",
+        1,
+        1,
+        "E"
+      ],
+      [
+        "2025-11-29",
+        "EFA",
+        "Club Leones",
+        "2016",
+        2,
+        2,
+        "E"
+      ],
+      [
+        "2025-11-29",
+        "EFA",
+        "Club Leones",
+        "2016",
+        2,
+        4,
+        "P"
+      ],
+      [
+        "2025-12-06",
+        "EFA",
+        "Club Leones",
+        "2012",
+        7,
+        1,
+        "G"
+      ],
+      [
+        "2025-12-06",
+        "EFA",
+        "Club Leones",
+        "2013",
+        1,
+        3,
+        "P"
+      ],
+      [
+        "2025-12-06",
+        "EFA",
+        "Club Leones",
+        "2014",
+        0,
+        7,
+        "P"
+      ],
+      [
+        "2025-12-06",
+        "EFA",
+        "Club Leones",
+        "2016",
+        1,
+        3,
+        "P"
+      ],
+      [
+        "2025-12-06",
+        "EFA",
+        "Club Leones",
+        "2016",
+        1,
+        5,
+        "P"
+      ],
+      [
+        "2025-12-06",
+        "EFA",
+        "Club Leones",
+        "2017",
+        1,
+        5,
+        "P"
+      ]
+    ],
+    "negro": [
+      [
+        "2025-03-15",
+        "Amistoso",
+        "Añasco",
+        "2012",
+        5,
+        3,
+        "G"
+      ],
+      [
+        "2025-03-15",
+        "Amistoso",
+        "Añasco",
+        "2013",
+        3,
+        2,
+        "G"
+      ],
+      [
+        "2025-03-15",
+        "Amistoso",
+        "Añasco",
+        "2014",
+        3,
+        3,
+        "E"
+      ],
+      [
+        "2025-03-15",
+        "Amistoso",
+        "Añasco",
+        "2015",
+        3,
+        4,
+        "P"
+      ],
+      [
+        "2025-03-15",
+        "Amistoso",
+        "Añasco",
+        "2016",
+        7,
+        2,
+        "G"
+      ],
+      [
+        "2025-03-22",
+        "UEFI",
+        "Bethania",
+        "2012",
+        6,
+        3,
+        "G"
+      ],
+      [
+        "2025-03-22",
+        "UEFI",
+        "Bethania",
+        "2013",
+        4,
+        2,
+        "G"
+      ],
+      [
+        "2025-03-22",
+        "UEFI",
+        "Bethania",
+        "2014",
+        11,
+        2,
+        "G"
+      ],
+      [
+        "2025-03-22",
+        "UEFI",
+        "Bethania",
+        "2015",
+        6,
+        6,
+        "E"
+      ],
+      [
+        "2025-03-22",
+        "UEFI",
+        "Bethania",
+        "2016",
+        2,
+        2,
+        "E"
+      ],
+      [
+        "2025-03-29",
+        "Amistoso",
+        "C. A. Independiente",
+        "2012",
+        2,
+        4,
+        "P"
+      ],
+      [
+        "2025-03-29",
+        "Amistoso",
+        "C. A. Independiente",
+        "2013",
+        1,
+        3,
+        "P"
+      ],
+      [
+        "2025-03-29",
+        "Amistoso",
+        "C. A. Independiente",
+        "2014",
+        4,
+        4,
+        "E"
+      ],
+      [
+        "2025-03-29",
+        "Amistoso",
+        "C. A. Independiente",
+        "2015",
+        1,
+        7,
+        "P"
+      ],
+      [
+        "2025-03-29",
+        "Amistoso",
+        "C. A. Independiente",
+        "2016",
+        2,
+        2,
+        "E"
+      ],
+      [
+        "2025-04-05",
+        "Amistoso",
+        "River Plate Chacabuco N",
+        "2012",
+        0,
+        4,
+        "P"
+      ],
+      [
+        "2025-04-05",
+        "Amistoso",
+        "River Plate Chacabuco N",
+        "2013",
+        0,
+        5,
+        "P"
+      ],
+      [
+        "2025-04-05",
+        "Amistoso",
+        "River Plate Chacabuco N",
+        "2014",
+        0,
+        4,
+        "P"
+      ],
+      [
+        "2025-04-05",
+        "Amistoso",
+        "River Plate Chacabuco N",
+        "2015",
+        1,
+        4,
+        "P"
+      ],
+      [
+        "2025-04-05",
+        "Amistoso",
+        "River Plate Chacabuco N",
+        "2016",
+        0,
+        0,
+        "E"
+      ],
+      [
+        "2025-04-05",
+        "Amistoso",
+        "River Plate Chacabuco N",
+        "2017",
+        4,
+        1,
+        "G"
+      ],
+      [
+        "2025-04-12",
+        "UEFI",
+        "Bethania",
+        "2012",
+        2,
+        3,
+        "P"
+      ],
+      [
+        "2025-04-12",
+        "UEFI",
+        "Bethania",
+        "2013",
+        8,
+        5,
+        "G"
+      ],
+      [
+        "2025-04-12",
+        "UEFI",
+        "Bethania",
+        "2014",
+        10,
+        0,
+        "G"
+      ],
+      [
+        "2025-04-12",
+        "UEFI",
+        "Bethania",
+        "2015",
+        3,
+        11,
+        "P"
+      ],
+      [
+        "2025-04-12",
+        "UEFI",
+        "Bethania",
+        "2016",
+        5,
+        10,
+        "P"
+      ],
+      [
+        "2025-04-12",
+        "UEFI",
+        "Bethania",
+        "2017",
+        5,
+        2,
+        "G"
+      ],
+      [
+        "2025-04-26",
+        "UEFI",
+        "AMF Cárdenas",
+        "2012",
+        0,
+        10,
+        "P"
+      ],
+      [
+        "2025-04-26",
+        "UEFI",
+        "AMF Cárdenas",
+        "2013",
+        5,
+        6,
+        "P"
+      ],
+      [
+        "2025-04-26",
+        "UEFI",
+        "AMF Cárdenas",
+        "2014",
+        2,
+        3,
+        "P"
+      ],
+      [
+        "2025-04-26",
+        "UEFI",
+        "AMF Cárdenas",
+        "2015",
+        2,
+        9,
+        "P"
+      ],
+      [
+        "2025-04-26",
+        "UEFI",
+        "AMF Cárdenas",
+        "2016",
+        3,
+        6,
+        "P"
+      ],
+      [
+        "2025-04-26",
+        "UEFI",
+        "AMF Cárdenas",
+        "2017",
+        3,
+        2,
+        "G"
+      ],
+      [
+        "2025-05-10",
+        "UEFI",
+        "CAVI",
+        "2012",
+        8,
+        3,
+        "G"
+      ],
+      [
+        "2025-05-10",
+        "UEFI",
+        "CAVI",
+        "2013",
+        6,
+        4,
+        "G"
+      ],
+      [
+        "2025-05-10",
+        "UEFI",
+        "CAVI",
+        "2014",
+        8,
+        1,
+        "G"
+      ],
+      [
+        "2025-05-10",
+        "UEFI",
+        "CAVI",
+        "2015",
+        7,
+        2,
+        "G"
+      ],
+      [
+        "2025-05-10",
+        "UEFI",
+        "CAVI",
+        "2016",
+        8,
+        7,
+        "G"
+      ],
+      [
+        "2025-05-10",
+        "UEFI",
+        "CAVI",
+        "2017",
+        4,
+        0,
+        "G"
+      ],
+      [
+        "2025-05-17",
+        "UEFI",
+        "River Plate Alberti",
+        "2012",
+        5,
+        3,
+        "G"
+      ],
+      [
+        "2025-05-17",
+        "UEFI",
+        "River Plate Alberti",
+        "2013",
+        0,
+        2,
+        "P"
+      ],
+      [
+        "2025-05-17",
+        "UEFI",
+        "River Plate Alberti",
+        "2014",
+        4,
+        1,
+        "G"
+      ],
+      [
+        "2025-05-17",
+        "UEFI",
+        "River Plate Alberti",
+        "2015",
+        2,
+        7,
+        "P"
+      ],
+      [
+        "2025-05-17",
+        "UEFI",
+        "River Plate Alberti",
+        "2016",
+        1,
+        9,
+        "P"
+      ],
+      [
+        "2025-05-17",
+        "UEFI",
+        "River Plate Alberti",
+        "2017",
+        0,
+        3,
+        "P"
+      ],
+      [
+        "2025-05-31",
+        "UEFI",
+        "Santa Lucía",
+        "2012",
+        8,
+        4,
+        "G"
+      ],
+      [
+        "2025-05-31",
+        "UEFI",
+        "Santa Lucía",
+        "2013",
+        2,
+        4,
+        "P"
+      ],
+      [
+        "2025-05-31",
+        "UEFI",
+        "Santa Lucía",
+        "2014",
+        4,
+        2,
+        "G"
+      ],
+      [
+        "2025-05-31",
+        "UEFI",
+        "Santa Lucía",
+        "2015",
+        1,
+        7,
+        "P"
+      ],
+      [
+        "2025-05-31",
+        "UEFI",
+        "Santa Lucía",
+        "2016",
+        4,
+        0,
+        "G"
+      ],
+      [
+        "2025-05-31",
+        "UEFI",
+        "Santa Lucía",
+        "2017",
+        5,
+        4,
+        "G"
+      ],
+      [
+        "2025-06-07",
+        "UEFI",
+        "River Plate Const. Rojo",
+        "2012",
+        1,
+        5,
+        "P"
+      ],
+      [
+        "2025-06-07",
+        "UEFI",
+        "River Plate Const. Rojo",
+        "2013",
+        2,
+        12,
+        "P"
+      ],
+      [
+        "2025-06-07",
+        "UEFI",
+        "River Plate Const. Rojo",
+        "2014",
+        4,
+        10,
+        "P"
+      ],
+      [
+        "2025-06-07",
+        "UEFI",
+        "River Plate Const. Rojo",
+        "2015",
+        3,
+        12,
+        "P"
+      ],
+      [
+        "2025-06-07",
+        "UEFI",
+        "River Plate Const. Rojo",
+        "2016",
+        2,
+        13,
+        "P"
+      ],
+      [
+        "2025-06-07",
+        "UEFI",
+        "River Plate Const. Rojo",
+        "2017",
+        2,
+        10,
+        "P"
+      ],
+      [
+        "2025-06-21",
+        "UEFI",
+        "El Playón de La Boca",
+        "2012",
+        2,
+        3,
+        "P"
+      ],
+      [
+        "2025-06-21",
+        "UEFI",
+        "El Playón de La Boca",
+        "2013",
+        2,
+        4,
+        "P"
+      ],
+      [
+        "2025-06-21",
+        "UEFI",
+        "El Playón de La Boca",
+        "2014",
+        9,
+        1,
+        "G"
+      ],
+      [
+        "2025-06-21",
+        "UEFI",
+        "El Playón de La Boca",
+        "2015",
+        2,
+        2,
+        "E"
+      ],
+      [
+        "2025-06-21",
+        "UEFI",
+        "El Playón de La Boca",
+        "2016",
+        1,
+        3,
+        "P"
+      ],
+      [
+        "2025-06-21",
+        "UEFI",
+        "El Playón de La Boca",
+        "2017",
+        2,
+        3,
+        "P"
+      ],
+      [
+        "2025-06-28",
+        "UEFI",
+        "CAVI Celeste",
+        "2012",
+        2,
+        10,
+        "P"
+      ],
+      [
+        "2025-06-28",
+        "UEFI",
+        "CAVI Celeste",
+        "2013",
+        2,
+        6,
+        "P"
+      ],
+      [
+        "2025-06-28",
+        "UEFI",
+        "CAVI Celeste",
+        "2014",
+        4,
+        1,
+        "G"
+      ],
+      [
+        "2025-06-28",
+        "UEFI",
+        "CAVI Celeste",
+        "2015",
+        2,
+        4,
+        "P"
+      ],
+      [
+        "2025-06-28",
+        "UEFI",
+        "CAVI Celeste",
+        "2016",
+        2,
+        2,
+        "E"
+      ],
+      [
+        "2025-06-28",
+        "UEFI",
+        "CAVI Celeste",
+        "2017",
+        0,
+        4,
+        "P"
+      ],
+      [
+        "2025-07-05",
+        "UEFI",
+        "Fátima",
+        "2012",
+        4,
+        3,
+        "G"
+      ],
+      [
+        "2025-07-05",
+        "UEFI",
+        "Fátima",
+        "2013",
+        4,
+        6,
+        "P"
+      ],
+      [
+        "2025-07-05",
+        "UEFI",
+        "Fátima",
+        "2014",
+        6,
+        3,
+        "G"
+      ],
+      [
+        "2025-07-05",
+        "UEFI",
+        "Fátima",
+        "2015",
+        6,
+        3,
+        "G"
+      ],
+      [
+        "2025-07-05",
+        "UEFI",
+        "Fátima",
+        "2016",
+        3,
+        0,
+        "G"
+      ],
+      [
+        "2025-07-05",
+        "UEFI",
+        "Fátima",
+        "2017",
+        1,
+        4,
+        "P"
+      ],
+      [
+        "2025-07-12",
+        "UEFI",
+        "River Plate Flores",
+        "2012",
+        2,
+        6,
+        "P"
+      ],
+      [
+        "2025-07-12",
+        "UEFI",
+        "River Plate Flores",
+        "2013",
+        0,
+        5,
+        "P"
+      ],
+      [
+        "2025-07-12",
+        "UEFI",
+        "River Plate Flores",
+        "2014",
+        1,
+        3,
+        "P"
+      ],
+      [
+        "2025-07-12",
+        "UEFI",
+        "River Plate Flores",
+        "2015",
+        4,
+        2,
+        "G"
+      ],
+      [
+        "2025-07-12",
+        "UEFI",
+        "River Plate Flores",
+        "2016",
+        0,
+        3,
+        "P"
+      ],
+      [
+        "2025-07-12",
+        "UEFI",
+        "River Plate Flores",
+        "2017",
+        0,
+        3,
+        "P"
+      ],
+      [
+        "2025-08-09",
+        "UEFI",
+        "La Fábrica",
+        "2012",
+        4,
+        3,
+        "G"
+      ],
+      [
+        "2025-08-09",
+        "UEFI",
+        "La Fábrica",
+        "2013",
+        1,
+        2,
+        "P"
+      ],
+      [
+        "2025-08-09",
+        "UEFI",
+        "La Fábrica",
+        "2014",
+        8,
+        1,
+        "G"
+      ],
+      [
+        "2025-08-09",
+        "UEFI",
+        "La Fábrica",
+        "2015",
+        8,
+        0,
+        "G"
+      ],
+      [
+        "2025-08-09",
+        "UEFI",
+        "La Fábrica",
+        "2016",
+        3,
+        4,
+        "P"
+      ],
+      [
+        "2025-08-09",
+        "UEFI",
+        "La Fábrica",
+        "2017",
+        4,
+        4,
+        "E"
+      ],
+      [
+        "2025-08-16",
+        "UEFI",
+        "Flores Club",
+        "2012",
+        5,
+        2,
+        "G"
+      ],
+      [
+        "2025-08-16",
+        "UEFI",
+        "Flores Club",
+        "2013",
+        2,
+        6,
+        "P"
+      ],
+      [
+        "2025-08-16",
+        "UEFI",
+        "Flores Club",
+        "2014",
+        1,
+        2,
+        "P"
+      ],
+      [
+        "2025-08-16",
+        "UEFI",
+        "Flores Club",
+        "2015",
+        5,
+        4,
+        "G"
+      ],
+      [
+        "2025-08-16",
+        "UEFI",
+        "Flores Club",
+        "2016",
+        2,
+        5,
+        "P"
+      ],
+      [
+        "2025-08-16",
+        "UEFI",
+        "Flores Club",
+        "2017",
+        7,
+        0,
+        "G"
+      ],
+      [
+        "2025-08-30",
+        "UEFI",
+        "Escuela Fili Dei",
+        "2012",
+        5,
+        3,
+        "G"
+      ],
+      [
+        "2025-08-30",
+        "UEFI",
+        "Escuela Fili Dei",
+        "2013",
+        3,
+        1,
+        "G"
+      ],
+      [
+        "2025-08-30",
+        "UEFI",
+        "Escuela Fili Dei",
+        "2014",
+        3,
+        2,
+        "G"
+      ],
+      [
+        "2025-08-30",
+        "UEFI",
+        "Escuela Fili Dei",
+        "2015",
+        3,
+        1,
+        "G"
+      ],
+      [
+        "2025-08-30",
+        "UEFI",
+        "Escuela Fili Dei",
+        "2016",
+        3,
+        4,
+        "P"
+      ],
+      [
+        "2025-08-30",
+        "UEFI",
+        "Escuela Fili Dei",
+        "2017",
+        1,
+        0,
+        "G"
+      ],
+      [
+        "2025-09-06",
+        "UEFI",
+        "AMC Cárdenas",
+        "2012",
+        8,
+        8,
+        "E"
+      ],
+      [
+        "2025-09-06",
+        "UEFI",
+        "AMC Cárdenas",
+        "2013",
+        2,
+        2,
+        "E"
+      ],
+      [
+        "2025-09-06",
+        "UEFI",
+        "AMC Cárdenas",
+        "2014",
+        7,
+        1,
+        "G"
+      ],
+      [
+        "2025-09-06",
+        "UEFI",
+        "AMC Cárdenas",
+        "2015",
+        3,
+        5,
+        "P"
+      ],
+      [
+        "2025-09-06",
+        "UEFI",
+        "AMC Cárdenas",
+        "2016",
+        2,
+        5,
+        "P"
+      ],
+      [
+        "2025-09-06",
+        "UEFI",
+        "AMC Cárdenas",
+        "2017",
+        4,
+        0,
+        "G"
+      ],
+      [
+        "2025-09-13",
+        "UEFI",
+        "CAVI Celeste",
+        "2012",
+        2,
+        4,
+        "P"
+      ],
+      [
+        "2025-09-13",
+        "UEFI",
+        "CAVI Celeste",
+        "2013",
+        4,
+        2,
+        "G"
+      ],
+      [
+        "2025-09-13",
+        "UEFI",
+        "CAVI Celeste",
+        "2014",
+        3,
+        1,
+        "G"
+      ],
+      [
+        "2025-09-13",
+        "UEFI",
+        "CAVI Celeste",
+        "2015",
+        3,
+        4,
+        "P"
+      ],
+      [
+        "2025-09-13",
+        "UEFI",
+        "CAVI Celeste",
+        "2016",
+        2,
+        3,
+        "P"
+      ],
+      [
+        "2025-09-13",
+        "UEFI",
+        "CAVI Celeste",
+        "2017",
+        1,
+        2,
+        "P"
+      ],
+      [
+        "2025-09-20",
+        "UEFI",
+        "Vélez Norte",
+        "2012",
+        7,
+        1,
+        "G"
+      ],
+      [
+        "2025-09-20",
+        "UEFI",
+        "Vélez Norte",
+        "2013",
+        0,
+        5,
+        "P"
+      ],
+      [
+        "2025-09-20",
+        "UEFI",
+        "Vélez Norte",
+        "2014",
+        3,
+        3,
+        "E"
+      ],
+      [
+        "2025-09-20",
+        "UEFI",
+        "Vélez Norte",
+        "2015",
+        2,
+        4,
+        "P"
+      ],
+      [
+        "2025-09-20",
+        "UEFI",
+        "Vélez Norte",
+        "2016",
+        3,
+        0,
+        "G"
+      ],
+      [
+        "2025-09-20",
+        "UEFI",
+        "Vélez Norte",
+        "2017",
+        0,
+        9,
+        "P"
+      ],
+      [
+        "2025-09-27",
+        "UEFI",
+        "River Plate Const. Blanco",
+        "2012",
+        1,
+        3,
+        "P"
+      ],
+      [
+        "2025-09-27",
+        "UEFI",
+        "River Plate Const. Blanco",
+        "2013",
+        5,
+        1,
+        "G"
+      ],
+      [
+        "2025-09-27",
+        "UEFI",
+        "River Plate Const. Blanco",
+        "2014",
+        12,
+        2,
+        "G"
+      ],
+      [
+        "2025-09-27",
+        "UEFI",
+        "River Plate Const. Blanco",
+        "2015",
+        2,
+        2,
+        "E"
+      ],
+      [
+        "2025-09-27",
+        "UEFI",
+        "River Plate Const. Blanco",
+        "2016",
+        1,
+        2,
+        "P"
+      ],
+      [
+        "2025-09-27",
+        "UEFI",
+        "River Plate Const. Blanco",
+        "2017",
+        2,
+        3,
+        "P"
+      ],
+      [
+        "2025-10-04",
+        "UEFI",
+        "Master Fútbol",
+        "2012",
+        3,
+        0,
+        "G"
+      ],
+      [
+        "2025-10-04",
+        "UEFI",
+        "Master Fútbol",
+        "2013",
+        1,
+        3,
+        "P"
+      ],
+      [
+        "2025-10-04",
+        "UEFI",
+        "Master Fútbol",
+        "2014",
+        4,
+        2,
+        "G"
+      ],
+      [
+        "2025-10-04",
+        "UEFI",
+        "Master Fútbol",
+        "2015",
+        5,
+        1,
+        "G"
+      ],
+      [
+        "2025-10-04",
+        "UEFI",
+        "Master Fútbol",
+        "2016",
+        1,
+        4,
+        "P"
+      ],
+      [
+        "2025-10-04",
+        "UEFI",
+        "Master Fútbol",
+        "2017",
+        0,
+        8,
+        "P"
+      ],
+      [
+        "2025-10-10",
+        "UEFI",
+        "River Plate Const. Blanco",
+        "2012",
+        1,
+        9,
+        "P"
+      ],
+      [
+        "2025-10-10",
+        "UEFI",
+        "River Plate Const. Blanco",
+        "2013",
+        2,
+        9,
+        "P"
+      ],
+      [
+        "2025-10-10",
+        "UEFI",
+        "River Plate Const. Blanco",
+        "2014",
+        3,
+        2,
+        "G"
+      ],
+      [
+        "2025-10-10",
+        "UEFI",
+        "River Plate Const. Blanco",
+        "2015",
+        2,
+        5,
+        "P"
+      ],
+      [
+        "2025-10-10",
+        "UEFI",
+        "River Plate Const. Blanco",
+        "2016",
+        2,
+        5,
+        "P"
+      ],
+      [
+        "2025-10-10",
+        "UEFI",
+        "River Plate Const. Blanco",
+        "2017",
+        2,
+        4,
+        "P"
+      ],
+      [
+        "2025-10-18",
+        "UEFI",
+        "Defensores de Chacarita",
+        "2012",
+        1,
+        4,
+        "P"
+      ],
+      [
+        "2025-10-18",
+        "UEFI",
+        "Defensores de Chacarita",
+        "2013",
+        0,
+        4,
+        "P"
+      ],
+      [
+        "2025-10-18",
+        "UEFI",
+        "Defensores de Chacarita",
+        "2014",
+        12,
+        0,
+        "G"
+      ],
+      [
+        "2025-10-18",
+        "UEFI",
+        "Defensores de Chacarita",
+        "2015",
+        7,
+        0,
+        "G"
+      ],
+      [
+        "2025-10-18",
+        "UEFI",
+        "Defensores de Chacarita",
+        "2016",
+        2,
+        5,
+        "P"
+      ],
+      [
+        "2025-10-18",
+        "UEFI",
+        "Defensores de Chacarita",
+        "2017",
+        2,
+        5,
+        "P"
+      ],
+      [
+        "2025-11-01",
+        "UEFI",
+        "Botines de Oro",
+        "2012",
+        4,
+        3,
+        "G"
+      ],
+      [
+        "2025-11-01",
+        "UEFI",
+        "Botines de Oro",
+        "2013",
+        1,
+        1,
+        "E"
+      ],
+      [
+        "2025-11-01",
+        "UEFI",
+        "Botines de Oro",
+        "2014",
+        1,
+        4,
+        "P"
+      ],
+      [
+        "2025-11-01",
+        "UEFI",
+        "Botines de Oro",
+        "2015",
+        1,
+        7,
+        "P"
+      ],
+      [
+        "2025-11-01",
+        "UEFI",
+        "Botines de Oro",
+        "2016",
+        1,
+        5,
+        "P"
+      ],
+      [
+        "2025-11-01",
+        "UEFI",
+        "Botines de Oro",
+        "2017",
+        1,
+        10,
+        "P"
+      ],
+      [
+        "2025-11-08",
+        "Amistoso",
+        "Marathon",
+        "2012",
+        2,
+        4,
+        "P"
+      ],
+      [
+        "2025-11-08",
+        "Amistoso",
+        "Marathon",
+        "2013",
+        2,
+        4,
+        "P"
+      ],
+      [
+        "2025-11-08",
+        "Amistoso",
+        "Marathon",
+        "2014",
+        9,
+        3,
+        "G"
+      ],
+      [
+        "2025-11-08",
+        "Amistoso",
+        "Marathon",
+        "2015",
+        3,
+        3,
+        "E"
+      ],
+      [
+        "2025-11-08",
+        "Amistoso",
+        "Marathon",
+        "2016",
+        2,
+        2,
+        "E"
+      ],
+      [
+        "2025-11-08",
+        "Amistoso",
+        "Marathon",
+        "2017",
+        3,
+        4,
+        "P"
+      ],
+      [
+        "2025-11-29",
+        "UEFI",
+        "River Plate Alberti",
+        "2012",
+        3,
+        3,
+        "E"
+      ],
+      [
+        "2025-11-29",
+        "UEFI",
+        "River Plate Alberti",
+        "2013",
+        4,
+        2,
+        "G"
+      ],
+      [
+        "2025-11-29",
+        "UEFI",
+        "River Plate Alberti",
+        "2014",
+        4,
+        4,
+        "E"
+      ],
+      [
+        "2025-11-29",
+        "UEFI",
+        "River Plate Alberti",
+        "2015",
+        2,
+        5,
+        "P"
+      ],
+      [
+        "2025-11-29",
+        "UEFI",
+        "River Plate Alberti",
+        "2016",
+        1,
+        5,
+        "P"
+      ],
+      [
+        "2025-11-29",
+        "UEFI",
+        "River Plate Alberti",
+        "2017",
+        2,
+        4,
+        "P"
+      ],
+      [
+        "2025-12-06",
+        "UEFI",
+        "Don Napoleón",
+        "2012",
+        1,
+        1,
+        "E"
+      ],
+      [
+        "2025-12-06",
+        "UEFI",
+        "Don Napoleón",
+        "2013",
+        1,
+        1,
+        "E"
+      ],
+      [
+        "2025-12-06",
+        "UEFI",
+        "Don Napoleón",
+        "2014",
+        1,
+        3,
+        "P"
+      ],
+      [
+        "2025-12-06",
+        "UEFI",
+        "Don Napoleón",
+        "2015",
+        1,
+        1,
+        "E"
+      ],
+      [
+        "2025-12-06",
+        "UEFI",
+        "Don Napoleón",
+        "2016",
+        1,
+        1,
+        "E"
+      ],
+      [
+        "2025-12-06",
+        "UEFI",
+        "Don Napoleón",
+        "2017",
+        1,
+        1,
+        "E"
+      ],
+      [
+        "2025-12-13",
+        "Amistoso",
+        "Marathon",
+        "2012",
+        3,
+        3,
+        "E"
+      ],
+      [
+        "2025-12-13",
+        "Amistoso",
+        "Marathon",
+        "2013",
+        0,
+        3,
+        "P"
+      ],
+      [
+        "2025-12-13",
+        "Amistoso",
+        "Marathon",
+        "2014",
+        5,
+        5,
+        "E"
+      ],
+      [
+        "2025-12-13",
+        "Amistoso",
+        "Marathon",
+        "2015",
+        3,
+        4,
+        "P"
+      ],
+      [
+        "2025-12-13",
+        "Amistoso",
+        "Marathon",
+        "2016",
+        4,
+        3,
+        "G"
+      ],
+      [
+        "2025-12-13",
+        "Amistoso",
+        "Marathon",
+        "2017",
+        1,
+        1,
+        "E"
+      ]
+    ],
+    "rojo": [
+      [
+        "2025-02-22",
+        "Amistoso",
+        "Club Leones",
+        "2012",
+        0,
+        7,
+        "P"
+      ],
+      [
+        "2025-02-22",
+        "Amistoso",
+        "Club Leones",
+        "2013",
+        4,
+        2,
+        "G"
+      ],
+      [
+        "2025-02-22",
+        "Amistoso",
+        "Club Leones",
+        "2014",
+        3,
+        1,
+        "G"
+      ],
+      [
+        "2025-02-22",
+        "Amistoso",
+        "Club Leones",
+        "2015",
+        3,
+        4,
+        "P"
+      ],
+      [
+        "2025-02-22",
+        "Amistoso",
+        "Club Leones",
+        "2016",
+        2,
+        4,
+        "P"
+      ],
+      [
+        "2025-02-22",
+        "Amistoso",
+        "Club Leones",
+        "2017",
+        2,
+        3,
+        "P"
+      ],
+      [
+        "2025-03-08",
+        "Amistoso",
+        "Flores Club",
+        "2012",
+        4,
+        1,
+        "G"
+      ],
+      [
+        "2025-03-08",
+        "Amistoso",
+        "Flores Club",
+        "2013",
+        4,
+        2,
+        "G"
+      ],
+      [
+        "2025-03-08",
+        "Amistoso",
+        "Flores Club",
+        "2014",
+        0,
+        1,
+        "P"
+      ],
+      [
+        "2025-03-08",
+        "Amistoso",
+        "Flores Club",
+        "2015",
+        2,
+        2,
+        "E"
+      ],
+      [
+        "2025-03-08",
+        "Amistoso",
+        "Flores Club",
+        "2016",
+        3,
+        2,
+        "G"
+      ],
+      [
+        "2025-03-08",
+        "Amistoso",
+        "Flores Club",
+        "2017",
+        0,
+        5,
+        "P"
+      ],
+      [
+        "2025-03-15",
+        "Amistoso",
+        "Suela Dorada",
+        "2012",
+        6,
+        5,
+        "G"
+      ],
+      [
+        "2025-03-15",
+        "Amistoso",
+        "Suela Dorada",
+        "2013",
+        4,
+        4,
+        "E"
+      ],
+      [
+        "2025-03-15",
+        "Amistoso",
+        "Suela Dorada",
+        "2014",
+        2,
+        0,
+        "G"
+      ],
+      [
+        "2025-03-15",
+        "Amistoso",
+        "Suela Dorada",
+        "2015",
+        4,
+        4,
+        "E"
+      ],
+      [
+        "2025-03-15",
+        "Amistoso",
+        "Suela Dorada",
+        "2016",
+        2,
+        1,
+        "G"
+      ],
+      [
+        "2025-03-15",
+        "Amistoso",
+        "Suela Dorada",
+        "2017",
+        1,
+        2,
+        "P"
+      ],
+      [
+        "2025-03-29",
+        "Amistoso",
+        "Club Añasco",
+        "2012",
+        2,
+        6,
+        "P"
+      ],
+      [
+        "2025-03-29",
+        "Amistoso",
+        "Club Añasco",
+        "2013",
+        3,
+        5,
+        "P"
+      ],
+      [
+        "2025-03-29",
+        "Amistoso",
+        "Club Añasco",
+        "2014",
+        4,
+        4,
+        "E"
+      ],
+      [
+        "2025-03-29",
+        "Amistoso",
+        "Club Añasco",
+        "2015",
+        3,
+        4,
+        "P"
+      ],
+      [
+        "2025-03-29",
+        "Amistoso",
+        "Club Añasco",
+        "2016",
+        1,
+        7,
+        "P"
+      ],
+      [
+        "2025-03-29",
+        "Amistoso",
+        "Club Añasco",
+        "2017",
+        3,
+        4,
+        "P"
+      ],
+      [
+        "2025-04-05",
+        "Amistoso",
+        "River Plate Chacabuco R",
+        "2012",
+        4,
+        6,
+        "P"
+      ],
+      [
+        "2025-04-05",
+        "Amistoso",
+        "River Plate Chacabuco R",
+        "2013",
+        8,
+        7,
+        "G"
+      ],
+      [
+        "2025-04-05",
+        "Amistoso",
+        "River Plate Chacabuco R",
+        "2014",
+        4,
+        5,
+        "P"
+      ],
+      [
+        "2025-04-05",
+        "Amistoso",
+        "River Plate Chacabuco R",
+        "2015",
+        2,
+        4,
+        "P"
+      ],
+      [
+        "2025-04-05",
+        "Amistoso",
+        "River Plate Chacabuco R",
+        "2016",
+        2,
+        0,
+        "G"
+      ],
+      [
+        "2025-04-05",
+        "Amistoso",
+        "River Plate Chacabuco R",
+        "2017",
+        4,
+        4,
+        "E"
+      ],
+      [
+        "2025-04-12",
+        "TABI",
+        "Círculo Belgrano",
+        "2012",
+        8,
+        2,
+        "G"
+      ],
+      [
+        "2025-04-12",
+        "TABI",
+        "Círculo Belgrano",
+        "2013",
+        8,
+        5,
+        "G"
+      ],
+      [
+        "2025-04-12",
+        "TABI",
+        "Círculo Belgrano",
+        "2014",
+        3,
+        3,
+        "E"
+      ],
+      [
+        "2025-04-12",
+        "TABI",
+        "Círculo Belgrano",
+        "2015",
+        5,
+        6,
+        "P"
+      ],
+      [
+        "2025-04-12",
+        "TABI",
+        "Círculo Belgrano",
+        "2016",
+        1,
+        3,
+        "P"
+      ],
+      [
+        "2025-04-12",
+        "TABI",
+        "Círculo Belgrano",
+        "2017",
+        3,
+        0,
+        "G"
+      ],
+      [
+        "2025-04-18",
+        "TABI",
+        "Círculo Belgrano",
+        "2012",
+        0,
+        1,
+        "P"
+      ],
+      [
+        "2025-04-18",
+        "TABI",
+        "Círculo Belgrano",
+        "2013",
+        1,
+        12,
+        "P"
+      ],
+      [
+        "2025-04-18",
+        "TABI",
+        "Círculo Belgrano",
+        "2014",
+        4,
+        1,
+        "G"
+      ],
+      [
+        "2025-04-18",
+        "TABI",
+        "Círculo Belgrano",
+        "2015",
+        3,
+        4,
+        "P"
+      ],
+      [
+        "2025-04-18",
+        "TABI",
+        "Círculo Belgrano",
+        "2016",
+        1,
+        8,
+        "P"
+      ],
+      [
+        "2025-04-18",
+        "TABI",
+        "Círculo Belgrano",
+        "2017",
+        1,
+        1,
+        "E"
+      ],
+      [
+        "2025-04-26",
+        "TABI",
+        "Racing Club (VDP)",
+        "2012",
+        7,
+        0,
+        "G"
+      ],
+      [
+        "2025-04-26",
+        "TABI",
+        "Racing Club (VDP)",
+        "2013",
+        9,
+        4,
+        "G"
+      ],
+      [
+        "2025-04-26",
+        "TABI",
+        "Racing Club (VDP)",
+        "2014",
+        1,
+        0,
+        "G"
+      ],
+      [
+        "2025-04-26",
+        "TABI",
+        "Racing Club (VDP)",
+        "2015",
+        7,
+        0,
+        "G"
+      ],
+      [
+        "2025-04-26",
+        "TABI",
+        "Racing Club (VDP)",
+        "2016",
+        8,
+        1,
+        "G"
+      ],
+      [
+        "2025-04-26",
+        "TABI",
+        "Racing Club (VDP)",
+        "2017",
+        8,
+        0,
+        "G"
+      ],
+      [
+        "2025-05-10",
+        "TABI",
+        "Círculo Belgrano",
+        "2012",
+        8,
+        3,
+        "G"
+      ],
+      [
+        "2025-05-10",
+        "TABI",
+        "Círculo Belgrano",
+        "2013",
+        5,
+        3,
+        "G"
+      ],
+      [
+        "2025-05-10",
+        "TABI",
+        "Círculo Belgrano",
+        "2014",
+        1,
+        3,
+        "P"
+      ],
+      [
+        "2025-05-10",
+        "TABI",
+        "Círculo Belgrano",
+        "2015",
+        0,
+        3,
+        "P"
+      ],
+      [
+        "2025-05-10",
+        "TABI",
+        "Círculo Belgrano",
+        "2016",
+        2,
+        2,
+        "E"
+      ],
+      [
+        "2025-05-10",
+        "TABI",
+        "Círculo Belgrano",
+        "2017",
+        5,
+        7,
+        "P"
+      ],
+      [
+        "2025-05-17",
+        "TABI",
+        "Suela Dorada",
+        "2012",
+        3,
+        5,
+        "P"
+      ],
+      [
+        "2025-05-17",
+        "TABI",
+        "Suela Dorada",
+        "2013",
+        5,
+        3,
+        "G"
+      ],
+      [
+        "2025-05-17",
+        "TABI",
+        "Suela Dorada",
+        "2014",
+        0,
+        4,
+        "P"
+      ],
+      [
+        "2025-05-17",
+        "TABI",
+        "Suela Dorada",
+        "2015",
+        1,
+        3,
+        "P"
+      ],
+      [
+        "2025-05-17",
+        "TABI",
+        "Suela Dorada",
+        "2016",
+        1,
+        2,
+        "P"
+      ],
+      [
+        "2025-05-17",
+        "TABI",
+        "Suela Dorada",
+        "2017",
+        0,
+        2,
+        "P"
+      ],
+      [
+        "2025-05-24",
+        "TABI",
+        "Bajo Flores",
+        "2012",
+        4,
+        3,
+        "G"
+      ],
+      [
+        "2025-05-24",
+        "TABI",
+        "Bajo Flores",
+        "2013",
+        5,
+        2,
+        "G"
+      ],
+      [
+        "2025-05-24",
+        "TABI",
+        "Bajo Flores",
+        "2014",
+        0,
+        1,
+        "P"
+      ],
+      [
+        "2025-05-24",
+        "TABI",
+        "Bajo Flores",
+        "2015",
+        1,
+        0,
+        "G"
+      ],
+      [
+        "2025-05-24",
+        "TABI",
+        "Bajo Flores",
+        "2016",
+        5,
+        1,
+        "G"
+      ],
+      [
+        "2025-05-24",
+        "TABI",
+        "Bajo Flores",
+        "2017",
+        3,
+        1,
+        "G"
+      ],
+      [
+        "2025-06-07",
+        "TABI",
+        "Alvear Club",
+        "2012",
+        2,
+        1,
+        "G"
+      ],
+      [
+        "2025-06-07",
+        "TABI",
+        "Alvear Club",
+        "2013",
+        7,
+        2,
+        "G"
+      ],
+      [
+        "2025-06-07",
+        "TABI",
+        "Alvear Club",
+        "2014",
+        3,
+        2,
+        "G"
+      ],
+      [
+        "2025-06-07",
+        "TABI",
+        "Alvear Club",
+        "2015",
+        1,
+        1,
+        "E"
+      ],
+      [
+        "2025-06-07",
+        "TABI",
+        "Alvear Club",
+        "2016",
+        5,
+        1,
+        "G"
+      ],
+      [
+        "2025-06-07",
+        "TABI",
+        "Alvear Club",
+        "2017",
+        2,
+        0,
+        "G"
+      ],
+      [
+        "2025-06-14",
+        "TABI",
+        "El Lucero",
+        "2012",
+        4,
+        6,
+        "P"
+      ],
+      [
+        "2025-06-14",
+        "TABI",
+        "El Lucero",
+        "2013",
+        12,
+        1,
+        "G"
+      ],
+      [
+        "2025-06-14",
+        "TABI",
+        "El Lucero",
+        "2014",
+        3,
+        5,
+        "P"
+      ],
+      [
+        "2025-06-14",
+        "TABI",
+        "El Lucero",
+        "2015",
+        3,
+        2,
+        "G"
+      ],
+      [
+        "2025-06-14",
+        "TABI",
+        "El Lucero",
+        "2016",
+        2,
+        4,
+        "P"
+      ],
+      [
+        "2025-06-14",
+        "TABI",
+        "El Lucero",
+        "2017",
+        3,
+        0,
+        "G"
+      ],
+      [
+        "2025-06-21",
+        "Amistoso",
+        "Villa Mitre",
+        "2012",
+        6,
+        3,
+        "G"
+      ],
+      [
+        "2025-06-21",
+        "Amistoso",
+        "Villa Mitre",
+        "2013",
+        7,
+        3,
+        "G"
+      ],
+      [
+        "2025-06-21",
+        "Amistoso",
+        "Villa Mitre",
+        "2014",
+        3,
+        5,
+        "P"
+      ],
+      [
+        "2025-06-21",
+        "Amistoso",
+        "Villa Mitre",
+        "2015",
+        4,
+        2,
+        "G"
+      ],
+      [
+        "2025-06-21",
+        "Amistoso",
+        "Villa Mitre",
+        "2016",
+        5,
+        1,
+        "G"
+      ],
+      [
+        "2025-06-21",
+        "Amistoso",
+        "Villa Mitre",
+        "2017",
+        1,
+        4,
+        "P"
+      ],
+      [
+        "2025-06-28",
+        "TABI",
+        "Claridad",
+        "2012",
+        3,
+        4,
+        "P"
+      ],
+      [
+        "2025-06-28",
+        "TABI",
+        "Claridad",
+        "2013",
+        6,
+        0,
+        "G"
+      ],
+      [
+        "2025-06-28",
+        "TABI",
+        "Claridad",
+        "2014",
+        5,
+        0,
+        "G"
+      ],
+      [
+        "2025-06-28",
+        "TABI",
+        "Claridad",
+        "2015",
+        4,
+        0,
+        "G"
+      ],
+      [
+        "2025-06-28",
+        "TABI",
+        "Claridad",
+        "2016",
+        3,
+        1,
+        "G"
+      ],
+      [
+        "2025-06-28",
+        "TABI",
+        "Claridad",
+        "2017",
+        5,
+        1,
+        "G"
+      ],
+      [
+        "2025-07-05",
+        "Amistoso",
+        "River Plate Flores",
+        "2012",
+        5,
+        3,
+        "G"
+      ],
+      [
+        "2025-07-05",
+        "Amistoso",
+        "River Plate Flores",
+        "2013",
+        6,
+        2,
+        "G"
+      ],
+      [
+        "2025-07-05",
+        "Amistoso",
+        "River Plate Flores",
+        "2014",
+        5,
+        4,
+        "G"
+      ],
+      [
+        "2025-07-05",
+        "Amistoso",
+        "River Plate Flores",
+        "2015",
+        4,
+        2,
+        "G"
+      ],
+      [
+        "2025-07-05",
+        "Amistoso",
+        "River Plate Flores",
+        "2016",
+        9,
+        0,
+        "G"
+      ],
+      [
+        "2025-07-05",
+        "Amistoso",
+        "River Plate Flores",
+        "2017",
+        1,
+        0,
+        "G"
+      ],
+      [
+        "2025-08-09",
+        "Amistoso",
+        "Suela Dorada",
+        "2012",
+        1,
+        4,
+        "P"
+      ],
+      [
+        "2025-08-09",
+        "Amistoso",
+        "Suela Dorada",
+        "2013",
+        1,
+        4,
+        "P"
+      ],
+      [
+        "2025-08-09",
+        "Amistoso",
+        "Suela Dorada",
+        "2014",
+        6,
+        1,
+        "G"
+      ],
+      [
+        "2025-08-09",
+        "Amistoso",
+        "Suela Dorada",
+        "2015",
+        1,
+        3,
+        "P"
+      ],
+      [
+        "2025-08-09",
+        "Amistoso",
+        "Suela Dorada",
+        "2016",
+        1,
+        3,
+        "P"
+      ],
+      [
+        "2025-08-09",
+        "Amistoso",
+        "Suela Dorada",
+        "2017",
+        1,
+        3,
+        "P"
+      ],
+      [
+        "2025-08-23",
+        "TABI",
+        "Bajo Flores",
+        "2012",
+        1,
+        2,
+        "P"
+      ],
+      [
+        "2025-08-23",
+        "TABI",
+        "Bajo Flores",
+        "2013",
+        10,
+        1,
+        "G"
+      ],
+      [
+        "2025-08-23",
+        "TABI",
+        "Bajo Flores",
+        "2014",
+        4,
+        6,
+        "P"
+      ],
+      [
+        "2025-08-23",
+        "TABI",
+        "Bajo Flores",
+        "2015",
+        4,
+        1,
+        "G"
+      ],
+      [
+        "2025-08-23",
+        "TABI",
+        "Bajo Flores",
+        "2016",
+        2,
+        1,
+        "G"
+      ],
+      [
+        "2025-08-23",
+        "TABI",
+        "Bajo Flores",
+        "2017",
+        3,
+        1,
+        "G"
+      ],
+      [
+        "2025-08-30",
+        "TABI",
+        "Círculo General Belgrano",
+        "2012",
+        4,
+        0,
+        "G"
+      ],
+      [
+        "2025-08-30",
+        "TABI",
+        "Círculo General Belgrano",
+        "2013",
+        8,
+        0,
+        "G"
+      ],
+      [
+        "2025-08-30",
+        "TABI",
+        "Círculo General Belgrano",
+        "2014",
+        4,
+        0,
+        "G"
+      ],
+      [
+        "2025-08-30",
+        "TABI",
+        "Círculo General Belgrano",
+        "2015",
+        1,
+        4,
+        "P"
+      ],
+      [
+        "2025-08-30",
+        "TABI",
+        "Círculo General Belgrano",
+        "2016",
+        1,
+        2,
+        "P"
+      ],
+      [
+        "2025-08-30",
+        "TABI",
+        "Círculo General Belgrano",
+        "2017",
+        0,
+        4,
+        "P"
+      ],
+      [
+        "2025-09-06",
+        "TABI",
+        "El Lucero",
+        "2012",
+        3,
+        6,
+        "P"
+      ],
+      [
+        "2025-09-06",
+        "TABI",
+        "El Lucero",
+        "2013",
+        10,
+        1,
+        "G"
+      ],
+      [
+        "2025-09-06",
+        "TABI",
+        "El Lucero",
+        "2014",
+        4,
+        1,
+        "G"
+      ],
+      [
+        "2025-09-06",
+        "TABI",
+        "El Lucero",
+        "2015",
+        7,
+        1,
+        "G"
+      ],
+      [
+        "2025-09-06",
+        "TABI",
+        "El Lucero",
+        "2016",
+        4,
+        2,
+        "G"
+      ],
+      [
+        "2025-09-06",
+        "TABI",
+        "El Lucero",
+        "2017",
+        3,
+        0,
+        "G"
+      ],
+      [
+        "2025-09-13",
+        "TABI",
+        "Claridad",
+        "2012",
+        1,
+        6,
+        "P"
+      ],
+      [
+        "2025-09-13",
+        "TABI",
+        "Claridad",
+        "2013",
+        7,
+        0,
+        "G"
+      ],
+      [
+        "2025-09-13",
+        "TABI",
+        "Claridad",
+        "2014",
+        2,
+        0,
+        "G"
+      ],
+      [
+        "2025-09-13",
+        "TABI",
+        "Claridad",
+        "2015",
+        5,
+        0,
+        "G"
+      ],
+      [
+        "2025-09-13",
+        "TABI",
+        "Claridad",
+        "2016",
+        4,
+        0,
+        "G"
+      ],
+      [
+        "2025-09-13",
+        "TABI",
+        "Claridad",
+        "2017",
+        0,
+        2,
+        "P"
+      ],
+      [
+        "2025-09-20",
+        "TABI",
+        "Suela Dorada",
+        "2012",
+        3,
+        3,
+        "E"
+      ],
+      [
+        "2025-09-20",
+        "TABI",
+        "Suela Dorada",
+        "2013",
+        3,
+        2,
+        "G"
+      ],
+      [
+        "2025-09-20",
+        "TABI",
+        "Suela Dorada",
+        "2014",
+        2,
+        4,
+        "P"
+      ],
+      [
+        "2025-09-20",
+        "TABI",
+        "Suela Dorada",
+        "2015",
+        0,
+        1,
+        "P"
+      ],
+      [
+        "2025-09-20",
+        "TABI",
+        "Suela Dorada",
+        "2016",
+        1,
+        1,
+        "E"
+      ],
+      [
+        "2025-09-20",
+        "TABI",
+        "Suela Dorada",
+        "2017",
+        0,
+        4,
+        "P"
+      ],
+      [
+        "2025-10-04",
+        "TABI",
+        "Alvear Club",
+        "2012",
+        5,
+        2,
+        "G"
+      ],
+      [
+        "2025-10-04",
+        "TABI",
+        "Alvear Club",
+        "2013",
+        0,
+        3,
+        "P"
+      ],
+      [
+        "2025-10-04",
+        "TABI",
+        "Alvear Club",
+        "2014",
+        1,
+        2,
+        "P"
+      ],
+      [
+        "2025-10-04",
+        "TABI",
+        "Alvear Club",
+        "2015",
+        2,
+        1,
+        "G"
+      ],
+      [
+        "2025-10-04",
+        "TABI",
+        "Alvear Club",
+        "2016",
+        2,
+        0,
+        "G"
+      ],
+      [
+        "2025-10-04",
+        "TABI",
+        "Alvear Club",
+        "2017",
+        0,
+        4,
+        "P"
+      ],
+      [
+        "2025-10-04",
+        "Amistoso",
+        "Alvear Club",
+        "2018",
+        3,
+        0,
+        "G"
+      ],
+      [
+        "2025-10-11",
+        "TABI",
+        "Claridad",
+        "2012",
+        7,
+        8,
+        "P"
+      ],
+      [
+        "2025-10-11",
+        "TABI",
+        "Claridad",
+        "2013",
+        13,
+        3,
+        "G"
+      ],
+      [
+        "2025-10-11",
+        "TABI",
+        "Claridad",
+        "2015",
+        8,
+        2,
+        "G"
+      ],
+      [
+        "2025-10-11",
+        "TABI",
+        "Claridad",
+        "2016",
+        4,
+        1,
+        "G"
+      ],
+      [
+        "2025-10-11",
+        "TABI",
+        "Claridad",
+        "2017",
+        1,
+        0,
+        "G"
+      ],
+      [
+        "2025-10-18",
+        "TABI",
+        "Bajo Flores",
+        "2012",
+        3,
+        2,
+        "G"
+      ],
+      [
+        "2025-10-18",
+        "TABI",
+        "Bajo Flores",
+        "2013",
+        14,
+        1,
+        "G"
+      ],
+      [
+        "2025-10-18",
+        "TABI",
+        "Bajo Flores",
+        "2014",
+        10,
+        3,
+        "G"
+      ],
+      [
+        "2025-10-18",
+        "TABI",
+        "Bajo Flores",
+        "2015",
+        6,
+        0,
+        "G"
+      ],
+      [
+        "2025-10-18",
+        "TABI",
+        "Bajo Flores",
+        "2016",
+        8,
+        2,
+        "G"
+      ],
+      [
+        "2025-10-18",
+        "TABI",
+        "Bajo Flores",
+        "2017",
+        3,
+        0,
+        "G"
+      ],
+      [
+        "2025-10-25",
+        "TABI",
+        "Círculo General Belgrano",
+        "2012",
+        6,
+        1,
+        "G"
+      ],
+      [
+        "2025-10-25",
+        "TABI",
+        "Círculo General Belgrano",
+        "2013",
+        9,
+        0,
+        "G"
+      ],
+      [
+        "2025-10-25",
+        "TABI",
+        "Círculo General Belgrano",
+        "2014",
+        4,
+        1,
+        "G"
+      ],
+      [
+        "2025-10-25",
+        "TABI",
+        "Círculo General Belgrano",
+        "2015",
+        1,
+        3,
+        "P"
+      ],
+      [
+        "2025-10-25",
+        "TABI",
+        "Círculo General Belgrano",
+        "2016",
+        1,
+        2,
+        "P"
+      ],
+      [
+        "2025-10-25",
+        "TABI",
+        "Círculo General Belgrano",
+        "2017",
+        0,
+        10,
+        "P"
+      ],
+      [
+        "2025-11-01",
+        "TABI",
+        "El Lucero",
+        "2012",
+        3,
+        6,
+        "P"
+      ],
+      [
+        "2025-11-01",
+        "TABI",
+        "El Lucero",
+        "2013",
+        6,
+        2,
+        "G"
+      ],
+      [
+        "2025-11-01",
+        "TABI",
+        "El Lucero",
+        "2014",
+        1,
+        1,
+        "E"
+      ],
+      [
+        "2025-11-01",
+        "TABI",
+        "El Lucero",
+        "2015",
+        2,
+        1,
+        "G"
+      ],
+      [
+        "2025-11-01",
+        "TABI",
+        "El Lucero",
+        "2016",
+        0,
+        3,
+        "P"
+      ],
+      [
+        "2025-11-01",
+        "TABI",
+        "El Lucero",
+        "2017",
+        2,
+        1,
+        "G"
+      ],
+      [
+        "2025-11-08",
+        "TABI",
+        "Suela Dorada",
+        "2012",
+        5,
+        4,
+        "G"
+      ],
+      [
+        "2025-11-08",
+        "TABI",
+        "Suela Dorada",
+        "2013",
+        3,
+        2,
+        "G"
+      ],
+      [
+        "2025-11-08",
+        "TABI",
+        "Suela Dorada",
+        "2014",
+        2,
+        8,
+        "P"
+      ],
+      [
+        "2025-11-08",
+        "TABI",
+        "Suela Dorada",
+        "2015",
+        2,
+        2,
+        "E"
+      ],
+      [
+        "2025-11-08",
+        "TABI",
+        "Suela Dorada",
+        "2016",
+        1,
+        3,
+        "P"
+      ],
+      [
+        "2025-11-08",
+        "TABI",
+        "Suela Dorada",
+        "2017",
+        1,
+        3,
+        "P"
+      ],
+      [
+        "2025-11-29",
+        "TABI",
+        "Alvear Club",
+        "2012",
+        6,
+        2,
+        "G"
+      ],
+      [
+        "2025-11-29",
+        "TABI",
+        "Alvear Club",
+        "2013",
+        6,
+        2,
+        "G"
+      ],
+      [
+        "2025-11-29",
+        "TABI",
+        "Alvear Club",
+        "2014",
+        2,
+        3,
+        "P"
+      ],
+      [
+        "2025-11-29",
+        "TABI",
+        "Alvear Club",
+        "2015",
+        0,
+        0,
+        "E"
+      ],
+      [
+        "2025-11-29",
+        "TABI",
+        "Alvear Club",
+        "2016",
+        1,
+        2,
+        "P"
+      ],
+      [
+        "2025-11-29",
+        "TABI",
+        "Alvear Club",
+        "2017",
+        1,
+        5,
+        "P"
+      ],
+      [
+        "2025-12-06",
+        "TABI",
+        "Suela Dorada",
+        "2012",
+        1,
+        2,
+        "P"
+      ],
+      [
+        "2025-12-06",
+        "TABI",
+        "Suela Dorada",
+        "2013",
+        2,
+        1,
+        "G"
+      ],
+      [
+        "2025-12-06",
+        "TABI",
+        "Suela Dorada",
+        "2014",
+        0,
+        7,
+        "P"
+      ],
+      [
+        "2025-12-06",
+        "TABI",
+        "Suela Dorada",
+        "2015",
+        1,
+        2,
+        "P"
+      ],
+      [
+        "2025-12-06",
+        "TABI",
+        "Suela Dorada",
+        "2016",
+        1,
+        2,
+        "P"
+      ],
+      [
+        "2025-12-06",
+        "TABI",
+        "Suela Dorada",
+        "2017",
+        2,
+        5,
+        "P"
+      ]
+    ],
+    "violeta": [
+      [
+        "2025-03-15",
+        "Amistoso",
+        "CA Huracán",
+        "FF 2009/2010",
+        4,
+        3,
+        "G"
+      ],
+      [
+        "2025-03-15",
+        "Amistoso",
+        "CA Huracán",
+        "FF 2011/2012",
+        3,
+        1,
+        "G"
+      ],
+      [
+        "2025-03-15",
+        "Amistoso",
+        "CA Huracán",
+        "FF 2013/2014",
+        1,
+        11,
+        "P"
+      ],
+      [
+        "2025-03-15",
+        "Amistoso",
+        "CA Huracán",
+        "FF 2014/2015",
+        3,
+        1,
+        "G"
+      ],
+      [
+        "2025-03-22",
+        "LAAMBA",
+        "CA Atlanta",
+        "FF 2009/2010",
+        4,
+        0,
+        "G"
+      ],
+      [
+        "2025-03-22",
+        "LAAMBA",
+        "CA Atlanta",
+        "FF 2011/2012",
+        5,
+        0,
+        "G"
+      ],
+      [
+        "2025-03-22",
+        "LAAMBA",
+        "CA Atlanta",
+        "FF 2013/2014",
+        4,
+        1,
+        "G"
+      ],
+      [
+        "2025-03-22",
+        "LAAMBA",
+        "CA Atlanta",
+        "FF 2015/2016",
+        2,
+        1,
+        "G"
+      ],
+      [
+        "2025-03-29",
+        "LAAMBA",
+        "Defensores Santos Lugares",
+        "FF 2009/2010",
+        4,
+        4,
+        "E"
+      ],
+      [
+        "2025-03-29",
+        "LAAMBA",
+        "Defensores Santos Lugares",
+        "FF 2011/2012",
+        2,
+        1,
+        "G"
+      ],
+      [
+        "2025-03-29",
+        "LAAMBA",
+        "Defensores Santos Lugares",
+        "FF 2013/2014",
+        3,
+        1,
+        "G"
+      ],
+      [
+        "2025-03-29",
+        "LAAMBA",
+        "Defensores Santos Lugares",
+        "FF 2015/2016",
+        1,
+        2,
+        "P"
+      ],
+      [
+        "2025-04-05",
+        "Amistoso",
+        "Santiaguito de Liniers",
+        "FF 2009/2010",
+        3,
+        2,
+        "G"
+      ],
+      [
+        "2025-04-05",
+        "Amistoso",
+        "Santiaguito de Liniers",
+        "FF 2011/2012",
+        6,
+        0,
+        "G"
+      ],
+      [
+        "2025-04-05",
+        "Amistoso",
+        "Santiaguito de Liniers",
+        "FF 2013/2014",
+        2,
+        0,
+        "G"
+      ],
+      [
+        "2025-04-05",
+        "Amistoso",
+        "Santiaguito de Liniers",
+        "FF 2015/2016",
+        1,
+        6,
+        "P"
+      ],
+      [
+        "2025-04-12",
+        "LAAMBA",
+        "Fátima",
+        "FF 2009/2010",
+        1,
+        4,
+        "P"
+      ],
+      [
+        "2025-04-12",
+        "LAAMBA",
+        "Fátima",
+        "FF 2011/2012",
+        0,
+        4,
+        "P"
+      ],
+      [
+        "2025-04-12",
+        "LAAMBA",
+        "Fátima",
+        "FF 2013/2014",
+        0,
+        2,
+        "P"
+      ],
+      [
+        "2025-04-12",
+        "LAAMBA",
+        "Fátima",
+        "FF 2015/2016",
+        1,
+        3,
+        "P"
+      ],
+      [
+        "2025-04-26",
+        "LAAMBA",
+        "CA Atlanta",
+        "FF 2009/2010",
+        5,
+        0,
+        "G"
+      ],
+      [
+        "2025-04-26",
+        "LAAMBA",
+        "CA Atlanta",
+        "FF 2011/2012",
+        6,
+        2,
+        "G"
+      ],
+      [
+        "2025-04-26",
+        "LAAMBA",
+        "CA Atlanta",
+        "FF 2013/2014",
+        2,
+        3,
+        "P"
+      ],
+      [
+        "2025-04-26",
+        "LAAMBA",
+        "CA Atlanta",
+        "FF 2015/2016",
+        0,
+        4,
+        "P"
+      ],
+      [
+        "2025-05-24",
+        "LAAMBA",
+        "Alvear Club",
+        "FF 2009/2010",
+        5,
+        2,
+        "G"
+      ],
+      [
+        "2025-05-24",
+        "LAAMBA",
+        "Alvear Club",
+        "FF 2011/2012",
+        1,
+        0,
+        "G"
+      ],
+      [
+        "2025-05-24",
+        "LAAMBA",
+        "Alvear Club",
+        "FF 2013/2014",
+        0,
+        2,
+        "P"
+      ],
+      [
+        "2025-05-24",
+        "LAAMBA",
+        "Alvear Club",
+        "FF 2015/2016",
+        1,
+        0,
+        "G"
+      ],
+      [
+        "2025-05-31",
+        "LAAMBA",
+        "CA Huracán",
+        "FF 2009/2010",
+        3,
+        3,
+        "E"
+      ],
+      [
+        "2025-05-31",
+        "LAAMBA",
+        "CA Huracán",
+        "FF 2011/2012",
+        3,
+        2,
+        "G"
+      ],
+      [
+        "2025-05-31",
+        "LAAMBA",
+        "CA Huracán",
+        "FF 2013/2014",
+        0,
+        3,
+        "P"
+      ],
+      [
+        "2025-05-31",
+        "LAAMBA",
+        "CA Huracán",
+        "FF 2015/2016",
+        2,
+        2,
+        "E"
+      ],
+      [
+        "2025-06-07",
+        "LAAMBA",
+        "Defensores Santos Lugares",
+        "FF 2009/2010",
+        0,
+        3,
+        "P"
+      ],
+      [
+        "2025-06-07",
+        "LAAMBA",
+        "Defensores Santos Lugares",
+        "FF 2011/2012",
+        2,
+        4,
+        "P"
+      ],
+      [
+        "2025-06-07",
+        "LAAMBA",
+        "Defensores Santos Lugares",
+        "FF 2013/2014",
+        3,
+        3,
+        "E"
+      ],
+      [
+        "2025-06-07",
+        "LAAMBA",
+        "Defensores Santos Lugares",
+        "FF 2015/2016",
+        4,
+        1,
+        "G"
+      ],
+      [
+        "2025-06-14",
+        "Amistoso",
+        "El Semillero",
+        "FF 2009/2010",
+        7,
+        1,
+        "G"
+      ],
+      [
+        "2025-06-14",
+        "Amistoso",
+        "El Semillero",
+        "FF 2011/2012",
+        4,
+        1,
+        "G"
+      ],
+      [
+        "2025-06-14",
+        "Amistoso",
+        "El Semillero",
+        "FF 2013/2014",
+        3,
+        0,
+        "G"
+      ],
+      [
+        "2025-06-14",
+        "Amistoso",
+        "El Semillero",
+        "FF 2016/2017",
+        2,
+        0,
+        "G"
+      ],
+      [
+        "2025-06-21",
+        "LAAMBA",
+        "CA Atlanta",
+        "FF 2009/2010",
+        5,
+        0,
+        "G"
+      ],
+      [
+        "2025-06-21",
+        "LAAMBA",
+        "CA Atlanta",
+        "FF 2011/2012",
+        6,
+        0,
+        "G"
+      ],
+      [
+        "2025-06-21",
+        "LAAMBA",
+        "CA Atlanta",
+        "FF 2013/2014",
+        0,
+        0,
+        "E"
+      ],
+      [
+        "2025-06-21",
+        "LAAMBA",
+        "CA Atlanta",
+        "FF 2015/2016",
+        3,
+        0,
+        "G"
+      ],
+      [
+        "2025-06-28",
+        "LAAMBA",
+        "Alvear Club",
+        "FF 2009/2010",
+        5,
+        0,
+        "G"
+      ],
+      [
+        "2025-06-28",
+        "LAAMBA",
+        "Alvear Club",
+        "FF 2011/2012",
+        6,
+        6,
+        "E"
+      ],
+      [
+        "2025-06-28",
+        "LAAMBA",
+        "Alvear Club",
+        "FF 2013/2014",
+        2,
+        3,
+        "P"
+      ],
+      [
+        "2025-06-28",
+        "LAAMBA",
+        "Alvear Club",
+        "FF 2015/2016",
+        1,
+        4,
+        "P"
+      ],
+      [
+        "2025-06-28",
+        "LAAMBA",
+        "Alvear Club",
+        "FF 2017/2018",
+        1,
+        2,
+        "P"
+      ],
+      [
+        "2025-07-05",
+        "LAAMBA",
+        "Talleres Bajo Flores",
+        "FF 2009/2010",
+        4,
+        0,
+        "G"
+      ],
+      [
+        "2025-07-05",
+        "LAAMBA",
+        "Talleres Bajo Flores",
+        "FF 2011/2012",
+        2,
+        1,
+        "G"
+      ],
+      [
+        "2025-07-05",
+        "LAAMBA",
+        "Talleres Bajo Flores",
+        "FF 2013/2014",
+        0,
+        0,
+        "E"
+      ],
+      [
+        "2025-07-05",
+        "LAAMBA",
+        "Talleres Bajo Flores",
+        "FF 2015/2016",
+        2,
+        0,
+        "G"
+      ],
+      [
+        "2025-07-12",
+        "LAAMBA",
+        "CA Huracán",
+        "FF 2009/2010",
+        2,
+        1,
+        "G"
+      ],
+      [
+        "2025-07-12",
+        "LAAMBA",
+        "CA Huracán",
+        "FF 2011/2012",
+        0,
+        1,
+        "P"
+      ],
+      [
+        "2025-07-12",
+        "LAAMBA",
+        "CA Huracán",
+        "FF 2013/2014",
+        7,
+        0,
+        "G"
+      ],
+      [
+        "2025-07-12",
+        "LAAMBA",
+        "CA Huracán",
+        "FF 2015/2016",
+        10,
+        0,
+        "G"
+      ],
+      [
+        "2025-08-09",
+        "LAAMBA",
+        "Defensores Santos Lugares",
+        "FF 2009/2010",
+        2,
+        2,
+        "E"
+      ],
+      [
+        "2025-08-09",
+        "LAAMBA",
+        "Defensores Santos Lugares",
+        "FF 2011/2012",
+        6,
+        1,
+        "G"
+      ],
+      [
+        "2025-08-09",
+        "LAAMBA",
+        "Defensores Santos Lugares",
+        "FF 2013/2014",
+        4,
+        3,
+        "G"
+      ],
+      [
+        "2025-08-09",
+        "LAAMBA",
+        "Defensores Santos Lugares",
+        "FF 2015/2016",
+        5,
+        3,
+        "G"
+      ],
+      [
+        "2025-08-23",
+        "LAAMBA",
+        "Talleres Bajo Flores",
+        "FF 2009/2010",
+        3,
+        1,
+        "G"
+      ],
+      [
+        "2025-08-23",
+        "LAAMBA",
+        "Talleres Bajo Flores",
+        "FF 2011/2012",
+        2,
+        2,
+        "E"
+      ],
+      [
+        "2025-08-23",
+        "LAAMBA",
+        "Talleres Bajo Flores",
+        "FF 2013/2014",
+        2,
+        2,
+        "E"
+      ],
+      [
+        "2025-08-23",
+        "LAAMBA",
+        "Talleres Bajo Flores",
+        "FF 2015/2016",
+        3,
+        1,
+        "G"
+      ],
+      [
+        "2025-08-30",
+        "LAAMBA",
+        "CA Atlanta",
+        "FF 2009/2010",
+        2,
+        2,
+        "E"
+      ],
+      [
+        "2025-08-30",
+        "LAAMBA",
+        "CA Atlanta",
+        "FF 2011/2012",
+        12,
+        0,
+        "G"
+      ],
+      [
+        "2025-08-30",
+        "LAAMBA",
+        "CA Atlanta",
+        "FF 2013/2014",
+        4,
+        1,
+        "G"
+      ],
+      [
+        "2025-08-30",
+        "LAAMBA",
+        "CA Atlanta",
+        "FF 2015/2016",
+        2,
+        0,
+        "G"
+      ],
+      [
+        "2025-09-07",
+        "LAAMBA",
+        "Defensores Santos Lugares",
+        "FF 2009/2010",
+        2,
+        3,
+        "P"
+      ],
+      [
+        "2025-09-07",
+        "LAAMBA",
+        "Defensores Santos Lugares",
+        "FF 2011/2012",
+        3,
+        2,
+        "G"
+      ],
+      [
+        "2025-09-07",
+        "LAAMBA",
+        "Defensores Santos Lugares",
+        "FF 2013/2014",
+        2,
+        3,
+        "P"
+      ],
+      [
+        "2025-09-07",
+        "LAAMBA",
+        "Defensores Santos Lugares",
+        "FF 2015/2016",
+        6,
+        2,
+        "G"
+      ],
+      [
+        "2025-09-13",
+        "LAAMBA",
+        "Alvear Club",
+        "FF 2009/2010",
+        2,
+        0,
+        "G"
+      ],
+      [
+        "2025-09-13",
+        "LAAMBA",
+        "Alvear Club",
+        "FF 2011/2012",
+        2,
+        4,
+        "P"
+      ],
+      [
+        "2025-09-13",
+        "LAAMBA",
+        "Alvear Club",
+        "FF 2013/2014",
+        0,
+        3,
+        "P"
+      ],
+      [
+        "2025-09-13",
+        "LAAMBA",
+        "Alvear Club",
+        "FF 2015/2016",
+        2,
+        2,
+        "E"
+      ],
+      [
+        "2025-09-27",
+        "Amistoso",
+        "El Semillero",
+        "FF 2009/2010",
+        8,
+        0,
+        "G"
+      ],
+      [
+        "2025-09-27",
+        "Amistoso",
+        "El Semillero",
+        "FF 2011/2012",
+        5,
+        0,
+        "G"
+      ],
+      [
+        "2025-09-28",
+        "LAAMBA",
+        "Club Morán",
+        "FF 2013/2014",
+        4,
+        2,
+        "G"
+      ],
+      [
+        "2025-09-28",
+        "LAAMBA",
+        "Club Morán",
+        "FF 2015/2016",
+        0,
+        8,
+        "P"
+      ],
+      [
+        "2025-10-04",
+        "Amistoso",
+        "Villa Luro Norte",
+        "FF 2009/2010",
+        3,
+        1,
+        "G"
+      ],
+      [
+        "2025-10-04",
+        "Amistoso",
+        "Villa Luro Norte",
+        "FF 2011/2012",
+        4,
+        4,
+        "E"
+      ],
+      [
+        "2025-10-04",
+        "Amistoso",
+        "Villa Luro Norte",
+        "FF 2013/2014",
+        3,
+        2,
+        "G"
+      ],
+      [
+        "2025-10-04",
+        "Amistoso",
+        "Villa Luro Norte",
+        "FF 2015/2016",
+        1,
+        6,
+        "P"
+      ],
+      [
+        "2025-10-11",
+        "LAAMBA",
+        "Alvear Club",
+        "FF 2011/2012",
+        4,
+        0,
+        "G"
+      ],
+      [
+        "2025-10-11",
+        "LAAMBA",
+        "Alvear Club",
+        "FF 2013/2014",
+        1,
+        2,
+        "P"
+      ],
+      [
+        "2025-10-11",
+        "LAAMBA",
+        "Alvear Club",
+        "FF 2015/2016",
+        7,
+        2,
+        "G"
+      ],
+      [
+        "2025-10-18",
+        "LAAMBA",
+        "Talleres Bajo Flores",
+        "FF 2009/2010",
+        1,
+        0,
+        "G"
+      ],
+      [
+        "2025-10-18",
+        "LAAMBA",
+        "Talleres Bajo Flores",
+        "FF 2011/2012",
+        1,
+        4,
+        "P"
+      ],
+      [
+        "2025-10-18",
+        "LAAMBA",
+        "Talleres Bajo Flores",
+        "FF 2013/2014",
+        0,
+        4,
+        "P"
+      ],
+      [
+        "2025-10-18",
+        "LAAMBA",
+        "Talleres Bajo Flores",
+        "FF 2015/2016",
+        1,
+        1,
+        "E"
+      ],
+      [
+        "2025-11-01",
+        "LAAMBA",
+        "CA Atlanta",
+        "FF 2009/2010",
+        3,
+        0,
+        "G"
+      ],
+      [
+        "2025-11-01",
+        "LAAMBA",
+        "CA Atlanta",
+        "FF 2011/2012",
+        2,
+        0,
+        "G"
+      ],
+      [
+        "2025-11-01",
+        "LAAMBA",
+        "CA Atlanta",
+        "FF 2013/2014",
+        2,
+        0,
+        "G"
+      ],
+      [
+        "2025-11-08",
+        "LAAMBA",
+        "Defensores Santos Lugares",
+        "FF 2011/2012",
+        3,
+        1,
+        "G"
+      ],
+      [
+        "2025-11-08",
+        "LAAMBA",
+        "Defensores Santos Lugares",
+        "FF 2013/2014",
+        4,
+        3,
+        "G"
+      ],
+      [
+        "2025-11-15",
+        "LAAMBA",
+        "TAZ Juan XXIII",
+        "FF 2011/2012",
+        5,
+        3,
+        "G"
+      ],
+      [
+        "2025-11-15",
+        "LAAMBA",
+        "TAZ Juan XXIII",
+        "FF 2013/2014",
+        3,
+        2,
+        "G"
+      ],
+      [
+        "2025-11-15",
+        "LAAMBA",
+        "TAZ Juan XXIII",
+        "FF 2015/2016",
+        6,
+        1,
+        "G"
+      ],
+      [
+        "2025-12-06",
+        "Amistoso",
+        "CA Gral. Lamadrid",
+        "FF 2015/2016",
+        2,
+        2,
+        "E"
+      ],
+      [
+        "2025-12-06",
+        "Amistoso",
+        "CA Gral. Lamadrid",
+        "FF 2013/2014",
+        0,
+        1,
+        "P"
+      ],
+      [
+        "2025-12-06",
+        "Amistoso",
+        "CA Gral. Lamadrid",
+        "FF 2011/2012",
+        2,
+        6,
+        "P"
+      ],
+      [
+        "2025-12-06",
+        "Amistoso",
+        "CA Gral. Lamadrid",
+        "FF 2009/2010",
+        1,
+        3,
+        "P"
+      ]
+    ],
+    "verde": [
+      [
+        "2025-02-22",
+        "Amistoso",
+        "Club Leones",
+        "5ta",
+        3,
+        4,
+        "P"
+      ],
+      [
+        "2025-02-22",
+        "Amistoso",
+        "Club Leones",
+        "4ta",
+        2,
+        6,
+        "P"
+      ],
+      [
+        "2025-04-26",
+        "Amistoso",
+        "Juventud de Monte Castro",
+        "5ta",
+        6,
+        1,
+        "G"
+      ],
+      [
+        "2025-05-17",
+        "Amistoso",
+        "Asociación Española",
+        "5ta",
+        8,
+        7,
+        "G"
+      ],
+      [
+        "2025-06-14",
+        "Amistoso",
+        "Master Fútbol",
+        "5ta",
+        11,
+        6,
+        "G"
+      ],
+      [
+        "2025-10-04",
+        "Amistoso",
+        "Master Fútbol",
+        "5ta",
+        3,
+        2,
+        "G"
+      ]
+    ],
+    "adultas": []
+  },
+  "roster": {
+    "infantiles": {
+      "2018": [
+        [
+          "Bautista, Valentino",
+          1,
+          0
+        ],
+        [
+          "Candiotto, Tiziano",
+          13,
+          3
+        ],
+        [
+          "Cardozo, Luciano",
+          9,
+          0
+        ],
+        [
+          "Carrabs, Dio",
+          9,
+          1
+        ],
+        [
+          "Carrizo, Manuel",
+          1,
+          0
+        ],
+        [
+          "Chacolla, Isaías",
+          1,
+          1
+        ],
+        [
+          "Chung, Lucas",
+          2,
+          0
+        ],
+        [
+          "Dell Oro Fabricius, Valentino",
+          5,
+          1
+        ],
+        [
+          "Figueroa de los Ríos, Simón",
+          1,
+          0
+        ],
+        [
+          "Formoso, Lautaro",
+          9,
+          13
+        ],
+        [
+          "García, Líam",
+          14,
+          15
+        ],
+        [
+          "Giani, Franco",
+          1,
+          0
+        ],
+        [
+          "González Palacio, Baltazar",
+          6,
+          3
+        ],
+        [
+          "Grinberg, Jairo",
+          3,
+          1
+        ],
+        [
+          "Ibarra Cernea, Bruno",
+          3,
+          0
+        ],
+        [
+          "Mascolo, Mateo",
+          3,
+          0
+        ],
+        [
+          "Nuñez, Pilar",
+          3,
+          0
+        ],
+        [
+          "Palacios, Luciano",
+          1,
+          0
+        ],
+        [
+          "Ponzo, Estèfano",
+          7,
+          5
+        ],
+        [
+          "Ramírez, Lorenzo",
+          9,
+          0
+        ],
+        [
+          "Ricciardi, Valentino",
+          7,
+          0
+        ],
+        [
+          "Silva Marzoni, Lohan",
+          1,
+          0
+        ],
+        [
+          "Torres, Dariel",
+          2,
+          0
+        ],
+        [
+          "Trinks, Dante",
+          5,
+          0
+        ],
+        [
+          "Zambrano, Esteban",
+          4,
+          0
+        ]
+      ]
+    },
+    "blanco": {
+      "2012": [
+        [
+          "Balbin, Federico",
+          24,
+          1
+        ],
+        [
+          "Bonzon, Mariano",
+          1,
+          0
+        ],
+        [
+          "Bruni, Lisandro",
+          8,
+          3
+        ],
+        [
+          "Carlomagno, Luciano",
+          8,
+          9
+        ],
+        [
+          "Carrera, Nicolás",
+          2,
+          2
+        ],
+        [
+          "Crigna, Benicio",
+          2,
+          6
+        ],
+        [
+          "De Seta, Laureano",
+          1,
+          0
+        ],
+        [
+          "Fornés, Joaquín",
+          26,
+          8
+        ],
+        [
+          "García Lo Schiavo, Simón",
+          1,
+          0
+        ],
+        [
+          "García, Sebastián",
+          13,
+          0
+        ],
+        [
+          "Guido Larrama, Tiziano",
+          24,
+          3
+        ],
+        [
+          "Gómez, Valentín",
+          4,
+          3
+        ],
+        [
+          "Lencina, Santiago",
+          3,
+          0
+        ],
+        [
+          "López Genaisir, Tomás",
+          2,
+          0
+        ],
+        [
+          "López, Martín",
+          1,
+          1
+        ],
+        [
+          "Mansilla, Benjamín",
+          1,
+          2
+        ],
+        [
+          "Martínez, Santiago",
+          1,
+          3
+        ],
+        [
+          "Massa, Gael Tobías",
+          4,
+          4
+        ],
+        [
+          "Monti, Francisco",
+          17,
+          9
+        ],
+        [
+          "Nazzaro, Vito",
+          1,
+          0
+        ],
+        [
+          "Novelli, Francisco",
+          21,
+          2
+        ],
+        [
+          "Olives, Joaquín",
+          19,
+          2
+        ],
+        [
+          "Ripoli Romero, Valentino",
+          2,
+          1
+        ],
+        [
+          "Torres Caramés, Isaías",
+          3,
+          1
+        ],
+        [
+          "Yanes, Bautista",
+          3,
+          2
+        ]
+      ],
+      "2013": [
+        [
+          "Anfuso, Francisco",
+          20,
+          5
+        ],
+        [
+          "Campos, Darío",
+          15,
+          7
+        ],
+        [
+          "Facciuto, Francisco",
+          18,
+          2
+        ],
+        [
+          "Fornés, Joaquín",
+          1,
+          0
+        ],
+        [
+          "García Lo Schiavo, Simón",
+          26,
+          2
+        ],
+        [
+          "Guido Larrama, Tiziano",
+          1,
+          0
+        ],
+        [
+          "Gómez, Valentín",
+          1,
+          0
+        ],
+        [
+          "Lencina, Santiago",
+          29,
+          10
+        ],
+        [
+          "López Genaisir, Tomás",
+          20,
+          5
+        ],
+        [
+          "López, Lautaro",
+          3,
+          5
+        ],
+        [
+          "Monti, Francisco",
+          1,
+          0
+        ],
+        [
+          "Moreno Bartomeu, Augusto",
+          2,
+          0
+        ],
+        [
+          "Orsi, Felipe",
+          1,
+          0
+        ],
+        [
+          "Puppi, Pedro",
+          1,
+          0
+        ],
+        [
+          "Reck Diez, Danilo",
+          1,
+          0
+        ],
+        [
+          "Rey, Fabricio Gael",
+          6,
+          0
+        ],
+        [
+          "Sodini, Tomás",
+          9,
+          0
+        ],
+        [
+          "Torres Caramés, Isaías",
+          17,
+          13
+        ],
+        [
+          "Tortorello, Lautaro",
+          1,
+          0
+        ],
+        [
+          "Verdugo, Tiziano",
+          22,
+          6
+        ],
+        [
+          "Villaverde Perazzo, Pedro",
+          25,
+          9
+        ],
+        [
+          "Wahlmann, Simón",
+          8,
+          11
+        ]
+      ],
+      "2014": [
+        [
+          "Aga, Sebastián",
+          7,
+          0
+        ],
+        [
+          "Almirón Soler, Tobías",
+          13,
+          3
+        ],
+        [
+          "Anfuso, Francisco",
+          1,
+          0
+        ],
+        [
+          "Aranda Abad, Tomás",
+          26,
+          6
+        ],
+        [
+          "Bledel, Gonzalo",
+          20,
+          1
+        ],
+        [
+          "Calzone, Fermín",
+          2,
+          2
+        ],
+        [
+          "Candiotto, Lautaro",
+          19,
+          0
+        ],
+        [
+          "Carrasco, Juan Cruz",
+          3,
+          2
+        ],
+        [
+          "Chacolla, Marcos",
+          10,
+          0
+        ],
+        [
+          "Chaves, Augusto",
+          1,
+          2
+        ],
+        [
+          "Di Palma, Luca",
+          3,
+          0
+        ],
+        [
+          "Díaz Palazzo, Francisco",
+          23,
+          17
+        ],
+        [
+          "Espínola Iriarte, Cristian",
+          12,
+          0
+        ],
+        [
+          "Fusi, Agustín",
+          1,
+          0
+        ],
+        [
+          "Galer, Manuel",
+          2,
+          0
+        ],
+        [
+          "Garbini Seijo, Ulises",
+          2,
+          0
+        ],
+        [
+          "García Lo Schiavo, Simón",
+          1,
+          1
+        ],
+        [
+          "García Orozco, Luciano",
+          4,
+          3
+        ],
+        [
+          "Gervasi, Benjamín",
+          1,
+          0
+        ],
+        [
+          "Iglesias, Simón",
+          1,
+          1
+        ],
+        [
+          "Lencina, Santiago",
+          2,
+          2
+        ],
+        [
+          "Messina, Facundo",
+          19,
+          2
+        ],
+        [
+          "Nicoletti, Robert",
+          2,
+          0
+        ],
+        [
+          "Nicotera, Leonel Bautista",
+          2,
+          1
+        ],
+        [
+          "Rioja, Daniel",
+          5,
+          4
+        ],
+        [
+          "Rodríguez Valenti, Benjamín",
+          1,
+          0
+        ],
+        [
+          "Tejada, Valentino",
+          1,
+          0
+        ],
+        [
+          "Torres Caramés, Isaías",
+          1,
+          1
+        ],
+        [
+          "Tortosa, Franco",
+          13,
+          1
+        ]
+      ],
+      "2015": [
+        [
+          "Aga, Sebastián",
+          22,
+          16
+        ],
+        [
+          "Battistotti, Gino",
+          1,
+          2
+        ],
+        [
+          "Carrasco, Juan Cruz",
+          20,
+          5
+        ],
+        [
+          "Carrera, Luiggi",
+          1,
+          2
+        ],
+        [
+          "Coronel, Ramiro",
+          1,
+          1
+        ],
+        [
+          "Cuneo, Tomás",
+          1,
+          0
+        ],
+        [
+          "D' Eramo, Ramiro",
+          1,
+          0
+        ],
+        [
+          "Di Meglio, Valentino",
+          27,
+          0
+        ],
+        [
+          "Fontana Ponzo, Bautista",
+          26,
+          1
+        ],
+        [
+          "Galer, Manuel",
+          24,
+          7
+        ],
+        [
+          "Gauna Guerra, Benjamín",
+          10,
+          0
+        ],
+        [
+          "Gervasi, Benjamín",
+          1,
+          0
+        ],
+        [
+          "Jeandet, Francisco",
+          22,
+          0
+        ],
+        [
+          "Lozano Irace, Benjamín",
+          19,
+          7
+        ],
+        [
+          "López, Maximiliano",
+          27,
+          0
+        ],
+        [
+          "Messina, Facundo",
+          1,
+          1
+        ],
+        [
+          "Nicotera, Leonel Bautista",
+          27,
+          10
+        ],
+        [
+          "Pulice, Ciro",
+          1,
+          2
+        ],
+        [
+          "Rodríguez Valenti, Benjamín",
+          18,
+          2
+        ],
+        [
+          "Tejada, Valentino",
+          22,
+          1
+        ],
+        [
+          "Varela, Facundo",
+          3,
+          0
+        ],
+        [
+          "Viegas Gago, Valentino",
+          1,
+          1
+        ]
+      ],
+      "2016": [
+        [
+          "Batista, Benjamín",
+          17,
+          0
+        ],
+        [
+          "Bidoglio, Juan Cruz",
+          1,
+          0
+        ],
+        [
+          "Camarotta, Benicio",
+          1,
+          0
+        ],
+        [
+          "Carrasco, Juan Cruz",
+          3,
+          2
+        ],
+        [
+          "Castilla, Moro",
+          13,
+          17
+        ],
+        [
+          "Cerviño, Franco",
+          13,
+          9
+        ],
+        [
+          "Chiófalo, Francisco",
+          26,
+          0
+        ],
+        [
+          "Di Meglio, Valentino",
+          1,
+          0
+        ],
+        [
+          "Didari, Santino",
+          2,
+          1
+        ],
+        [
+          "Etter Cicerchia, Juan Manuel",
+          3,
+          1
+        ],
+        [
+          "Ferrari, Gianluca",
+          6,
+          0
+        ],
+        [
+          "Fontana Ponzo, Bautista",
+          1,
+          0
+        ],
+        [
+          "Galer, Manuel",
+          2,
+          0
+        ],
+        [
+          "Gauna Guerra, Benjamín",
+          1,
+          0
+        ],
+        [
+          "González Palacio, Valentín",
+          19,
+          0
+        ],
+        [
+          "González, Matías Enoc",
+          6,
+          0
+        ],
+        [
+          "Jeandet, Francisco",
+          4,
+          2
+        ],
+        [
+          "Larrosa Verlini, Joaquín",
+          4,
+          0
+        ],
+        [
+          "Lozano Irace, Benjamín",
+          1,
+          0
+        ],
+        [
+          "López, Maximiliano",
+          1,
+          0
+        ],
+        [
+          "Mansilla, Bautista",
+          1,
+          0
+        ],
+        [
+          "Martínez, Benicio",
+          4,
+          2
+        ],
+        [
+          "Matozza Bordón, Ignacio",
+          1,
+          0
+        ],
+        [
+          "Morales, Bautista",
+          21,
+          31
+        ],
+        [
+          "Nicotera, Leonel Bautista",
+          8,
+          10
+        ],
+        [
+          "Pajés Jmelnitsky, Santino",
+          7,
+          4
+        ],
+        [
+          "Petersen, Tiberio",
+          2,
+          2
+        ],
+        [
+          "Robles, Lautaro",
+          25,
+          2
+        ],
+        [
+          "Rocchi, Simón",
+          1,
+          1
+        ],
+        [
+          "Rodríguez Valenti, Benjamín",
+          2,
+          1
+        ],
+        [
+          "Santamaría, Leonel",
+          2,
+          0
+        ],
+        [
+          "Saragó, Noah",
+          10,
+          4
+        ],
+        [
+          "Tejada, Valentino",
+          1,
+          0
+        ]
+      ],
+      "2017": [
+        [
+          "Caimi, Agustín",
+          1,
+          0
+        ],
+        [
+          "Candiotto, Tiziano",
+          11,
+          0
+        ],
+        [
+          "Carrabs, Dio",
+          9,
+          2
+        ],
+        [
+          "Chacolla, Isaías",
+          7,
+          2
+        ],
+        [
+          "Ducasse, Amalia",
+          1,
+          0
+        ],
+        [
+          "Figueroa de los Ríos, Simón",
+          14,
+          0
+        ],
+        [
+          "Forcinito, Francesca",
+          1,
+          0
+        ],
+        [
+          "Formoso, Lautaro",
+          8,
+          8
+        ],
+        [
+          "Francica, Trinidad",
+          1,
+          0
+        ],
+        [
+          "Galvagno, Ulises",
+          2,
+          5
+        ],
+        [
+          "García, Líam",
+          9,
+          4
+        ],
+        [
+          "Giglio, Santino",
+          1,
+          0
+        ],
+        [
+          "González Palacio, Baltazar",
+          9,
+          2
+        ],
+        [
+          "Grillo, Clementina",
+          1,
+          1
+        ],
+        [
+          "Guerrero, Román",
+          1,
+          0
+        ],
+        [
+          "Lanfranco, Benjamín",
+          2,
+          1
+        ],
+        [
+          "Lo Tartaro, Francesco",
+          2,
+          0
+        ],
+        [
+          "Migliaro, Luca",
+          2,
+          0
+        ],
+        [
+          "Morales, Bautista",
+          2,
+          3
+        ],
+        [
+          "Nigro Unco, Santiago",
+          5,
+          0
+        ],
+        [
+          "Ponzo, Estèfano",
+          3,
+          1
+        ],
+        [
+          "Puleo Rivas, Santiago",
+          2,
+          0
+        ],
+        [
+          "Queiróz, Agustín",
+          10,
+          0
+        ],
+        [
+          "Ramos Miranda, Benjamín",
+          1,
+          5
+        ],
+        [
+          "Ramírez, Lorenzo",
+          1,
+          0
+        ],
+        [
+          "Ricciardi, Valentino",
+          1,
+          0
+        ],
+        [
+          "Rodrigues Correia, Estefanía",
+          1,
+          0
+        ],
+        [
+          "Sande Feliu, Federico",
+          4,
+          0
+        ],
+        [
+          "Santamaría, Leonel",
+          11,
+          1
+        ],
+        [
+          "Serra, Pedro",
+          1,
+          0
+        ],
+        [
+          "Silva Marzoni, Lohan",
+          2,
+          1
+        ],
+        [
+          "Torres Caramés, Josué",
+          4,
+          1
+        ],
+        [
+          "Zambrano, Esteban",
+          2,
+          0
+        ]
+      ]
+    },
+    "negro": {
+      "2012": [
+        [
+          "Ayuch, Samir",
+          11,
+          0
+        ],
+        [
+          "Badr, Gamal",
+          20,
+          1
+        ],
+        [
+          "Balbin, Federico",
+          1,
+          0
+        ],
+        [
+          "Carlomagno, Luciano",
+          1,
+          0
+        ],
+        [
+          "De Seta, Laureano",
+          1,
+          1
+        ],
+        [
+          "Girardi, Matías",
+          24,
+          5
+        ],
+        [
+          "Guido Larrama, Tiziano",
+          1,
+          0
+        ],
+        [
+          "López, Martín",
+          27,
+          19
+        ],
+        [
+          "Mansilla, Benjamín",
+          17,
+          12
+        ],
+        [
+          "Martínez, Santiago",
+          26,
+          13
+        ],
+        [
+          "Mener Legiero, Benjamín",
+          23,
+          2
+        ],
+        [
+          "Monti, Francisco",
+          1,
+          0
+        ],
+        [
+          "Nazzaro, Vito",
+          29,
+          4
+        ],
+        [
+          "Parola, Matías",
+          19,
+          4
+        ],
+        [
+          "Ripoli Romero, Valentino",
+          22,
+          13
+        ],
+        [
+          "Tortorello, Lautaro",
+          2,
+          0
+        ]
+      ],
+      "2013": [
+        [
+          "Aronberg, Thiago",
+          14,
+          4
+        ],
+        [
+          "Befaro, Leandro",
+          23,
+          0
+        ],
+        [
+          "Calzone, Fermín",
+          1,
+          1
+        ],
+        [
+          "Chaves, Augusto",
+          2,
+          1
+        ],
+        [
+          "Díaz Steckler, Dante",
+          20,
+          2
+        ],
+        [
+          "García Lo Schiavo, Simón",
+          1,
+          0
+        ],
+        [
+          "Lencina, Santiago",
+          1,
+          0
+        ],
+        [
+          "López Genaisir, Tomás",
+          8,
+          8
+        ],
+        [
+          "López, Lautaro",
+          1,
+          1
+        ],
+        [
+          "Mazzini, Eduardo",
+          12,
+          3
+        ],
+        [
+          "Moreno Bartomeu, Augusto",
+          17,
+          6
+        ],
+        [
+          "Orsi, Felipe",
+          2,
+          1
+        ],
+        [
+          "Reck Diez, Danilo",
+          3,
+          4
+        ],
+        [
+          "Regina, Joaquín",
+          13,
+          1
+        ],
+        [
+          "Rioja, Daniel",
+          1,
+          0
+        ],
+        [
+          "Robledo Bailán, Benjamín",
+          3,
+          1
+        ],
+        [
+          "Roldán, Joaquín",
+          16,
+          7
+        ],
+        [
+          "Sodini, Tomás",
+          18,
+          3
+        ],
+        [
+          "Torres Caramés, Isaías",
+          4,
+          4
+        ],
+        [
+          "Tortorello, Lautaro",
+          26,
+          0
+        ],
+        [
+          "Verdugo, Tiziano",
+          1,
+          0
+        ],
+        [
+          "Villaverde Perazzo, Pedro",
+          2,
+          0
+        ],
+        [
+          "Wahlmann, Simón",
+          20,
+          9
+        ]
+      ],
+      "2014": [
+        [
+          "Bledel, Gonzalo",
+          1,
+          0
+        ],
+        [
+          "Borrajo, Pedro",
+          1,
+          0
+        ],
+        [
+          "Calzone, Fermín",
+          26,
+          24
+        ],
+        [
+          "Carrera, Luiggi",
+          1,
+          0
+        ],
+        [
+          "Chaves, Augusto",
+          18,
+          30
+        ],
+        [
+          "Garbini Seijo, Ulises",
+          29,
+          3
+        ],
+        [
+          "García Orozco, Luciano",
+          2,
+          2
+        ],
+        [
+          "Gennasi, Gabriel",
+          28,
+          21
+        ],
+        [
+          "Mazzini, Eduardo",
+          27,
+          24
+        ],
+        [
+          "Nicoletti, Robert",
+          28,
+          5
+        ],
+        [
+          "Rioja, Daniel",
+          25,
+          6
+        ],
+        [
+          "Robledo Bailán, Benjamín",
+          27,
+          11
+        ]
+      ],
+      "2015": [
+        [
+          "Aga, Sebastián",
+          1,
+          0
+        ],
+        [
+          "Battistotti, Gino",
+          24,
+          17
+        ],
+        [
+          "Bruno Giannini, Máximo",
+          11,
+          5
+        ],
+        [
+          "Carrera, Luiggi",
+          24,
+          24
+        ],
+        [
+          "Coronel, Ramiro",
+          27,
+          4
+        ],
+        [
+          "Cuneo, Tomás",
+          13,
+          5
+        ],
+        [
+          "D' Eramo, Ramiro",
+          28,
+          1
+        ],
+        [
+          "Di Lorenzo, Ramiro",
+          1,
+          0
+        ],
+        [
+          "Didari, Renzo",
+          1,
+          0
+        ],
+        [
+          "Didari, Santino",
+          1,
+          0
+        ],
+        [
+          "Etter Cicerchia, Juan Manuel",
+          1,
+          1
+        ],
+        [
+          "Gazzia Stremiz, Juan Pablo",
+          1,
+          1
+        ],
+        [
+          "Gervasi, Benjamín",
+          2,
+          0
+        ],
+        [
+          "Lozano Irace, Benjamín",
+          2,
+          1
+        ],
+        [
+          "López, Maximiliano",
+          1,
+          0
+        ],
+        [
+          "Martínez Saavedra, León",
+          1,
+          3
+        ],
+        [
+          "Pettinato, Lucas",
+          1,
+          0
+        ],
+        [
+          "Pulice, Ciro",
+          25,
+          9
+        ],
+        [
+          "Rioja, Daniel",
+          1,
+          1
+        ],
+        [
+          "Tejada, Valentino",
+          2,
+          0
+        ],
+        [
+          "Varela, Facundo",
+          22,
+          0
+        ],
+        [
+          "Viegas Gago, Valentino",
+          28,
+          5
+        ]
+      ],
+      "2016": [
+        [
+          "Alberti Inés, Lisandro",
+          15,
+          1
+        ],
+        [
+          "Arana, Nicolás",
+          1,
+          0
+        ],
+        [
+          "Befaro, Dante",
+          21,
+          6
+        ],
+        [
+          "Bidoglio, Juan Cruz",
+          1,
+          0
+        ],
+        [
+          "Caimi, Agustín",
+          1,
+          0
+        ],
+        [
+          "Castilla, Moro",
+          1,
+          1
+        ],
+        [
+          "Didari, Renzo",
+          16,
+          0
+        ],
+        [
+          "Didari, Santino",
+          25,
+          17
+        ],
+        [
+          "Etter Cicerchia, Juan Manuel",
+          26,
+          17
+        ],
+        [
+          "Figueroa de los Ríos, Simón",
+          1,
+          0
+        ],
+        [
+          "Gennasi, Tiziano",
+          26,
+          3
+        ],
+        [
+          "González Palacio, Valentín",
+          2,
+          0
+        ],
+        [
+          "González, Matías Enoc",
+          14,
+          0
+        ],
+        [
+          "Larrosa Verlini, Joaquín",
+          22,
+          2
+        ],
+        [
+          "Lo Tartaro, Francesco",
+          10,
+          0
+        ],
+        [
+          "Matozza Bordón, Ignacio",
+          1,
+          0
+        ],
+        [
+          "Morales, Bautista",
+          2,
+          1
+        ],
+        [
+          "Petersen, Tiberio",
+          15,
+          9
+        ],
+        [
+          "Rocchi, Simón",
+          1,
+          0
+        ],
+        [
+          "Sande Feliu, Federico",
+          2,
+          1
+        ],
+        [
+          "Saragó, Noah",
+          4,
+          1
+        ],
+        [
+          "Serra, Pedro",
+          1,
+          0
+        ]
+      ],
+      "2017": [
+        [
+          "Bruni, Lorenzo",
+          4,
+          0
+        ],
+        [
+          "Caimi, Agustín",
+          2,
+          2
+        ],
+        [
+          "Carrabs, Dio",
+          2,
+          0
+        ],
+        [
+          "Etter Cicerchia, Juan Manuel",
+          1,
+          2
+        ],
+        [
+          "Figueroa de los Ríos, Simón",
+          11,
+          0
+        ],
+        [
+          "Galvagno, Ulises",
+          1,
+          0
+        ],
+        [
+          "Giglio, Santino",
+          1,
+          0
+        ],
+        [
+          "González Palacio, Baltazar",
+          2,
+          0
+        ],
+        [
+          "Guerrero, Román",
+          17,
+          0
+        ],
+        [
+          "Lanfranco, Benjamín",
+          2,
+          1
+        ],
+        [
+          "Lo Tartaro, Francesco",
+          19,
+          0
+        ],
+        [
+          "Migliaro, Luca",
+          6,
+          0
+        ],
+        [
+          "Moraña, Jaco",
+          20,
+          1
+        ],
+        [
+          "Nigro Unco, Santiago",
+          1,
+          0
+        ],
+        [
+          "Ponzo, Estèfano",
+          1,
+          1
+        ],
+        [
+          "Puleo Rivas, Santiago",
+          2,
+          1
+        ],
+        [
+          "Queiróz, Agustín",
+          1,
+          0
+        ],
+        [
+          "Ramos Miranda, Benjamín",
+          13,
+          4
+        ],
+        [
+          "Rossi, Joaquín",
+          1,
+          0
+        ],
+        [
+          "Sande Feliu, Federico",
+          10,
+          4
+        ],
+        [
+          "Santamaría, Leonel",
+          13,
+          1
+        ],
+        [
+          "Serra, Pedro",
+          22,
+          20
+        ],
+        [
+          "Silva Marzoni, Lohan",
+          25,
+          6
+        ]
+      ]
+    },
+    "rojo": {
+      "2012": [
+        [
+          "Biragnet, Gonzalo",
+          13,
+          6
+        ],
+        [
+          "Chiodi, Benjamín",
+          1,
+          1
+        ],
+        [
+          "De Seta, Laureano",
+          29,
+          15
+        ],
+        [
+          "Ferrer, Bautista",
+          29,
+          20
+        ],
+        [
+          "Fornés, Joaquín",
+          1,
+          0
+        ],
+        [
+          "Girardi, Matías",
+          1,
+          0
+        ],
+        [
+          "Gros, Luca",
+          23,
+          17
+        ],
+        [
+          "Kunzmann, Vigo",
+          22,
+          29
+        ],
+        [
+          "Liporace Vahedzian, Valentino",
+          26,
+          6
+        ],
+        [
+          "López, Lautaro",
+          1,
+          1
+        ],
+        [
+          "Orsi, Felipe",
+          2,
+          1
+        ],
+        [
+          "Orsini, Agustín",
+          3,
+          4
+        ],
+        [
+          "Pane Taján, Pedro",
+          23,
+          7
+        ],
+        [
+          "Pisandelli, Franco",
+          6,
+          5
+        ],
+        [
+          "Riondini, Santiago",
+          3,
+          3
+        ],
+        [
+          "Rondinelli, Gianfranco",
+          1,
+          0
+        ],
+        [
+          "Videla Marrón, Juan Cruz",
+          21,
+          0
+        ]
+      ],
+      "2013": [
+        [
+          "Azocar González, Noah",
+          5,
+          1
+        ],
+        [
+          "Chiodi, Benjamín",
+          1,
+          0
+        ],
+        [
+          "Ferrer, Bautista",
+          2,
+          0
+        ],
+        [
+          "Fortunato Tobio, Marco",
+          11,
+          6
+        ],
+        [
+          "Fusi, Agustín",
+          4,
+          0
+        ],
+        [
+          "Gandini, Bruno",
+          27,
+          71
+        ],
+        [
+          "Gros, Luca",
+          2,
+          0
+        ],
+        [
+          "Kunzmann, Vigo",
+          10,
+          9
+        ],
+        [
+          "López, Lautaro",
+          25,
+          23
+        ],
+        [
+          "Moreno Bartomeu, Augusto",
+          3,
+          0
+        ],
+        [
+          "Orsi, Felipe",
+          30,
+          8
+        ],
+        [
+          "Orsini, Agustín",
+          26,
+          25
+        ],
+        [
+          "Pane Taján, Pedro",
+          1,
+          0
+        ],
+        [
+          "Reck Diez, Danilo",
+          30,
+          30
+        ],
+        [
+          "Riondini, Santiago",
+          26,
+          10
+        ],
+        [
+          "Tortorello, Lautaro",
+          1,
+          0
+        ]
+      ],
+      "2014": [
+        [
+          "Azocar González, Noah",
+          18,
+          21
+        ],
+        [
+          "Calzone, Fermín",
+          1,
+          0
+        ],
+        [
+          "Di Lorenzo, Ramiro",
+          23,
+          6
+        ],
+        [
+          "Di Palma, Luca",
+          23,
+          3
+        ],
+        [
+          "Ferrer, Bautista",
+          1,
+          0
+        ],
+        [
+          "Ferrer, Mateo",
+          25,
+          9
+        ],
+        [
+          "Fusi, Agustín",
+          28,
+          4
+        ],
+        [
+          "Garbini Seijo, Ulises",
+          1,
+          0
+        ],
+        [
+          "García Orozco, Luciano",
+          25,
+          17
+        ],
+        [
+          "Gazzia Stremiz, Juan Pablo",
+          2,
+          0
+        ],
+        [
+          "Gennasi, Gabriel",
+          1,
+          0
+        ],
+        [
+          "Gloazzo Rombola, Dante",
+          7,
+          3
+        ],
+        [
+          "Iglesias, Simón",
+          11,
+          0
+        ],
+        [
+          "Martínez Saavedra, León",
+          26,
+          9
+        ],
+        [
+          "Mazzini, Eduardo",
+          1,
+          1
+        ],
+        [
+          "Moreno Bartomeu, Augusto",
+          1,
+          0
+        ],
+        [
+          "Nicoletti, Robert",
+          1,
+          0
+        ],
+        [
+          "Reck Diez, Danilo",
+          1,
+          1
+        ],
+        [
+          "Robledo Bailán, Benjamín",
+          3,
+          0
+        ],
+        [
+          "Álvarez, Mailo",
+          2,
+          0
+        ]
+      ],
+      "2015": [
+        [
+          "Bidoglio, Juan Cruz",
+          1,
+          0
+        ],
+        [
+          "Carrasco, Juan Cruz",
+          1,
+          0
+        ],
+        [
+          "Carrera, Luiggi",
+          2,
+          2
+        ],
+        [
+          "Coronel, Ramiro",
+          1,
+          0
+        ],
+        [
+          "D' Eramo, Ramiro",
+          1,
+          0
+        ],
+        [
+          "Di Lorenzo, Ramiro",
+          28,
+          13
+        ],
+        [
+          "Ferrer, Mateo",
+          29,
+          15
+        ],
+        [
+          "Fusi, Agustín",
+          1,
+          0
+        ],
+        [
+          "Galer, Manuel",
+          1,
+          1
+        ],
+        [
+          "García Orozco, Luciano",
+          1,
+          0
+        ],
+        [
+          "Gazzia Stremiz, Juan Pablo",
+          28,
+          21
+        ],
+        [
+          "Gervasi, Benjamín",
+          29,
+          7
+        ],
+        [
+          "Iglesias, Simón",
+          17,
+          3
+        ],
+        [
+          "Martínez Saavedra, León",
+          29,
+          19
+        ],
+        [
+          "Matozza Bordón, Ignacio",
+          4,
+          0
+        ],
+        [
+          "Matozza Bordón, Leandro",
+          1,
+          0
+        ],
+        [
+          "Pettinato, Lucas",
+          27,
+          2
+        ],
+        [
+          "Álvarez, Mailo",
+          22,
+          2
+        ]
+      ],
+      "2016": [
+        [
+          "Arana, Nicolás",
+          6,
+          1
+        ],
+        [
+          "Bidoglio, Juan Cruz",
+          26,
+          14
+        ],
+        [
+          "Caimi, Agustín",
+          24,
+          3
+        ],
+        [
+          "Didari, Renzo",
+          1,
+          0
+        ],
+        [
+          "Didari, Santino",
+          1,
+          0
+        ],
+        [
+          "Etter Cicerchia, Juan Manuel",
+          2,
+          1
+        ],
+        [
+          "Gennasi, Tiziano",
+          1,
+          0
+        ],
+        [
+          "Gervasi, Benjamín",
+          1,
+          1
+        ],
+        [
+          "Mansilla, Bautista",
+          17,
+          9
+        ],
+        [
+          "Martínez Resnikoff, Mateo",
+          1,
+          0
+        ],
+        [
+          "Martínez, Benicio",
+          27,
+          10
+        ],
+        [
+          "Matozza Bordón, Ignacio",
+          28,
+          0
+        ],
+        [
+          "Mazzini, Agustín",
+          25,
+          9
+        ],
+        [
+          "Morales, Bautista",
+          2,
+          1
+        ],
+        [
+          "Navía, Benjamín",
+          24,
+          5
+        ],
+        [
+          "Petersen, Tiberio",
+          1,
+          0
+        ],
+        [
+          "Puleo Rivas, Santiago",
+          1,
+          0
+        ],
+        [
+          "Rocchi, Simón",
+          29,
+          25
+        ],
+        [
+          "Saragó, Noah",
+          1,
+          0
+        ]
+      ],
+      "2017": [
+        [
+          "Arana, Nicolás",
+          1,
+          0
+        ],
+        [
+          "Bidoglio, Juan Cruz",
+          1,
+          0
+        ],
+        [
+          "Caimi, Agustín",
+          24,
+          12
+        ],
+        [
+          "Carrabs, Dio",
+          5,
+          0
+        ],
+        [
+          "Chacolla, Isaías",
+          5,
+          1
+        ],
+        [
+          "Dell Oro Fabricius, Valentino",
+          1,
+          0
+        ],
+        [
+          "Didari, Renzo",
+          1,
+          0
+        ],
+        [
+          "Didari, Santino",
+          1,
+          0
+        ],
+        [
+          "Figueroa de los Ríos, Simón",
+          1,
+          0
+        ],
+        [
+          "Formoso, Lautaro",
+          5,
+          0
+        ],
+        [
+          "Galvagno, Ulises",
+          12,
+          4
+        ],
+        [
+          "García, Líam",
+          1,
+          0
+        ],
+        [
+          "Giglio, Santino",
+          15,
+          2
+        ],
+        [
+          "Lanfranco, Benjamín",
+          16,
+          7
+        ],
+        [
+          "Lo Tartaro, Francesco",
+          6,
+          0
+        ],
+        [
+          "Mansilla, Bautista",
+          5,
+          0
+        ],
+        [
+          "Martínez, Benicio",
+          12,
+          1
+        ],
+        [
+          "Mazzini, Agustín",
+          1,
+          1
+        ],
+        [
+          "Migliaro, Luca",
+          14,
+          1
+        ],
+        [
+          "Moraña, Jaco",
+          1,
+          0
+        ],
+        [
+          "Navía, Benjamín",
+          1,
+          0
+        ],
+        [
+          "Nigro Unco, Santiago",
+          1,
+          0
+        ],
+        [
+          "Ponzo, Estèfano",
+          9,
+          1
+        ],
+        [
+          "Puleo Rivas, Santiago",
+          19,
+          6
+        ],
+        [
+          "Ramos Miranda, Benjamín",
+          18,
+          7
+        ],
+        [
+          "Rocchi, Simón",
+          1,
+          0
+        ],
+        [
+          "Rossi, Joaquín",
+          13,
+          6
+        ],
+        [
+          "Sande Feliu, Federico",
+          1,
+          0
+        ],
+        [
+          "Serra, Pedro",
+          2,
+          3
+        ],
+        [
+          "Silva Marzoni, Lohan",
+          3,
+          0
+        ]
+      ]
+    },
+    "violeta": {
+      "FF 2009/2010": [
+        [
+          "Battaglini, Catalina",
+          22,
+          32
+        ],
+        [
+          "Cugliari, Francesca",
+          17,
+          11
+        ],
+        [
+          "Di Lorenzo, Malena",
+          1,
+          0
+        ],
+        [
+          "Galeano, Romina",
+          1,
+          0
+        ],
+        [
+          "García Orozco, Belén",
+          22,
+          6
+        ],
+        [
+          "Godoy, Diana",
+          23,
+          2
+        ],
+        [
+          "Guerra, Valentina",
+          7,
+          0
+        ],
+        [
+          "Mieres, Valentina",
+          1,
+          2
+        ],
+        [
+          "Miranda, Milena",
+          20,
+          0
+        ],
+        [
+          "Piacentini Nuñez, Yoko",
+          2,
+          1
+        ],
+        [
+          "Ricciardini, Jazmín",
+          19,
+          8
+        ],
+        [
+          "Santillán, Melani",
+          20,
+          2
+        ],
+        [
+          "Sotelo, Valentina",
+          22,
+          12
+        ]
+      ],
+      "FF 2011/2012": [
+        [
+          ", Samantha",
+          1,
+          0
+        ],
+        [
+          "Battaglini, Catalina",
+          25,
+          35
+        ],
+        [
+          "Carrizo, Renata",
+          1,
+          1
+        ],
+        [
+          "Di Lello, Maite",
+          1,
+          0
+        ],
+        [
+          "Di Lorenzo, Malena",
+          22,
+          0
+        ],
+        [
+          "Di Stefano, Morena",
+          18,
+          0
+        ],
+        [
+          "Draghi, Paloma",
+          1,
+          0
+        ],
+        [
+          "García Orozco, Belén",
+          24,
+          11
+        ],
+        [
+          "Godoy, Diana",
+          1,
+          0
+        ],
+        [
+          "González Couyet, Victoria",
+          22,
+          4
+        ],
+        [
+          "Guerra, Valentina",
+          1,
+          0
+        ],
+        [
+          "Gutemberg, Sofia",
+          1,
+          0
+        ],
+        [
+          "Martínez, Delfina",
+          21,
+          1
+        ],
+        [
+          "Medina Ricci, María Pía",
+          21,
+          3
+        ],
+        [
+          "Mieres, Valentina",
+          18,
+          5
+        ],
+        [
+          "Piacentini Nuñez, Yoko",
+          21,
+          4
+        ],
+        [
+          "Quispe, Valentina",
+          5,
+          0
+        ],
+        [
+          "Ricciardini, Jazmín",
+          24,
+          20
+        ],
+        [
+          "Santillán, Melani",
+          1,
+          0
+        ],
+        [
+          "Sotelo, Valentina",
+          8,
+          4
+        ]
+      ],
+      "FF 2013/2014": [
+        [
+          "Beer, Emma",
+          27,
+          2
+        ],
+        [
+          "Burgos Noguera, Martina",
+          7,
+          0
+        ],
+        [
+          "Carrizo, Renata",
+          26,
+          7
+        ],
+        [
+          "Caruso, Catalina",
+          23,
+          7
+        ],
+        [
+          "Casazza, Victoria",
+          1,
+          0
+        ],
+        [
+          "Cugliari, Federica",
+          22,
+          10
+        ],
+        [
+          "Di Lorenzo, Malena",
+          1,
+          0
+        ],
+        [
+          "Draghi, Paloma",
+          22,
+          2
+        ],
+        [
+          "Galvano González, Ludmila",
+          20,
+          0
+        ],
+        [
+          "Godoy, Genesis",
+          2,
+          2
+        ],
+        [
+          "Gutemberg, Sofia",
+          25,
+          5
+        ],
+        [
+          "Irala Godoy, Genesis",
+          17,
+          10
+        ],
+        [
+          "Martínez, Delfina",
+          3,
+          0
+        ],
+        [
+          "Parodi, Matilda",
+          5,
+          0
+        ],
+        [
+          "Piacentini Nuñez, Yoko",
+          2,
+          2
+        ],
+        [
+          "Rodríguez, Sophia",
+          1,
+          0
+        ],
+        [
+          "Salvatierra, Isabella",
+          3,
+          3
+        ],
+        [
+          "Zanella, Isabella",
+          3,
+          4
+        ]
+      ],
+      "FF 2015/2016": [
+        [
+          "Caruso, Catalina",
+          7,
+          4
+        ],
+        [
+          "De Martino, Juana",
+          7,
+          0
+        ],
+        [
+          "Ducasse, Amalia",
+          13,
+          1
+        ],
+        [
+          "Etter Cicerchia, Esmeralda",
+          7,
+          0
+        ],
+        [
+          "Forcinito, Francesca",
+          6,
+          0
+        ],
+        [
+          "Francica, Trinidad",
+          8,
+          1
+        ],
+        [
+          "Grillo, Clementina",
+          19,
+          9
+        ],
+        [
+          "Krimer, Helena",
+          1,
+          0
+        ],
+        [
+          "La Ruffa, Felicitas",
+          15,
+          2
+        ],
+        [
+          "Luna, Alma",
+          1,
+          0
+        ],
+        [
+          "Nuñez, Pilar",
+          5,
+          0
+        ],
+        [
+          "Parodi, Matilda",
+          20,
+          2
+        ],
+        [
+          "Rodrigues Correia, Estefanía",
+          15,
+          10
+        ],
+        [
+          "Rodríguez, Julieta",
+          2,
+          0
+        ],
+        [
+          "Salvatierra, Isabella",
+          20,
+          21
+        ],
+        [
+          "Zanella, Isabella",
+          5,
+          2
+        ],
+        [
+          "Zapata, Camila",
+          1,
+          0
+        ]
+      ],
+      "FF 2017/2018": [
+        [
+          "Caballero, Lucía",
+          1,
+          0
+        ],
+        [
+          "Ducasse, Amalia",
+          1,
+          0
+        ],
+        [
+          "Forcinito, Francesca",
+          1,
+          0
+        ],
+        [
+          "Francica, Trinidad",
+          1,
+          0
+        ],
+        [
+          "Rodrigues Correia, Estefanía",
+          1,
+          1
+        ],
+        [
+          "Rodríguez, Julieta",
+          1,
+          0
+        ],
+        [
+          "Zapata, Camila",
+          1,
+          0
+        ]
+      ]
+    },
+    "verde": {
+      "4ta": [
+        [
+          "Arias, Borja",
+          1,
+          0
+        ],
+        [
+          "Colli, Bautista",
+          1,
+          0
+        ],
+        [
+          "Fassi, Giovanni",
+          1,
+          0
+        ],
+        [
+          "Lediuk, Thomas",
+          1,
+          0
+        ],
+        [
+          "Medina, Nicolás",
+          1,
+          1
+        ],
+        [
+          "Reinoso, Santino",
+          1,
+          0
+        ],
+        [
+          "Salinas, Felipe",
+          1,
+          0
+        ]
+      ],
+      "5ta": [
+        [
+          "Arias, Borja",
+          5,
+          4
+        ],
+        [
+          "Barrionuevo, Tiziano",
+          1,
+          0
+        ],
+        [
+          "Benincasa, Tiago",
+          1,
+          0
+        ],
+        [
+          "Caneda, Santiago",
+          1,
+          3
+        ],
+        [
+          "Carrera, Nicolás",
+          4,
+          6
+        ],
+        [
+          "Carrizo Bonelli, Tadeo",
+          1,
+          0
+        ],
+        [
+          "Cerezo, Manuel",
+          2,
+          4
+        ],
+        [
+          "Colli, Bautista",
+          1,
+          2
+        ],
+        [
+          "Crigna, Benicio",
+          1,
+          0
+        ],
+        [
+          "Fassi, Giovanni",
+          1,
+          0
+        ],
+        [
+          "Fernández Calçada, Gonzalo",
+          3,
+          2
+        ],
+        [
+          "Fábregas Guzmán, Matías",
+          2,
+          0
+        ],
+        [
+          "Fábregas Guzmán, Tomás",
+          1,
+          1
+        ],
+        [
+          "Gros, Luca",
+          1,
+          0
+        ],
+        [
+          "Lediuk, Thomas",
+          2,
+          0
+        ],
+        [
+          "Medina, Nicolás",
+          2,
+          1
+        ],
+        [
+          "Nadal, Manuel",
+          1,
+          2
+        ],
+        [
+          "Pérez, Francisco",
+          1,
+          3
+        ],
+        [
+          "Reinoso, Santino",
+          1,
+          0
+        ],
+        [
+          "Rocchi, Santino",
+          1,
+          0
+        ],
+        [
+          "Rocchi, Simón",
+          2,
+          0
+        ],
+        [
+          "Santillán, Máximo",
+          1,
+          0
+        ],
+        [
+          "Yanes, Bautista",
+          4,
+          0
+        ]
+      ]
+    },
+    "adultas": {}
+  }
+}
