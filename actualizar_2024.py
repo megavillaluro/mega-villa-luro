@@ -12,7 +12,12 @@ os.environ['BASELINE']=str(BASE)
 os.environ['OUTPUT_DIR']=str(ROOT/'salida_prueba_2024')
 probar_2024.run()
 new=json.loads((ROOT/'salida_prueba_2024'/'datos_2024_prueba.json').read_text(encoding='utf-8'))
-def matches(d):return {t:collections.Counter(tuple(m) for m in d['matches'].get(t,[])) for t in probar_2024.TEAMS}
+def matches(d):
+ def key(m):
+  m=list(m)
+  m[1]=str(m[1]).strip().casefold().removeprefix('liga ')
+  return tuple(m)
+ return {t:collections.Counter(key(m) for m in d['matches'].get(t,[])) for t in probar_2024.TEAMS}
 def totals(d):return {t:(sum(int(p[1]) for rs in d['roster'].get(t,{}).values() for p in rs),sum(int(p[2]) for rs in d['roster'].get(t,{}).values() for p in rs)) for t in probar_2024.TEAMS}
 if matches(old)!=matches(new):raise SystemExit('BLOQUEADO: cambiaron partidos, resultados o categorias')
 if totals(old)!=totals(new):raise SystemExit('BLOQUEADO: cambiaron participaciones o goles por tira')

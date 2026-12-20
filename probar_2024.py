@@ -16,9 +16,16 @@ def cat(v):
  return re.sub(r'\.0$','',s) if re.fullmatch(r'\d+\.0',s) else s
 def iso(v):
  s=str(v or '').strip()
- for fmt in ('%d/%m/%Y','%Y-%m-%d','%d/%m/%y','%m/%d/%Y'):
+ if not s:return None
+ s=s.replace('T',' ').split(' ')[0]
+ for fmt in ('%d/%m/%Y','%Y-%m-%d','%d/%m/%y','%m/%d/%Y','%d-%m-%Y','%Y/%m/%d'):
   try:return datetime.strptime(s,fmt).date().isoformat()
   except ValueError:pass
+ # Google Sheets puede exportar fechas como numero serial.
+ if re.fullmatch(r'\d{5}(?:\.0+)?',s):
+  from datetime import timedelta
+  d=(datetime(1899,12,30)+timedelta(days=float(s))).date()
+  if d.year==2024:return d.isoformat()
  return None
 def num(v):
  s=str(v or '').strip()
@@ -50,7 +57,9 @@ def run():
    else:matches[t].append([dt,r[11].strip(),r[13].strip(),cat(r[14]),gf,gc,'G' if gf>gc else 'P' if gf<gc else 'E'])
  if problems:raise ValueError('; '.join(problems[:8]))
  total=sum(map(len,matches.values()))
- if total<1 or participations<1:raise ValueError('Datos insuficientes')
+ if total<1 or participations<1:
+  print('DIAGNOSTICO: partidos=',total,'participaciones=',participations,'primeras fechas A/J=',[(r[0] if len(r)>0 else '',r[9] if len(r)>9 else '') for r in rows[2:6]],file=sys.stderr)
+  raise ValueError('Datos insuficientes: revisar formato de fechas o gid de la pestaña')
  baseline=Path(os.getenv('BASELINE','datos_2024.json'))
  old=json.loads(baseline.read_text(encoding='utf-8')) if baseline.exists() else None
  if not old or not old.get('teams'):raise ValueError('Falta datos_2024.json de referencia')
