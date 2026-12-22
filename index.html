@@ -391,7 +391,9 @@ function matchRows(ms,withCat){
   return ms.map(m=>'<tr><td>'+ddmm(m.iso)+(m.manual?'<span class="man-tag" title="Cargado a mano">✎</span>':'')+'</td><td>'+esc(m.liga)+'</td><td>'+esc(m.rival)+'</td>'+(withCat?'<td>'+esc(m.cat)+'</td>':'')+'<td class="c num">'+m.gf+'</td><td class="c num">'+m.gc+'</td><td class="c">'+rp(m.res)+'</td></tr>').join('\n');
 }
 function sortMs(ms,byCat){
-  let a=ms.slice(); if(byCat) a.sort((x,y)=>x.cat<y.cat?-1:x.cat>y.cat?1:0);
+  let a=ms.slice();
+  if(byCat && YEAR===2020) return a.sort((x,y)=>String(x.cat).localeCompare(String(y.cat),'es',{numeric:true}) || String(x.iso).localeCompare(String(y.iso)));
+  if(byCat) a.sort((x,y)=>x.cat<y.cat?-1:x.cat>y.cat?1:0);
   return a.sort((x,y)=>x.iso<y.iso?1:x.iso>y.iso?-1:0);
 }
 function matchTable(ms,foot){
