@@ -9,7 +9,7 @@ def dt(v):
   try:
    d=datetime.datetime.strptime(s,fmt)
    if fmt=='%d/%m':d=d.replace(year=2020)
-   return d.strftime('%d/%m/%Y')
+   return d.strftime('%Y-%m-%d')
   except ValueError:pass
  return None
 def num(v):
