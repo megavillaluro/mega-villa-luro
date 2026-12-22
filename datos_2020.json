@@ -1,0 +1,426 @@
+{
+  "matches": {
+    "infantiles": [],
+    "blanco": [],
+    "negro": [],
+    "rojo": [
+      [
+        "14/03/2020",
+        "Amistoso",
+        "Argentina 2000",
+        "2007",
+        7,
+        3,
+        "G"
+      ],
+      [
+        "14/03/2020",
+        "Amistoso",
+        "Argentina 2000",
+        "2008",
+        3,
+        4,
+        "P"
+      ],
+      [
+        "14/03/2020",
+        "Amistoso",
+        "Argentina 2000",
+        "2009",
+        1,
+        10,
+        "P"
+      ],
+      [
+        "14/03/2020",
+        "Amistoso",
+        "Argentina 2000",
+        "2010",
+        3,
+        0,
+        "G"
+      ],
+      [
+        "14/03/2020",
+        "Amistoso",
+        "Argentina 2000",
+        "2011",
+        2,
+        4,
+        "P"
+      ],
+      [
+        "14/03/2020",
+        "Amistoso",
+        "Argentina 2000",
+        "2012",
+        2,
+        2,
+        "E"
+      ],
+      [
+        "14/03/2020",
+        "Amistoso",
+        "Argentina 2000",
+        "2013",
+        2,
+        6,
+        "P"
+      ]
+    ],
+    "violeta": [],
+    "verde": [],
+    "adultas": []
+  },
+  "roster": {
+    "infantiles": {},
+    "blanco": {},
+    "negro": {},
+    "rojo": {
+      "2007": [
+        [
+          "Binaghi, Ezequiel",
+          1,
+          0
+        ],
+        [
+          "Cano, Dylan",
+          1,
+          2
+        ],
+        [
+          "Fernández, Leandro",
+          1,
+          2
+        ],
+        [
+          "Hansen, Thiago",
+          1,
+          1
+        ],
+        [
+          "Mazzini, Valentín",
+          1,
+          2
+        ],
+        [
+          "Pérez Ferrer, Santiago",
+          1,
+          0
+        ],
+        [
+          "Villamanga, Pedro",
+          1,
+          0
+        ]
+      ],
+      "2008": [
+        [
+          "Auge, Ezequiel",
+          1,
+          0
+        ],
+        [
+          "Di Marí, Gianluca",
+          1,
+          0
+        ],
+        [
+          "García Ugarte, Juan Manuel",
+          1,
+          2
+        ],
+        [
+          "González, Agustín",
+          1,
+          1
+        ],
+        [
+          "Hansen, Aaron",
+          1,
+          0
+        ],
+        [
+          "Mamani, Carlos",
+          1,
+          0
+        ],
+        [
+          "Miranda, Santino",
+          1,
+          0
+        ],
+        [
+          "Salinas, Felipe",
+          1,
+          0
+        ],
+        [
+          "Tallarico, Julián",
+          1,
+          0
+        ],
+        [
+          "Torres, Theo",
+          1,
+          0
+        ]
+      ],
+      "2009": [
+        [
+          "Blanc, Caleb",
+          1,
+          0
+        ],
+        [
+          "Cerqueira, Gianni",
+          1,
+          1
+        ],
+        [
+          "Jeandet, Benjamín",
+          1,
+          0
+        ],
+        [
+          "Musarella, Emiliano",
+          1,
+          0
+        ],
+        [
+          "Ortí, Sebastián",
+          1,
+          0
+        ],
+        [
+          "Tobar, Amaru",
+          1,
+          0
+        ],
+        [
+          "Vidal, Nicolás",
+          1,
+          0
+        ],
+        [
+          "Vázquez, Lautaro",
+          1,
+          0
+        ]
+      ],
+      "2010": [
+        [
+          "Cerqueira, Gianni",
+          1,
+          0
+        ],
+        [
+          "Chiodi, Santiago",
+          1,
+          0
+        ],
+        [
+          "Crisci, Patricio",
+          1,
+          0
+        ],
+        [
+          "De Seta, Ramiro",
+          1,
+          0
+        ],
+        [
+          "Di Bella, Bautista",
+          1,
+          3
+        ],
+        [
+          "García Vallejo, Santiago",
+          1,
+          0
+        ],
+        [
+          "Martín Jiménez, Juan",
+          1,
+          0
+        ],
+        [
+          "Pérez, Francisco",
+          1,
+          0
+        ],
+        [
+          "Rossi, Bautista",
+          1,
+          0
+        ]
+      ],
+      "2011": [
+        [
+          "Artacho, Benjamín",
+          1,
+          0
+        ],
+        [
+          "Carrizo, Tadeo",
+          1,
+          0
+        ],
+        [
+          "Cuneo, Mateo",
+          1,
+          0
+        ],
+        [
+          "Di Bella, Santiago",
+          1,
+          0
+        ],
+        [
+          "Fernández, Juan Martín",
+          1,
+          1
+        ],
+        [
+          "Lening, Máximo",
+          1,
+          0
+        ],
+        [
+          "Reyes, Jazmín",
+          1,
+          0
+        ],
+        [
+          "Sordó, Benjamín",
+          1,
+          1
+        ]
+      ],
+      "2012": [
+        [
+          "Biragnet, Gonzalo",
+          1,
+          0
+        ],
+        [
+          "Chiodi, Benjamín",
+          1,
+          0
+        ],
+        [
+          "Cruz Videla, Juan",
+          1,
+          0
+        ],
+        [
+          "De Seta, Laureano",
+          1,
+          0
+        ],
+        [
+          "Dunn, Lucas",
+          1,
+          0
+        ],
+        [
+          "Pané Tajan, Pedro",
+          1,
+          0
+        ],
+        [
+          "Quiroga, Santino",
+          1,
+          0
+        ],
+        [
+          "Risso, Benjamín",
+          1,
+          0
+        ],
+        [
+          "Rondinelli, Gianfranco",
+          1,
+          2
+        ]
+      ],
+      "2013": [
+        [
+          "Chiodi, Benjamín",
+          1,
+          2
+        ],
+        [
+          "Fortunato, Marco",
+          1,
+          0
+        ],
+        [
+          "Lening, Dante",
+          1,
+          0
+        ],
+        [
+          "Miller, Julián",
+          1,
+          0
+        ],
+        [
+          "Miranda, Juan Bautista",
+          1,
+          0
+        ],
+        [
+          "Miró, Joaquín",
+          1,
+          0
+        ],
+        [
+          "Pozunko, Federico",
+          1,
+          0
+        ],
+        [
+          "Riondini, Santiago",
+          1,
+          0
+        ]
+      ]
+    },
+    "violeta": {},
+    "verde": {},
+    "adultas": {}
+  },
+  "temporada": 2020,
+  "fuente": "Google Sheets 2020",
+  "teams": {
+    "infantiles": {
+      "name": "Mega Infantiles",
+      "color": "#F59E0B"
+    },
+    "blanco": {
+      "name": "Mega Blanco",
+      "color": "#E5E7EB"
+    },
+    "negro": {
+      "name": "Mega Negro",
+      "color": "#111827"
+    },
+    "rojo": {
+      "name": "Mega Rojo",
+      "color": "#DC2626"
+    },
+    "violeta": {
+      "name": "Mega Violeta",
+      "color": "#7C3AED"
+    },
+    "verde": {
+      "name": "Mega Verde",
+      "color": "#16A34A"
+    },
+    "adultas": {
+      "name": "Mega Adultas",
+      "color": "#EC4899"
+    }
+  }
+}
