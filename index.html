@@ -590,6 +590,12 @@ function renderAll(){
     document.getElementById('app').innerHTML=inicioPage(S)+searchPage()+available.map(t=>teamPage(S,t)).join('');
     const inicio=document.getElementById('pg-inicio');inicio.insertAdjacentHTML('afterbegin',cards);
       if(YEAR===2020)inicio.insertAdjacentHTML('afterbegin', '<aside class="season-note" role="note"><strong>Temporada 2020 | COVID-19</strong><p>Debido a la pandemia de COVID-19, la actividad deportiva se vio interrumpida. Por este motivo, solo se cuenta con el registro de un partido por categoría durante esta temporada.</p></aside>');
+    if(YEAR===2020){
+      const partidos=S.rojo.ms.slice().sort((a,b)=>Number(a.cat)-Number(b.cat));
+      const rows=partidos.map(m=>'<tr><td><strong>'+esc(m.cat)+'</strong></td><td>'+ddmm(m.iso)+'</td><td>'+esc(m.rival)+'</td><td class="c num">'+m.gf+'</td><td class="c num">'+m.gc+'</td><td class="c">'+rp(m.res)+'</td></tr>').join('');
+      const detalle='<section class="sec" id="detalle-categorias-2020"><div class="stt">Resultados por categoría · 2020</div><div class="card"><div class="tw"><table><thead><tr><th>Categoría</th><th>Fecha</th><th>Rival</th><th class="c">GF</th><th class="c">GC</th><th class="c">Resultado</th></tr></thead><tbody>'+rows+'</tbody></table></div></div></section>';
+      inicio.insertAdjacentHTML('beforeend',detalle);
+    }
     ORDER.forEach(t=>{const pg=document.getElementById('pg-'+t);if(pg)pg.insertAdjacentHTML('afterbegin','<button class="home-back" onclick="showPg(\'inicio\')">← Volver al inicio</button>');});
 
   Object.keys(cur.sub).forEach(t=>{
