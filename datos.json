@@ -6440,200 +6440,6 @@
  },
  "roster": {
   "rojo": {
-   "2013": [
-    [
-     "Gandini, Bruno",
-     35,
-     49
-    ],
-    [
-     "Reck Diez, Danilo",
-     32,
-     39
-    ],
-    [
-     "López, Lautaro",
-     32,
-     34
-    ],
-    [
-     "Orsini, Agustín",
-     32,
-     19
-    ],
-    [
-     "Fortunato Tobio, Marco",
-     28,
-     16
-    ],
-    [
-     "Orsi, Felipe",
-     33,
-     15
-    ],
-    [
-     "Riondini, Santiago",
-     28,
-     7
-    ],
-    [
-     "Moreno Bartomeu, Augusto",
-     2,
-     3
-    ],
-    [
-     "García Orozco, Luciano",
-     6,
-     2
-    ],
-    [
-     "Roldán, Joaquín",
-     1,
-     1
-    ],
-    [
-     "Verdugo, Tiziano",
-     1,
-     1
-    ],
-    [
-     "Wahlmann, Simón",
-     1,
-     1
-    ],
-    [
-     "Fusi, Agustín",
-     8,
-     0
-    ],
-    [
-     "Sodini, Tomás",
-     3,
-     0
-    ],
-    [
-     "Villaverde Perazzo, Pedro",
-     2,
-     0
-    ],
-    [
-     "Azocar González, Noah",
-     1,
-     0
-    ],
-    [
-     "García Lo Schiavo, Simón",
-     1,
-     0
-    ]
-   ],
-   "2014": [
-    [
-     "García Orozco, Luciano",
-     38,
-     23
-    ],
-    [
-     "Martínez Saavedra, León",
-     25,
-     10
-    ],
-    [
-     "Gloazzo Rombola, Dante",
-     18,
-     10
-    ],
-    [
-     "Azocar González, Noah",
-     17,
-     10
-    ],
-    [
-     "Mazzini, Eduardo",
-     11,
-     9
-    ],
-    [
-     "Ferrer, Mateo",
-     33,
-     6
-    ],
-    [
-     "Chaves, Augusto",
-     5,
-     5
-    ],
-    [
-     "Sbriz, Santino",
-     14,
-     4
-    ],
-    [
-     "Robledo Bailán, Benjamín",
-     4,
-     4
-    ],
-    [
-     "Di Lorenzo, Ramiro",
-     14,
-     3
-    ],
-    [
-     "Fusi, Agustín",
-     37,
-     2
-    ],
-    [
-     "Di Palma, Luca",
-     32,
-     2
-    ],
-    [
-     "Guenul, Marco",
-     22,
-     2
-    ],
-    [
-     "Carrera, Luiggi",
-     7,
-     2
-    ],
-    [
-     "Calzone, Fermín",
-     2,
-     1
-    ],
-    [
-     "Gennasi, Gabriel",
-     2,
-     1
-    ],
-    [
-     "Iglesias, Simón",
-     2,
-     1
-    ],
-    [
-     "Garbini Seijo, Ulises",
-     2,
-     0
-    ],
-    [
-     "Gazzia Stremiz, Juan Pablo",
-     2,
-     0
-    ],
-    [
-     "Nicoletti, Robert",
-     2,
-     0
-    ],
-    [
-     "Álvarez, Mailo",
-     2,
-     0
-    ]
-   ],
    "2015": [
     [
      "Gazzia Stremiz, Juan Pablo",
@@ -6884,6 +6690,200 @@
     ],
     [
      "Álvarez, Mailo",
+     1,
+     0
+    ]
+   ],
+   "2014": [
+    [
+     "García Orozco, Luciano",
+     38,
+     23
+    ],
+    [
+     "Martínez Saavedra, León",
+     25,
+     10
+    ],
+    [
+     "Gloazzo Rombola, Dante",
+     18,
+     10
+    ],
+    [
+     "Azocar González, Noah",
+     17,
+     10
+    ],
+    [
+     "Mazzini, Eduardo",
+     11,
+     9
+    ],
+    [
+     "Ferrer, Mateo",
+     33,
+     6
+    ],
+    [
+     "Chaves, Augusto",
+     5,
+     5
+    ],
+    [
+     "Sbriz, Santino",
+     14,
+     4
+    ],
+    [
+     "Robledo Bailán, Benjamín",
+     4,
+     4
+    ],
+    [
+     "Di Lorenzo, Ramiro",
+     14,
+     3
+    ],
+    [
+     "Fusi, Agustín",
+     37,
+     2
+    ],
+    [
+     "Di Palma, Luca",
+     32,
+     2
+    ],
+    [
+     "Guenul, Marco",
+     22,
+     2
+    ],
+    [
+     "Carrera, Luiggi",
+     7,
+     2
+    ],
+    [
+     "Calzone, Fermín",
+     2,
+     1
+    ],
+    [
+     "Gennasi, Gabriel",
+     2,
+     1
+    ],
+    [
+     "Iglesias, Simón",
+     2,
+     1
+    ],
+    [
+     "Garbini Seijo, Ulises",
+     2,
+     0
+    ],
+    [
+     "Gazzia Stremiz, Juan Pablo",
+     2,
+     0
+    ],
+    [
+     "Nicoletti, Robert",
+     2,
+     0
+    ],
+    [
+     "Álvarez, Mailo",
+     2,
+     0
+    ]
+   ],
+   "2013": [
+    [
+     "Gandini, Bruno",
+     35,
+     49
+    ],
+    [
+     "Reck Diez, Danilo",
+     32,
+     39
+    ],
+    [
+     "López, Lautaro",
+     32,
+     34
+    ],
+    [
+     "Orsini, Agustín",
+     32,
+     19
+    ],
+    [
+     "Fortunato Tobio, Marco",
+     28,
+     16
+    ],
+    [
+     "Orsi, Felipe",
+     33,
+     15
+    ],
+    [
+     "Riondini, Santiago",
+     28,
+     7
+    ],
+    [
+     "Moreno Bartomeu, Augusto",
+     2,
+     3
+    ],
+    [
+     "García Orozco, Luciano",
+     6,
+     2
+    ],
+    [
+     "Roldán, Joaquín",
+     1,
+     1
+    ],
+    [
+     "Verdugo, Tiziano",
+     1,
+     1
+    ],
+    [
+     "Wahlmann, Simón",
+     1,
+     1
+    ],
+    [
+     "Fusi, Agustín",
+     8,
+     0
+    ],
+    [
+     "Sodini, Tomás",
+     3,
+     0
+    ],
+    [
+     "Villaverde Perazzo, Pedro",
+     2,
+     0
+    ],
+    [
+     "Azocar González, Noah",
+     1,
+     0
+    ],
+    [
+     "García Lo Schiavo, Simón",
      1,
      0
     ]
@@ -7169,402 +7169,6 @@
    ]
   },
   "blanco": {
-   "2013": [
-    [
-     "Medina, Enzo",
-     24,
-     17
-    ],
-    [
-     "Lencina, Santiago",
-     31,
-     16
-    ],
-    [
-     "Villaverde Perazzo, Pedro",
-     31,
-     12
-    ],
-    [
-     "López Genaisir, Tomás",
-     22,
-     11
-    ],
-    [
-     "Verdugo, Tiziano",
-     27,
-     10
-    ],
-    [
-     "García Lo Schiavo, Simón",
-     30,
-     8
-    ],
-    [
-     "Anfuso, Francisco",
-     22,
-     8
-    ],
-    [
-     "Campos Benítez, Darío",
-     16,
-     8
-    ],
-    [
-     "Canelli, Manuel",
-     12,
-     1
-    ],
-    [
-     "López González, Mateo",
-     8,
-     0
-    ],
-    [
-     "Barbeiro, Exequiel",
-     7,
-     0
-    ],
-    [
-     "Rioja, Daniel",
-     5,
-     0
-    ],
-    [
-     "Frisio, Alessandro",
-     4,
-     0
-    ],
-    [
-     "Tortorello, Lautaro",
-     2,
-     0
-    ],
-    [
-     "Almirón Soler, Tobías",
-     1,
-     0
-    ],
-    [
-     "Balbin, Federico",
-     1,
-     0
-    ],
-    [
-     "Díaz Steckler, Dante",
-     1,
-     0
-    ],
-    [
-     "Guenul, Marco",
-     1,
-     0
-    ],
-    [
-     "Orduña, Gonzalo",
-     1,
-     0
-    ],
-    [
-     "Sodini, Tomás",
-     1,
-     0
-    ]
-   ],
-   "2014": [
-    [
-     "Rioja, Daniel",
-     26,
-     29
-    ],
-    [
-     "Chacolla, Marcos",
-     24,
-     10
-    ],
-    [
-     "Almirón Soler, Tobías",
-     17,
-     9
-    ],
-    [
-     "Galer, Manuel",
-     14,
-     8
-    ],
-    [
-     "Lentini, Nicolás",
-     13,
-     7
-    ],
-    [
-     "Aranda Abad, Tomás",
-     24,
-     6
-    ],
-    [
-     "Tortosa, Franco",
-     11,
-     6
-    ],
-    [
-     "Calzone, Fermín",
-     2,
-     4
-    ],
-    [
-     "Gennasi, Gabriel",
-     1,
-     4
-    ],
-    [
-     "Messina, Facundo",
-     14,
-     3
-    ],
-    [
-     "Lencina, Santiago",
-     7,
-     2
-    ],
-    [
-     "Anfuso, Francisco",
-     1,
-     2
-    ],
-    [
-     "García Orozco, Luciano",
-     1,
-     2
-    ],
-    [
-     "Mazzini, Eduardo",
-     1,
-     2
-    ],
-    [
-     "Guenul, Marco",
-     6,
-     1
-    ],
-    [
-     "Garbini Seijo, Ulises",
-     5,
-     1
-    ],
-    [
-     "López Genaisir, Tomás",
-     3,
-     1
-    ],
-    [
-     "Villaverde Perazzo, Pedro",
-     3,
-     1
-    ],
-    [
-     "Verdugo, Tiziano",
-     2,
-     1
-    ],
-    [
-     "Canelli, Manuel",
-     1,
-     1
-    ],
-    [
-     "Coronel, Ramiro",
-     1,
-     1
-    ],
-    [
-     "Di Palma, Luca",
-     1,
-     1
-    ],
-    [
-     "Medina, Enzo",
-     1,
-     1
-    ],
-    [
-     "Robledo Bailán, Benjamín",
-     1,
-     1
-    ],
-    [
-     "Tejada, Valentino",
-     16,
-     0
-    ],
-    [
-     "Veltri, Simón",
-     13,
-     0
-    ],
-    [
-     "Fusi, Agustín",
-     2,
-     0
-    ],
-    [
-     "Azocar González, Noah",
-     1,
-     0
-    ],
-    [
-     "D' Eramo, Ramiro",
-     1,
-     0
-    ],
-    [
-     "García Lo Schiavo, Simón",
-     1,
-     0
-    ],
-    [
-     "Nasute, Franco",
-     1,
-     0
-    ],
-    [
-     "Orduña, Gonzalo",
-     1,
-     0
-    ],
-    [
-     "Rodríguez Valenti, Benjamín",
-     1,
-     0
-    ],
-    [
-     "Tejada, Joaquín",
-     1,
-     0
-    ]
-   ],
-   "2015": [
-    [
-     "Galer, Manuel",
-     30,
-     23
-    ],
-    [
-     "Rodríguez Valenti, Benjamín",
-     31,
-     15
-    ],
-    [
-     "Fontana Ponzo, Bautista",
-     29,
-     10
-    ],
-    [
-     "De la Torre, Bautista",
-     8,
-     8
-    ],
-    [
-     "Bello, Juan Martín",
-     11,
-     4
-    ],
-    [
-     "Gauna Guerra, Benjamín",
-     22,
-     3
-    ],
-    [
-     "Di Meglio, Valentino",
-     27,
-     2
-    ],
-    [
-     "López, Maximiliano",
-     21,
-     2
-    ],
-    [
-     "Pettinato, Lucas",
-     2,
-     2
-    ],
-    [
-     "Aga, Sebastián",
-     1,
-     2
-    ],
-    [
-     "Varela, Facundo",
-     1,
-     2
-    ],
-    [
-     "Coronel, Ramiro",
-     4,
-     1
-    ],
-    [
-     "Sanabria, Mirko",
-     4,
-     1
-    ],
-    [
-     "Viegas Gago, Valentino",
-     3,
-     1
-    ],
-    [
-     "De Castro, Facundo",
-     1,
-     1
-    ],
-    [
-     "Tejada, Valentino",
-     30,
-     0
-    ],
-    [
-     "Jeandet, Francisco",
-     26,
-     0
-    ],
-    [
-     "Lozano Irace, Benjamín",
-     4,
-     0
-    ],
-    [
-     "Gervasi, Benjamín",
-     2,
-     0
-    ],
-    [
-     "Carrasco, Juan Cruz",
-     1,
-     0
-    ],
-    [
-     "D' Eramo, Ramiro",
-     1,
-     0
-    ],
-    [
-     "Martínez Saavedra, León",
-     1,
-     0
-    ],
-    [
-     "Morales, Bautista",
-     1,
-     0
-    ],
-    [
-     "Tortosa, Franco",
-     1,
-     0
-    ]
-   ],
    "2016": [
     [
      "Morales, Bautista",
@@ -7844,6 +7448,402 @@
      0
     ]
    ],
+   "2015": [
+    [
+     "Galer, Manuel",
+     30,
+     23
+    ],
+    [
+     "Rodríguez Valenti, Benjamín",
+     31,
+     15
+    ],
+    [
+     "Fontana Ponzo, Bautista",
+     29,
+     10
+    ],
+    [
+     "De la Torre, Bautista",
+     8,
+     8
+    ],
+    [
+     "Bello, Juan Martín",
+     11,
+     4
+    ],
+    [
+     "Gauna Guerra, Benjamín",
+     22,
+     3
+    ],
+    [
+     "Di Meglio, Valentino",
+     27,
+     2
+    ],
+    [
+     "López, Maximiliano",
+     21,
+     2
+    ],
+    [
+     "Pettinato, Lucas",
+     2,
+     2
+    ],
+    [
+     "Aga, Sebastián",
+     1,
+     2
+    ],
+    [
+     "Varela, Facundo",
+     1,
+     2
+    ],
+    [
+     "Coronel, Ramiro",
+     4,
+     1
+    ],
+    [
+     "Sanabria, Mirko",
+     4,
+     1
+    ],
+    [
+     "Viegas Gago, Valentino",
+     3,
+     1
+    ],
+    [
+     "De Castro, Facundo",
+     1,
+     1
+    ],
+    [
+     "Tejada, Valentino",
+     30,
+     0
+    ],
+    [
+     "Jeandet, Francisco",
+     26,
+     0
+    ],
+    [
+     "Lozano Irace, Benjamín",
+     4,
+     0
+    ],
+    [
+     "Gervasi, Benjamín",
+     2,
+     0
+    ],
+    [
+     "Carrasco, Juan Cruz",
+     1,
+     0
+    ],
+    [
+     "D' Eramo, Ramiro",
+     1,
+     0
+    ],
+    [
+     "Martínez Saavedra, León",
+     1,
+     0
+    ],
+    [
+     "Morales, Bautista",
+     1,
+     0
+    ],
+    [
+     "Tortosa, Franco",
+     1,
+     0
+    ]
+   ],
+   "2013": [
+    [
+     "Medina, Enzo",
+     24,
+     17
+    ],
+    [
+     "Lencina, Santiago",
+     31,
+     16
+    ],
+    [
+     "Villaverde Perazzo, Pedro",
+     31,
+     12
+    ],
+    [
+     "López Genaisir, Tomás",
+     22,
+     11
+    ],
+    [
+     "Verdugo, Tiziano",
+     27,
+     10
+    ],
+    [
+     "García Lo Schiavo, Simón",
+     30,
+     8
+    ],
+    [
+     "Anfuso, Francisco",
+     22,
+     8
+    ],
+    [
+     "Campos Benítez, Darío",
+     16,
+     8
+    ],
+    [
+     "Canelli, Manuel",
+     12,
+     1
+    ],
+    [
+     "López González, Mateo",
+     8,
+     0
+    ],
+    [
+     "Barbeiro, Exequiel",
+     7,
+     0
+    ],
+    [
+     "Rioja, Daniel",
+     5,
+     0
+    ],
+    [
+     "Frisio, Alessandro",
+     4,
+     0
+    ],
+    [
+     "Tortorello, Lautaro",
+     2,
+     0
+    ],
+    [
+     "Almirón Soler, Tobías",
+     1,
+     0
+    ],
+    [
+     "Balbin, Federico",
+     1,
+     0
+    ],
+    [
+     "Díaz Steckler, Dante",
+     1,
+     0
+    ],
+    [
+     "Guenul, Marco",
+     1,
+     0
+    ],
+    [
+     "Orduña, Gonzalo",
+     1,
+     0
+    ],
+    [
+     "Sodini, Tomás",
+     1,
+     0
+    ]
+   ],
+   "2014": [
+    [
+     "Rioja, Daniel",
+     26,
+     29
+    ],
+    [
+     "Chacolla, Marcos",
+     24,
+     10
+    ],
+    [
+     "Almirón Soler, Tobías",
+     17,
+     9
+    ],
+    [
+     "Galer, Manuel",
+     14,
+     8
+    ],
+    [
+     "Lentini, Nicolás",
+     13,
+     7
+    ],
+    [
+     "Aranda Abad, Tomás",
+     24,
+     6
+    ],
+    [
+     "Tortosa, Franco",
+     11,
+     6
+    ],
+    [
+     "Calzone, Fermín",
+     2,
+     4
+    ],
+    [
+     "Gennasi, Gabriel",
+     1,
+     4
+    ],
+    [
+     "Messina, Facundo",
+     14,
+     3
+    ],
+    [
+     "Lencina, Santiago",
+     7,
+     2
+    ],
+    [
+     "Anfuso, Francisco",
+     1,
+     2
+    ],
+    [
+     "García Orozco, Luciano",
+     1,
+     2
+    ],
+    [
+     "Mazzini, Eduardo",
+     1,
+     2
+    ],
+    [
+     "Guenul, Marco",
+     6,
+     1
+    ],
+    [
+     "Garbini Seijo, Ulises",
+     5,
+     1
+    ],
+    [
+     "López Genaisir, Tomás",
+     3,
+     1
+    ],
+    [
+     "Villaverde Perazzo, Pedro",
+     3,
+     1
+    ],
+    [
+     "Verdugo, Tiziano",
+     2,
+     1
+    ],
+    [
+     "Canelli, Manuel",
+     1,
+     1
+    ],
+    [
+     "Coronel, Ramiro",
+     1,
+     1
+    ],
+    [
+     "Di Palma, Luca",
+     1,
+     1
+    ],
+    [
+     "Medina, Enzo",
+     1,
+     1
+    ],
+    [
+     "Robledo Bailán, Benjamín",
+     1,
+     1
+    ],
+    [
+     "Tejada, Valentino",
+     16,
+     0
+    ],
+    [
+     "Veltri, Simón",
+     13,
+     0
+    ],
+    [
+     "Fusi, Agustín",
+     2,
+     0
+    ],
+    [
+     "Azocar González, Noah",
+     1,
+     0
+    ],
+    [
+     "D' Eramo, Ramiro",
+     1,
+     0
+    ],
+    [
+     "García Lo Schiavo, Simón",
+     1,
+     0
+    ],
+    [
+     "Nasute, Franco",
+     1,
+     0
+    ],
+    [
+     "Orduña, Gonzalo",
+     1,
+     0
+    ],
+    [
+     "Rodríguez Valenti, Benjamín",
+     1,
+     0
+    ],
+    [
+     "Tejada, Joaquín",
+     1,
+     0
+    ]
+   ],
    "2018": [
     [
      "Chacolla, Isaías",
@@ -7993,352 +7993,6 @@
    ]
   },
   "negro": {
-   "2013": [
-    [
-     "Roldán, Joaquín",
-     26,
-     29
-    ],
-    [
-     "Sodini, Tomás",
-     30,
-     10
-    ],
-    [
-     "Aronberg, Thiago",
-     21,
-     10
-    ],
-    [
-     "Wahlmann, Simón",
-     31,
-     9
-    ],
-    [
-     "Moreno Bartomeu, Augusto",
-     21,
-     7
-    ],
-    [
-     "Azocar González, Noah",
-     2,
-     5
-    ],
-    [
-     "Mazzini, Eduardo",
-     7,
-     4
-    ],
-    [
-     "Campos Benítez, Darío",
-     11,
-     2
-    ],
-    [
-     "Díaz Steckler, Dante",
-     20,
-     1
-    ],
-    [
-     "Robledo Bailán, Benjamín",
-     4,
-     1
-    ],
-    [
-     "Villaverde Perazzo, Pedro",
-     2,
-     1
-    ],
-    [
-     "Tortorello, Lautaro",
-     28,
-     0
-    ],
-    [
-     "Regina, Joaquín",
-     14,
-     0
-    ],
-    [
-     "Frisio, Alessandro",
-     3,
-     0
-    ],
-    [
-     "Garbini Seijo, Ulises",
-     2,
-     0
-    ],
-    [
-     "Lencina, Santiago",
-     2,
-     0
-    ],
-    [
-     "Medina, Enzo",
-     2,
-     0
-    ],
-    [
-     "García Lo Schiavo, Simón",
-     1,
-     0
-    ],
-    [
-     "Gennasi, Gabriel",
-     1,
-     0
-    ],
-    [
-     "Orsi, Felipe",
-     1,
-     0
-    ],
-    [
-     "Verdugo, Tiziano",
-     1,
-     0
-    ]
-   ],
-   "2014": [
-    [
-     "Chaves, Augusto",
-     28,
-     86
-    ],
-    [
-     "Calzone, Fermín",
-     27,
-     32
-    ],
-    [
-     "Mazzini, Eduardo",
-     24,
-     28
-    ],
-    [
-     "Gennasi, Gabriel",
-     27,
-     25
-    ],
-    [
-     "Nicoletti, Robert",
-     30,
-     18
-    ],
-    [
-     "Robledo Bailán, Benjamín",
-     20,
-     10
-    ],
-    [
-     "Azocar González, Noah",
-     3,
-     8
-    ],
-    [
-     "Garbini Seijo, Ulises",
-     29,
-     6
-    ],
-    [
-     "Carrera, Luiggi",
-     2,
-     2
-    ],
-    [
-     "García Orozco, Luciano",
-     1,
-     2
-    ],
-    [
-     "Coronel, Ramiro",
-     2,
-     1
-    ],
-    [
-     "Rioja, Daniel",
-     2,
-     1
-    ],
-    [
-     "Cuneo, Tomás",
-     1,
-     1
-    ],
-    [
-     "Viegas Gago, Valentino",
-     2,
-     0
-    ],
-    [
-     "Aga, Sebastián",
-     1,
-     0
-    ],
-    [
-     "Almirón Soler, Tobías",
-     1,
-     0
-    ],
-    [
-     "Battistotti, Gino",
-     1,
-     0
-    ],
-    [
-     "Chacolla, Marcos",
-     1,
-     0
-    ],
-    [
-     "D' Eramo, Ramiro",
-     1,
-     0
-    ],
-    [
-     "Di Palma, Luca",
-     1,
-     0
-    ],
-    [
-     "Guenul, Marco",
-     1,
-     0
-    ],
-    [
-     "Lentini, Nicolás",
-     1,
-     0
-    ]
-   ],
-   "2015": [
-    [
-     "Battistotti, Gino",
-     27,
-     25
-    ],
-    [
-     "Carrera, Luiggi",
-     16,
-     23
-    ],
-    [
-     "Lozano Irace, Benjamín",
-     26,
-     18
-    ],
-    [
-     "Aga, Sebastián",
-     28,
-     10
-    ],
-    [
-     "Pulice, Ciro",
-     28,
-     10
-    ],
-    [
-     "Cuneo, Tomás",
-     12,
-     5
-    ],
-    [
-     "Viegas Gago, Valentino",
-     26,
-     3
-    ],
-    [
-     "Varela, Facundo",
-     20,
-     1
-    ],
-    [
-     "Coronel, Ramiro",
-     18,
-     1
-    ],
-    [
-     "Didari, Santino",
-     2,
-     1
-    ],
-    [
-     "Guidetti, Ciro",
-     1,
-     1
-    ],
-    [
-     "Petersen, Tiberio",
-     1,
-     1
-    ],
-    [
-     "D' Eramo, Ramiro",
-     30,
-     0
-    ],
-    [
-     "Bello, Juan Martín",
-     9,
-     0
-    ],
-    [
-     "Didari, Renzo",
-     2,
-     0
-    ],
-    [
-     "Carrasco, Juan Cruz",
-     1,
-     0
-    ],
-    [
-     "De Castro, Facundo",
-     1,
-     0
-    ],
-    [
-     "Di Meglio, Valentino",
-     1,
-     0
-    ],
-    [
-     "Galer, Manuel",
-     1,
-     0
-    ],
-    [
-     "Gauna Guerra, Benjamín",
-     1,
-     0
-    ],
-    [
-     "Gennasi, Gabriel",
-     1,
-     0
-    ],
-    [
-     "Jeandet, Francisco",
-     1,
-     0
-    ],
-    [
-     "Mazzini, Eduardo",
-     1,
-     0
-    ],
-    [
-     "Sbriz, Santino",
-     1,
-     0
-    ],
-    [
-     "Álvarez, Mailo",
-     1,
-     0
-    ]
-   ],
    "2016": [
     [
      "Didari, Santino",
@@ -8487,6 +8141,367 @@
     ],
     [
      "Tavolaro, Gennaro",
+     1,
+     0
+    ]
+   ],
+   "2015": [
+    [
+     "Battistotti, Gino",
+     27,
+     25
+    ],
+    [
+     "Carrera, Luiggi",
+     16,
+     23
+    ],
+    [
+     "Lozano Irace, Benjamín",
+     26,
+     18
+    ],
+    [
+     "Aga, Sebastián",
+     28,
+     10
+    ],
+    [
+     "Pulice, Ciro",
+     28,
+     10
+    ],
+    [
+     "Cuneo, Tomás",
+     12,
+     5
+    ],
+    [
+     "Viegas Gago, Valentino",
+     26,
+     3
+    ],
+    [
+     "Varela, Facundo",
+     20,
+     1
+    ],
+    [
+     "Coronel, Ramiro",
+     18,
+     1
+    ],
+    [
+     "Didari, Santino",
+     2,
+     1
+    ],
+    [
+     "Guidetti, Ciro",
+     1,
+     1
+    ],
+    [
+     "Petersen, Tiberio",
+     1,
+     1
+    ],
+    [
+     "D' Eramo, Ramiro",
+     30,
+     0
+    ],
+    [
+     "Bello, Juan Martín",
+     9,
+     0
+    ],
+    [
+     "Didari, Renzo",
+     2,
+     0
+    ],
+    [
+     "Carrasco, Juan Cruz",
+     1,
+     0
+    ],
+    [
+     "De Castro, Facundo",
+     1,
+     0
+    ],
+    [
+     "Di Meglio, Valentino",
+     1,
+     0
+    ],
+    [
+     "Galer, Manuel",
+     1,
+     0
+    ],
+    [
+     "Gauna Guerra, Benjamín",
+     1,
+     0
+    ],
+    [
+     "Gennasi, Gabriel",
+     1,
+     0
+    ],
+    [
+     "Jeandet, Francisco",
+     1,
+     0
+    ],
+    [
+     "Mazzini, Eduardo",
+     1,
+     0
+    ],
+    [
+     "Sbriz, Santino",
+     1,
+     0
+    ],
+    [
+     "Álvarez, Mailo",
+     1,
+     0
+    ]
+   ],
+   "2014": [
+    [
+     "Chaves, Augusto",
+     28,
+     86
+    ],
+    [
+     "Calzone, Fermín",
+     27,
+     32
+    ],
+    [
+     "Mazzini, Eduardo",
+     24,
+     28
+    ],
+    [
+     "Gennasi, Gabriel",
+     27,
+     25
+    ],
+    [
+     "Nicoletti, Robert",
+     30,
+     18
+    ],
+    [
+     "Robledo Bailán, Benjamín",
+     20,
+     10
+    ],
+    [
+     "Azocar González, Noah",
+     3,
+     8
+    ],
+    [
+     "Garbini Seijo, Ulises",
+     29,
+     6
+    ],
+    [
+     "Carrera, Luiggi",
+     2,
+     2
+    ],
+    [
+     "García Orozco, Luciano",
+     1,
+     2
+    ],
+    [
+     "Coronel, Ramiro",
+     2,
+     1
+    ],
+    [
+     "Rioja, Daniel",
+     2,
+     1
+    ],
+    [
+     "Cuneo, Tomás",
+     1,
+     1
+    ],
+    [
+     "Viegas Gago, Valentino",
+     2,
+     0
+    ],
+    [
+     "Aga, Sebastián",
+     1,
+     0
+    ],
+    [
+     "Almirón Soler, Tobías",
+     1,
+     0
+    ],
+    [
+     "Battistotti, Gino",
+     1,
+     0
+    ],
+    [
+     "Chacolla, Marcos",
+     1,
+     0
+    ],
+    [
+     "D' Eramo, Ramiro",
+     1,
+     0
+    ],
+    [
+     "Di Palma, Luca",
+     1,
+     0
+    ],
+    [
+     "Guenul, Marco",
+     1,
+     0
+    ],
+    [
+     "Lentini, Nicolás",
+     1,
+     0
+    ]
+   ],
+   "2018": [
+    [
+     "Formoso, Lautaro",
+     4,
+     9
+    ],
+    [
+     "Domínguez, Agustín",
+     3,
+     2
+    ],
+    [
+     "Candiotto, Tiziano",
+     2,
+     2
+    ],
+    [
+     "Chieffo, Dante",
+     1,
+     2
+    ],
+    [
+     "Navarro, Hilario",
+     2,
+     1
+    ],
+    [
+     "Pensado, Mateo",
+     3,
+     0
+    ],
+    [
+     "Ramírez, Lorenzo",
+     3,
+     0
+    ],
+    [
+     "Cardozo, Luciano",
+     2,
+     0
+    ],
+    [
+     "Giani, Franco",
+     2,
+     0
+    ],
+    [
+     "Masciotta, Mateo",
+     2,
+     0
+    ],
+    [
+     "Ponzo, Estèfano",
+     2,
+     0
+    ],
+    [
+     "Angrisani, Santino",
+     1,
+     0
+    ],
+    [
+     "Apollonio, Joaquín",
+     1,
+     0
+    ],
+    [
+     "Bautista, Valentino",
+     1,
+     0
+    ],
+    [
+     "Girardi, Bruno",
+     1,
+     0
+    ],
+    [
+     "Herrera Cáceres, Milo",
+     1,
+     0
+    ],
+    [
+     "Mascolo, Mateo",
+     1,
+     0
+    ],
+    [
+     "Medina, Mateo",
+     1,
+     0
+    ],
+    [
+     "Nigro Unco, Santiago",
+     1,
+     0
+    ],
+    [
+     "Ricciardi, Valentino",
+     1,
+     0
+    ],
+    [
+     "Rojo, Ragnar Nicolás",
+     1,
+     0
+    ],
+    [
+     "Silvestri, Salvador",
+     1,
+     0
+    ],
+    [
+     "Trinks, Dante",
+     1,
+     0
+    ],
+    [
+     "Vázquez Sica, Bruno",
      1,
      0
     ]
@@ -8678,223 +8693,238 @@
      0
     ]
    ],
-   "2018": [
+   "2013": [
     [
-     "Formoso, Lautaro",
-     4,
+     "Roldán, Joaquín",
+     26,
+     29
+    ],
+    [
+     "Sodini, Tomás",
+     30,
+     10
+    ],
+    [
+     "Aronberg, Thiago",
+     21,
+     10
+    ],
+    [
+     "Wahlmann, Simón",
+     31,
      9
     ],
     [
-     "Domínguez, Agustín",
-     3,
-     2
+     "Moreno Bartomeu, Augusto",
+     21,
+     7
     ],
     [
-     "Candiotto, Tiziano",
+     "Azocar González, Noah",
      2,
+     5
+    ],
+    [
+     "Mazzini, Eduardo",
+     7,
+     4
+    ],
+    [
+     "Campos Benítez, Darío",
+     11,
      2
     ],
     [
-     "Chieffo, Dante",
-     1,
-     2
+     "Díaz Steckler, Dante",
+     20,
+     1
     ],
     [
-     "Navarro, Hilario",
+     "Robledo Bailán, Benjamín",
+     4,
+     1
+    ],
+    [
+     "Villaverde Perazzo, Pedro",
      2,
      1
     ],
     [
-     "Pensado, Mateo",
+     "Tortorello, Lautaro",
+     28,
+     0
+    ],
+    [
+     "Regina, Joaquín",
+     14,
+     0
+    ],
+    [
+     "Frisio, Alessandro",
      3,
      0
     ],
     [
-     "Ramírez, Lorenzo",
-     3,
-     0
-    ],
-    [
-     "Cardozo, Luciano",
+     "Garbini Seijo, Ulises",
      2,
      0
     ],
     [
-     "Giani, Franco",
+     "Lencina, Santiago",
      2,
      0
     ],
     [
-     "Masciotta, Mateo",
+     "Medina, Enzo",
      2,
      0
     ],
     [
-     "Ponzo, Estèfano",
-     2,
-     0
-    ],
-    [
-     "Angrisani, Santino",
+     "García Lo Schiavo, Simón",
      1,
      0
     ],
     [
-     "Apollonio, Joaquín",
+     "Gennasi, Gabriel",
      1,
      0
     ],
     [
-     "Bautista, Valentino",
+     "Orsi, Felipe",
      1,
      0
     ],
     [
-     "Girardi, Bruno",
-     1,
-     0
-    ],
-    [
-     "Herrera Cáceres, Milo",
-     1,
-     0
-    ],
-    [
-     "Mascolo, Mateo",
-     1,
-     0
-    ],
-    [
-     "Medina, Mateo",
-     1,
-     0
-    ],
-    [
-     "Nigro Unco, Santiago",
-     1,
-     0
-    ],
-    [
-     "Ricciardi, Valentino",
-     1,
-     0
-    ],
-    [
-     "Rojo, Ragnar Nicolás",
-     1,
-     0
-    ],
-    [
-     "Silvestri, Salvador",
-     1,
-     0
-    ],
-    [
-     "Trinks, Dante",
-     1,
-     0
-    ],
-    [
-     "Vázquez Sica, Bruno",
+     "Verdugo, Tiziano",
      1,
      0
     ]
    ]
   },
   "violeta": {
-   "FF 2010/2011": [
+   "FF 2016/2017": [
     [
-     "Ricciardini, Jazmín",
-     15,
-     14
+     "Grillo, Clementina",
+     23,
+     31
     ],
     [
-     "Sotelo, Valentina",
+     "Nuñez, Pilar",
+     17,
+     6
+    ],
+    [
+     "Ducasse, Amalia",
+     11,
+     6
+    ],
+    [
+     "Forcinito, Francesca",
      19,
-     10
-    ],
-    [
-     "Piacentini Nuñez, Yoko",
-     11,
-     8
-    ],
-    [
-     "García Orozco, Belén",
-     14,
-     5
-    ],
-    [
-     "Medina, Pía",
-     3,
-     3
-    ],
-    [
-     "Santillán, Melani",
-     11,
      2
     ],
     [
-     "Cugliari, Francesca",
-     6,
-     2
-    ],
-    [
-     "Battaglini, Catalina",
-     2,
-     2
-    ],
-    [
-     "Zoe",
-     2,
+     "Zapata, Camila",
+     9,
      1
     ],
     [
-     "Sotelo, Mía",
-     1,
-     1
-    ],
-    [
-     "Martínez, Delfina",
-     11,
-     0
-    ],
-    [
-     "Miranda, Milena",
+     "Parodi, Matilda",
      4,
+     1
+    ],
+    [
+     "Rodrigues Correia, Estefanía",
+     4,
+     1
+    ],
+    [
+     "Parola, Olivia",
+     16,
      0
     ],
     [
-     "Godoy, Diana",
+     "Giménez, Isabella",
+     15,
+     0
+    ],
+    [
+     "D'Adamo, Victoria",
+     12,
+     0
+    ],
+    [
+     "Feijó, Jazmín",
+     7,
+     0
+    ],
+    [
+     "Mealla, María Agustina",
+     6,
+     0
+    ],
+    [
+     "Francica, Trinidad",
      2,
      0
     ],
     [
-     "González Couyet, Victoria",
+     "Morales, Francesca",
      2,
      0
     ],
     [
-     "Cugliari, Federica",
+     "Paludi, Alma",
+     2,
+     0
+    ],
+    [
+     "Rodríguez, Eva",
+     2,
+     0
+    ],
+    [
+     "Rodríguez, Julieta",
+     2,
+     0
+    ],
+    [
+     "Caballero, Lucía",
      1,
      0
     ],
     [
-     "González, Ludmila",
+     "Carreras, Sofía",
      1,
      0
     ],
     [
-     "Guerra, Valentina",
+     "Caruso, Catalina",
      1,
      0
     ],
     [
-     "Lorena",
+     "Lo Tartaro, Belén",
      1,
      0
     ],
     [
-     "Melisa Arrostito",
+     "Neira, Pilar",
+     1,
+     0
+    ],
+    [
+     "Sacchinelli, Belén",
+     1,
+     0
+    ],
+    [
+     "Tula, Solange",
+     1,
+     0
+    ],
+    [
+     "ambar soutric",
      1,
      0
     ]
@@ -9011,6 +9041,103 @@
      0
     ]
    ],
+   "FF 2010/2011": [
+    [
+     "Ricciardini, Jazmín",
+     15,
+     14
+    ],
+    [
+     "Sotelo, Valentina",
+     19,
+     10
+    ],
+    [
+     "Piacentini Nuñez, Yoko",
+     11,
+     8
+    ],
+    [
+     "García Orozco, Belén",
+     14,
+     5
+    ],
+    [
+     "Medina, Pía",
+     3,
+     3
+    ],
+    [
+     "Santillán, Melani",
+     11,
+     2
+    ],
+    [
+     "Cugliari, Francesca",
+     6,
+     2
+    ],
+    [
+     "Battaglini, Catalina",
+     2,
+     2
+    ],
+    [
+     "Zoe",
+     2,
+     1
+    ],
+    [
+     "Sotelo, Mía",
+     1,
+     1
+    ],
+    [
+     "Martínez, Delfina",
+     11,
+     0
+    ],
+    [
+     "Miranda, Milena",
+     4,
+     0
+    ],
+    [
+     "Godoy, Diana",
+     2,
+     0
+    ],
+    [
+     "González Couyet, Victoria",
+     2,
+     0
+    ],
+    [
+     "Cugliari, Federica",
+     1,
+     0
+    ],
+    [
+     "González, Ludmila",
+     1,
+     0
+    ],
+    [
+     "Guerra, Valentina",
+     1,
+     0
+    ],
+    [
+     "Lorena",
+     1,
+     0
+    ],
+    [
+     "Melisa Arrostito",
+     1,
+     0
+    ]
+   ],
    "FF 2014/2015": [
     [
      "Caruso, Catalina",
@@ -9070,133 +9197,6 @@
     [
      "Casazza, Victoria",
      7,
-     0
-    ]
-   ],
-   "FF 2016/2017": [
-    [
-     "Grillo, Clementina",
-     23,
-     31
-    ],
-    [
-     "Nuñez, Pilar",
-     17,
-     6
-    ],
-    [
-     "Ducasse, Amalia",
-     11,
-     6
-    ],
-    [
-     "Forcinito, Francesca",
-     19,
-     2
-    ],
-    [
-     "Zapata, Camila",
-     9,
-     1
-    ],
-    [
-     "Parodi, Matilda",
-     4,
-     1
-    ],
-    [
-     "Rodrigues Correia, Estefanía",
-     4,
-     1
-    ],
-    [
-     "Parola, Olivia",
-     16,
-     0
-    ],
-    [
-     "Giménez, Isabella",
-     15,
-     0
-    ],
-    [
-     "D'Adamo, Victoria",
-     12,
-     0
-    ],
-    [
-     "Feijó, Jazmín",
-     7,
-     0
-    ],
-    [
-     "Mealla, María Agustina",
-     6,
-     0
-    ],
-    [
-     "Francica, Trinidad",
-     2,
-     0
-    ],
-    [
-     "Morales, Francesca",
-     2,
-     0
-    ],
-    [
-     "Paludi, Alma",
-     2,
-     0
-    ],
-    [
-     "Rodríguez, Eva",
-     2,
-     0
-    ],
-    [
-     "Rodríguez, Julieta",
-     2,
-     0
-    ],
-    [
-     "Carreras, Sofía",
-     1,
-     0
-    ],
-    [
-     "Caruso, Catalina",
-     1,
-     0
-    ],
-    [
-     "Lo Tartaro, Belén",
-     1,
-     0
-    ],
-    [
-     "Lucia Caballero",
-     1,
-     0
-    ],
-    [
-     "Neira, Pilar",
-     1,
-     0
-    ],
-    [
-     "Sacchinelli, Belén",
-     1,
-     0
-    ],
-    [
-     "Tula, Solange",
-     1,
-     0
-    ],
-    [
-     "ambar soutric",
-     1,
      0
     ]
    ],
@@ -9266,7 +9266,7 @@
      29
     ],
     [
-     "De Seta, Laureano",
+     "De Seta Pereira, Laureano",
      15,
      13
     ],
@@ -9281,13 +9281,13 @@
      11
     ],
     [
-     "Nazzaro, Vito",
-     22,
-     10
+     "Deabreu, Aléxis",
+     13,
+     11
     ],
     [
-     "Deabreu, Aléxis",
-     12,
+     "Nazzaro, Vito",
+     22,
      10
     ],
     [
@@ -9351,12 +9351,7 @@
      1
     ],
     [
-     "Alexis",
-     1,
-     1
-    ],
-    [
-     "De Seta Ramiro",
+     "De Seta Pereira, Ramiro",
      1,
      1
     ],
@@ -9544,133 +9539,6 @@
    ]
   },
   "infantiles": {
-   "2019": [
-    [
-     "Girardi, Bruno",
-     11,
-     6
-    ],
-    [
-     "Castiñera, Nicolás",
-     5,
-     4
-    ],
-    [
-     "Formoso, Lautaro",
-     4,
-     2
-    ],
-    [
-     "Ricciardi, Valentino",
-     1,
-     2
-    ],
-    [
-     "Medina, Mateo",
-     9,
-     1
-    ],
-    [
-     "Candiotto, Tiziano",
-     6,
-     1
-    ],
-    [
-     "Trinks, Dante",
-     2,
-     1
-    ],
-    [
-     "Mascolo, Mateo",
-     9,
-     0
-    ],
-    [
-     "Podesley, Lautaro",
-     6,
-     0
-    ],
-    [
-     "Ramírez, Lorenzo",
-     5,
-     0
-    ],
-    [
-     "Bautista, Valentino",
-     4,
-     0
-    ],
-    [
-     "Carulias, Lautaro",
-     3,
-     0
-    ],
-    [
-     "Fotorello, Francisco",
-     3,
-     0
-    ],
-    [
-     "Allegretti, Giovanni",
-     2,
-     0
-    ],
-    [
-     "Cardozo, Luciano",
-     2,
-     0
-    ],
-    [
-     "Herrera Cáceres, Milo",
-     2,
-     0
-    ],
-    [
-     "Salerno, Bautista",
-     2,
-     0
-    ],
-    [
-     "Apollonio, Joaquín",
-     1,
-     0
-    ],
-    [
-     "Chung, Lucas",
-     1,
-     0
-    ],
-    [
-     "García Márquez, Emma",
-     1,
-     0
-    ],
-    [
-     "Garro, Marcos",
-     1,
-     0
-    ],
-    [
-     "Matozza Bordón, Leonardo",
-     1,
-     0
-    ],
-    [
-     "Nicolaevsky, Ramiro",
-     1,
-     0
-    ],
-    [
-     "Palacios, Luciano",
-     1,
-     0
-    ],
-    [
-     "Ríos , Tiziano",
-     1,
-     0
-    ]
-   ],
    "2020": [
     [
      "Girardi, Bruno",
@@ -9862,8 +9730,135 @@
      1,
      0
     ]
+   ],
+   "2019": [
+    [
+     "Girardi, Bruno",
+     11,
+     6
+    ],
+    [
+     "Castiñera, Nicolás",
+     5,
+     4
+    ],
+    [
+     "Formoso, Lautaro",
+     4,
+     2
+    ],
+    [
+     "Ricciardi, Valentino",
+     1,
+     2
+    ],
+    [
+     "Medina, Mateo",
+     9,
+     1
+    ],
+    [
+     "Candiotto, Tiziano",
+     6,
+     1
+    ],
+    [
+     "Trinks, Dante",
+     2,
+     1
+    ],
+    [
+     "Mascolo, Mateo",
+     9,
+     0
+    ],
+    [
+     "Podesley, Lautaro",
+     6,
+     0
+    ],
+    [
+     "Ramírez, Lorenzo",
+     5,
+     0
+    ],
+    [
+     "Bautista, Valentino",
+     4,
+     0
+    ],
+    [
+     "Carulias, Lautaro",
+     3,
+     0
+    ],
+    [
+     "Fotorello, Francisco",
+     3,
+     0
+    ],
+    [
+     "Allegretti, Giovanni",
+     2,
+     0
+    ],
+    [
+     "Cardozo, Luciano",
+     2,
+     0
+    ],
+    [
+     "Herrera Cáceres, Milo",
+     2,
+     0
+    ],
+    [
+     "Salerno, Bautista",
+     2,
+     0
+    ],
+    [
+     "Apollonio, Joaquín",
+     1,
+     0
+    ],
+    [
+     "Chung, Lucas",
+     1,
+     0
+    ],
+    [
+     "García Márquez, Emma",
+     1,
+     0
+    ],
+    [
+     "Garro, Marcos",
+     1,
+     0
+    ],
+    [
+     "Matozza Bordón, Leonardo",
+     1,
+     0
+    ],
+    [
+     "Nicolaevsky, Ramiro",
+     1,
+     0
+    ],
+    [
+     "Palacios, Luciano",
+     1,
+     0
+    ],
+    [
+     "Ríos , Tiziano",
+     1,
+     0
+    ]
    ]
   }
  },
- "actualizado_en": "2026-12-23T08:43:35+00:00"
+ "actualizado_en": "2026-12-23T15:46:46+00:00"
 }
