@@ -1,0 +1,28 @@
+name: Actualizar temporada 2019
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '27 10 * * *'
+permissions:
+  contents: write
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Leer y actualizar 2019
+        run: python actualizar_2019.py
+      - name: Guardar cambios solo de 2019
+        run: |
+          if ! git diff --quiet -- datos_2019.json; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add datos_2019.json
+            git commit -m 'Actualizar datos 2019 desde Google Sheets'
+            git push
+          else
+            echo 'Sin cambios para publicar'
+          fi
