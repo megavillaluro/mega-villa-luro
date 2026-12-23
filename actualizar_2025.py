@@ -1,41 +1,71 @@
 #!/usr/bin/env python3
-"""Sincroniza solo datos_2025.json. Falla cerrado ante cambios estadisticos."""
+"""Sincroniza 2025. Autoriza solo cambios de partidos confirmados por Gregorio."""
 import collections
 import json
 import os
 from pathlib import Path
 import probar_2025
 
-ROOT=Path(__file__).resolve().parent
-BASE=ROOT/'datos_2025.json'
+ROOT = Path(__file__).resolve().parent
+BASE = ROOT / 'datos_2025.json'
 if not BASE.is_file():
-    raise SystemExit('ERROR: falta datos_2025.json; no se publica nada')
-old=json.loads(BASE.read_text(encoding='utf-8'))
-if old.get('temporada') not in (None,2025):
-    raise SystemExit('ERROR: temporada incorrecta en datos_2025.json')
-# El lector probado lee Sheets y genera un JSON aislado.
-os.environ['BASELINE']=str(BASE)
-os.environ['OUTPUT_DIR']=str(ROOT/'salida_prueba_2025')
+    raise SystemExit('ERROR: falta datos_2025.json')
+old = json.loads(BASE.read_text(encoding='utf-8'))
+if old.get('temporada') not in (None, 2025):
+    raise SystemExit('ERROR: temporada incorrecta')
+os.environ['BASELINE'] = str(BASE)
+os.environ['OUTPUT_DIR'] = str(ROOT / 'salida_prueba_2025')
 probar_2025.run()
-new=json.loads((ROOT/'salida_prueba_2025'/'datos_2025_prueba.json').read_text(encoding='utf-8'))
+new = json.loads((ROOT / 'salida_prueba_2025' / 'datos_2025_prueba.json').read_text(encoding='utf-8'))
+TEAMS = probar_2025.TEAMS
 
 def match_set(data):
-    return {t:collections.Counter(tuple(m) for m in data['matches'].get(t,[])) for t in probar_2025.TEAMS}
+    return {t: collections.Counter(tuple(m) for m in data['matches'].get(t, [])) for t in TEAMS}
 
 def totals(data):
-    return {t:(sum(int(p[1]) for rs in data['roster'].get(t,{}).values() for p in rs),
-               sum(int(p[2]) for rs in data['roster'].get(t,{}).values() for p in rs))
-            for t in probar_2025.TEAMS}
+    return {t: (sum(int(p[1]) for rs in data['roster'].get(t, {}).values() for p in rs),
+                sum(int(p[2]) for rs in data['roster'].get(t, {}).values() for p in rs)) for t in TEAMS}
 
-if match_set(old)!=match_set(new):
-    raise SystemExit('BLOQUEADO: cambiaron partidos, resultados o categorias. Revisar antes de publicar.')
-if totals(old)!=totals(new):
-    raise SystemExit('BLOQUEADO: cambiaron participaciones o goles por tira. Revisar antes de publicar.')
-# Conserva exactamente la configuracion visual y los metadatos originales.
-new={**old,'roster':new['roster']}
-# Evita commits sin cambios; JSON legible para auditoria.
-if old['roster']==new['roster']:
-    print('Sin cambios en nombres ni estadisticas de 2025.')
+# La lista exacta de cambios aprobados. No autoriza cambios adicionales.
+def m(date, comp, rival, cat, gf, gc):
+    result = 'G' if gf > gc else ('P' if gf < gc else 'E')
+    return (date, comp, rival, cat, gf, gc, result)
+
+approved_removed = {
+    'rojo': [m('2025-10-04','Amistoso','Alvear Club','2018',3,0)],
+    'blanco': [m('2025-11-29','EFA','Club Leones','2016',2,4),
+               m('2025-12-06','EFA','Club Leones','2016',1,5)],
+    'violeta': [m('2025-03-15','Amistoso','CA Huracán','FF 2014/2015',3,1),
+                m('2025-06-14','Amistoso','El Semillero','FF 2016/2017',2,0)],
+}
+approved_added = {
+    'infantiles': [m('2025-10-04','Amistoso','Alvear Club','2018',3,0)],
+    'blanco': [m('2025-11-29','EFA','Club Leones','2017',2,4)],
+    'violeta': [m('2025-03-15','Amistoso','CA Huracán','FF 2015/2016',3,1),
+                m('2025-06-14','Amistoso','El Semillero','FF 2015/2016',2,0)],
+}
+old_matches, new_matches = match_set(old), match_set(new)
+removed = {t: old_matches[t] - new_matches[t] for t in TEAMS}
+added = {t: new_matches[t] - old_matches[t] for t in TEAMS}
+expected_removed = {t: collections.Counter(approved_removed.get(t, [])) for t in TEAMS}
+expected_added = {t: collections.Counter(approved_added.get(t, [])) for t in TEAMS}
+if any(removed[t] != expected_removed[t] or added[t] != expected_added[t] for t in TEAMS):
+    if any(removed[t] or added[t] for t in TEAMS):
+        raise SystemExit('BLOQUEADO: cambios de partidos distintos de los cinco casos aprobados. Revisar antes de publicar.')
+    print('Los cambios de partidos aprobados ya estan incorporados.')
 else:
-    BASE.write_text(json.dumps(new,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-    print('Actualizado datos_2025.json: solo registros de jugadores; resultados intactos.')
+    print('Cambios de partidos confirmados: coincidencia exacta.')
+
+before, after = totals(old), totals(new)
+# Permite correcciones de nombres sin variar totales; la discrepancia de 1 PJ
+# detectada en el diagnostico se revisa por separado y no se publica a ciegas.
+if before != after:
+    print('Totales anteriores:', before)
+    print('Totales propuestos:', after)
+    raise SystemExit('BLOQUEADO: cambiaron PJ o goles. Revisar la diferencia antes de publicar.')
+updated = {**old, 'matches': new['matches'], 'roster': new['roster']}
+if updated['matches'] == old['matches'] and updated['roster'] == old['roster']:
+    print('Sin cambios para publicar en 2025.')
+else:
+    BASE.write_text(json.dumps(updated, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    print('Actualizado datos_2025.json: partidos aprobados y nombres; protecciones activas.')
