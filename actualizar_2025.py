@@ -59,10 +59,20 @@ else:
 before, after = totals(old), totals(new)
 # Permite correcciones de nombres sin variar totales; la discrepancia de 1 PJ
 # detectada en el diagnostico se revisa por separado y no se publica a ciegas.
-if before != after:
+# Excepcion confirmada: se elimino el registro incompleto ", Samantha"
+# (1 PJ, 0 goles) de Mega Violeta, categoria FF 2011/2012.
+expected_after = dict(before)
+expected_after['violeta'] = (before['violeta'][0] - 1, before['violeta'][1])
+if before != after and after != expected_after:
     print('Totales anteriores:', before)
     print('Totales propuestos:', after)
-    raise SystemExit('BLOQUEADO: cambiaron PJ o goles. Revisar la diferencia antes de publicar.')
+    raise SystemExit('BLOQUEADO: variaciones de PJ o goles distintas de la baja confirmada de Samantha.')
+if after == expected_after and before != after:
+    old_entry = [p for p in old['roster'].get('violeta', {}).get('FF 2011/2012', []) if str(p[0]).strip() == ', Samantha']
+    new_entry = [p for p in new['roster'].get('violeta', {}).get('FF 2011/2012', []) if str(p[0]).strip() == ', Samantha']
+    if len(old_entry) != 1 or int(old_entry[0][1]) != 1 or int(old_entry[0][2]) != 0 or new_entry:
+        raise SystemExit('BLOQUEADO: no se pudo comprobar la baja exacta de Samantha.')
+    print('Baja confirmada: registro incompleto de Samantha, 1 PJ y 0 goles.')
 updated = {**old, 'matches': new['matches'], 'roster': new['roster']}
 if updated['matches'] == old['matches'] and updated['roster'] == old['roster']:
     print('Sin cambios para publicar en 2025.')
