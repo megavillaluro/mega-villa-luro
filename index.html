@@ -254,6 +254,8 @@ tbody tr:hover td{background:var(--bg3)}
 .season-note{background:var(--bg2);border:1px solid var(--brd);border-left:5px solid var(--acc2);border-radius:12px;padding:17px 20px;margin:0 0 22px;color:var(--tx)}
 .season-note strong{display:block;font-size:17px;margin-bottom:6px}
 .season-note p{line-height:1.6;color:var(--mu)}
+
+  .hist-controls{display:flex;gap:12px;flex-wrap:wrap;align-items:end;margin:18px 0}.hist-controls label{display:flex;flex-direction:column;gap:5px;font-weight:650}.hist-controls select,.hist-controls input{border:1px solid var(--brd);border-radius:9px;padding:10px;background:var(--bg2);color:var(--tx);font-size:14px}.hist-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.hist-grid .tw{max-height:650px}.hist-note{color:var(--mu);font-size:13px;margin:12px 0 20px}@media(max-width:850px){.hist-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -267,7 +269,7 @@ tbody tr:hover td{background:var(--bg3)}
     </div>
   </div>
   <button class="nav-search" id="tab-buscar" onclick="showPg('buscar')" aria-label="Buscar jugadores de todas las temporadas">🔎 Jugadores</button>
-  <label class="season-picker" for="season-select">Temporada <select id="season-select" aria-label="Seleccionar temporada" onchange="changeSeason(this.value)"><option>2026</option><option>2025</option><option>2024</option><option>2023</option><option>2022</option><option>2021</option><option>2020</option><option>2019</option></select></label>
+  <label class="season-picker" for="season-select">Temporada <select id="season-select" aria-label="Seleccionar temporada" onchange="changeSeason(this.value)"><option value="historico">HISTÓRICO</option><option>2026</option><option>2025</option><option>2024</option><option>2023</option><option>2022</option><option>2021</option><option>2020</option><option>2019</option></select></label>
   <div class="theme-toggle" id="theme-toggle" onclick="toggleTheme()" title="Cambiar tema" role="button" aria-label="Cambiar tema claro u oscuro">
     <span class="toggle-icon" id="toggle-icon">🌙</span>
   </div>
@@ -326,7 +328,8 @@ tbody tr:hover td{background:var(--bg3)}
 <script>
 let BASE=null;
   const ORDER=['infantiles','blanco','negro','rojo','violeta','verde','adultas'];
-const YEAR=(()=>{const n=Number(new URLSearchParams(location.search).get('temporada'));return n>=2019&&n<=2026?n:2026})();
+const IS_HISTORICO=new URLSearchParams(location.search).get('temporada')==='historico';
+  const YEAR=(()=>{const n=Number(new URLSearchParams(location.search).get('temporada'));return n>=2019&&n<=2026?n:2026})();
 const KEY='mvl-manual-v1-'+YEAR;
 function changeSeason(y){const u=new URL(location.href);u.searchParams.set('temporada',y);location.href=u.href;}
 const DIAS=['lunes','martes','miércoles','jueves','viernes','sábado','domingo'];
@@ -753,7 +756,7 @@ window.addEventListener('DOMContentLoaded',async()=>{
 
   let saved='light'; try{saved=localStorage.getItem('mvl-theme')||'light';}catch(e){}
   if(saved==='dark'){document.documentElement.setAttribute('data-theme','dark');$('toggle-icon').textContent='☀️';}
-  document.getElementById('season-select').value=String(YEAR);document.getElementById('nav-season').textContent='Temporada '+YEAR;
+  document.getElementById('season-select').value=IS_HISTORICO?'historico':String(YEAR);document.getElementById('nav-season').textContent=IS_HISTORICO?'HISTÓRICO':'Temporada '+YEAR;
   if(YEAR!==2026) BASE.actualizado_en=null;
   renderAll();
   loadHistoricalPlayers().catch(console.error);
