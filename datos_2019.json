@@ -2186,7 +2186,7 @@
           3
         ],
         [
-          "De Seta, Laureano",
+          "De Seta Pereira, Laureano",
           7,
           4
         ],
@@ -2270,6 +2270,143 @@
     "blanco": {},
     "negro": {},
     "rojo": {
+      "2011": [
+        [
+          "Aguirre, Máximo",
+          13,
+          9
+        ],
+        [
+          "Artacho, Benjamín",
+          17,
+          1
+        ],
+        [
+          "Biragnet, Gonzalo",
+          14,
+          10
+        ],
+        [
+          "Cerqueira, Valentino",
+          7,
+          2
+        ],
+        [
+          "Colaianni, Antonella",
+          14,
+          9
+        ],
+        [
+          "Cuneo, Mateo",
+          17,
+          41
+        ],
+        [
+          "De Seta Pereira, Laureano",
+          11,
+          5
+        ],
+        [
+          "Di Bella, Santiago",
+          31,
+          31
+        ],
+        [
+          "Dunn, Lucas",
+          1,
+          0
+        ],
+        [
+          "Espinillo, Uriel",
+          1,
+          0
+        ],
+        [
+          "Fernández, Juan Martín",
+          26,
+          12
+        ],
+        [
+          "Fica Millán, Thiago",
+          1,
+          1
+        ],
+        [
+          "Fionda, Thiago",
+          1,
+          0
+        ],
+        [
+          "Gaglio, Joaquín",
+          2,
+          0
+        ],
+        [
+          "Iturrioz, Imanol",
+          7,
+          0
+        ],
+        [
+          "Lediuk, Thomas",
+          8,
+          2
+        ],
+        [
+          "Lening, Máximo",
+          30,
+          9
+        ],
+        [
+          "Liporace, Valentino",
+          8,
+          3
+        ],
+        [
+          "Nudi, Nahuel",
+          24,
+          15
+        ],
+        [
+          "Reyes, Jazmín",
+          10,
+          2
+        ],
+        [
+          "Risso, Benjamín",
+          8,
+          2
+        ],
+        [
+          "Rondinelli, Gianfranco",
+          18,
+          28
+        ],
+        [
+          "Sordó, Benjamín",
+          6,
+          4
+        ],
+        [
+          "Soto, Federico",
+          17,
+          3
+        ],
+        [
+          "Sposito, Benjamín",
+          1,
+          0
+        ],
+        [
+          "Vertíz, Bautista",
+          1,
+          0
+        ],
+        [
+          "Videla, Juan Cruz",
+          2,
+          0
+        ]
+      ],
       "2006": [
         [
           "Armoa, Tobías",
@@ -2367,111 +2504,121 @@
           0
         ]
       ],
-      "2007": [
+      "2010": [
         [
-          "Auge, Ezequiel",
-          2,
-          0
-        ],
-        [
-          "Barilaro, Thiago",
-          4,
-          0
-        ],
-        [
-          "Binaghi, Ezequiel",
-          32,
-          4
-        ],
-        [
-          "Cafferata, Matías",
-          2,
-          0
-        ],
-        [
-          "Cano, Dylan",
-          30,
-          27
-        ],
-        [
-          "Carrizo, Tiago",
-          18,
-          5
-        ],
-        [
-          "Cuello, Juan Francisco",
-          8,
-          5
-        ],
-        [
-          "Domínguez, Lola",
-          4,
-          0
-        ],
-        [
-          "Fernández, Leandro",
-          27,
-          30
-        ],
-        [
-          "Hansen, Aaron",
-          2,
-          0
-        ],
-        [
-          "Lopizzo, Lautaro",
-          29,
-          5
-        ],
-        [
-          "Mazzini, Valentín",
-          24,
-          65
-        ],
-        [
-          "Morano, Nicolás",
-          3,
-          3
-        ],
-        [
-          "Pérez Ferrer, Santiago",
-          25,
-          16
-        ],
-        [
-          "Raimondi, Juan",
-          2,
-          1
-        ],
-        [
-          "Roperto, Donatella",
-          3,
-          0
-        ],
-        [
-          "Salinas, Felipe",
+          "Artacho, Benjamín",
           1,
-          1
-        ],
-        [
-          "Torres, Iván",
-          2,
           0
         ],
         [
-          "Ugarte, Juan Manuel",
-          7,
+          "Caneda, Santiago",
+          19,
+          1
+        ],
+        [
+          "Cerqueira, Gianni",
+          20,
+          25
+        ],
+        [
+          "Chiodi, Santiago",
+          4,
           2
         ],
         [
-          "Verlini, Tomás",
-          17,
+          "Crisci, Patricio",
+          23,
+          2
+        ],
+        [
+          "Cuneo, Mateo",
+          6,
           6
         ],
         [
-          "Villamanga, Pedro",
-          26,
-          30
+          "De Seta Pereira, Ramiro",
+          27,
+          12
+        ],
+        [
+          "Di Bella, Bautista",
+          32,
+          45
+        ],
+        [
+          "Di Bella, Santiago",
+          11,
+          4
+        ],
+        [
+          "Espinillo, Uriel",
+          27,
+          17
+        ],
+        [
+          "García Lemos, Rodrigo",
+          14,
+          1
+        ],
+        [
+          "García Vallejo, Santiago",
+          22,
+          4
+        ],
+        [
+          "González Poggio, Felipe",
+          16,
+          5
+        ],
+        [
+          "Gorrini, Camila",
+          1,
+          0
+        ],
+        [
+          "Jiménez, Juan Martín",
+          17,
+          5
+        ],
+        [
+          "Lediuk, Thomas",
+          2,
+          0
+        ],
+        [
+          "Lening, Máximo",
+          2,
+          0
+        ],
+        [
+          "Lorenzo, Marcos",
+          1,
+          0
+        ],
+        [
+          "Mediavilla, Lautaro",
+          13,
+          11
+        ],
+        [
+          "Nudi, Nahuel",
+          1,
+          0
+        ],
+        [
+          "Pérez, Francisco",
+          12,
+          4
+        ],
+        [
+          "Reyes, Jazmín",
+          4,
+          0
+        ],
+        [
+          "Rossi, Bautista",
+          27,
+          0
         ]
       ],
       "2008": [
@@ -2656,6 +2803,113 @@
           0
         ]
       ],
+      "2007": [
+        [
+          "Auge, Ezequiel",
+          2,
+          0
+        ],
+        [
+          "Barilaro, Thiago",
+          4,
+          0
+        ],
+        [
+          "Binaghi, Ezequiel",
+          32,
+          4
+        ],
+        [
+          "Cafferata, Matías",
+          2,
+          0
+        ],
+        [
+          "Cano, Dylan",
+          30,
+          27
+        ],
+        [
+          "Carrizo, Tiago",
+          18,
+          5
+        ],
+        [
+          "Cuello, Juan Francisco",
+          8,
+          5
+        ],
+        [
+          "Domínguez, Lola",
+          4,
+          0
+        ],
+        [
+          "Fernández, Leandro",
+          27,
+          30
+        ],
+        [
+          "Hansen, Aaron",
+          2,
+          0
+        ],
+        [
+          "Lopizzo, Lautaro",
+          29,
+          5
+        ],
+        [
+          "Mazzini, Valentín",
+          24,
+          65
+        ],
+        [
+          "Morano, Nicolás",
+          3,
+          3
+        ],
+        [
+          "Pérez Ferrer, Santiago",
+          25,
+          16
+        ],
+        [
+          "Raimondi, Juan",
+          2,
+          1
+        ],
+        [
+          "Roperto, Donatella",
+          3,
+          0
+        ],
+        [
+          "Salinas, Felipe",
+          1,
+          1
+        ],
+        [
+          "Torres, Iván",
+          2,
+          0
+        ],
+        [
+          "Ugarte, Juan Manuel",
+          7,
+          2
+        ],
+        [
+          "Verlini, Tomás",
+          17,
+          6
+        ],
+        [
+          "Villamanga, Pedro",
+          26,
+          30
+        ]
+      ],
       "2009": [
         [
           "Auge, Ezequiel",
@@ -2698,7 +2952,7 @@
           0
         ],
         [
-          "De Seta, Ramiro",
+          "De Seta Pereira, Ramiro",
           2,
           0
         ],
@@ -2841,260 +3095,6 @@
           "Yagodnik, Santiago",
           23,
           2
-        ]
-      ],
-      "2010": [
-        [
-          "Artacho, Benjamín",
-          1,
-          0
-        ],
-        [
-          "Caneda, Santiago",
-          19,
-          1
-        ],
-        [
-          "Cerqueira, Gianni",
-          20,
-          25
-        ],
-        [
-          "Chiodi, Santiago",
-          4,
-          2
-        ],
-        [
-          "Crisci, Patricio",
-          23,
-          2
-        ],
-        [
-          "Cuneo, Mateo",
-          6,
-          6
-        ],
-        [
-          "De Seta, Ramiro",
-          27,
-          12
-        ],
-        [
-          "Di Bella, Bautista",
-          32,
-          45
-        ],
-        [
-          "Di Bella, Santiago",
-          11,
-          4
-        ],
-        [
-          "Espinillo, Uriel",
-          27,
-          17
-        ],
-        [
-          "García Lemos, Rodrigo",
-          14,
-          1
-        ],
-        [
-          "García Vallejo, Santiago",
-          22,
-          4
-        ],
-        [
-          "González Poggio, Felipe",
-          16,
-          5
-        ],
-        [
-          "Gorrini, Camila",
-          1,
-          0
-        ],
-        [
-          "Jiménez, Juan Martín",
-          17,
-          5
-        ],
-        [
-          "Lediuk, Thomas",
-          2,
-          0
-        ],
-        [
-          "Lening, Máximo",
-          2,
-          0
-        ],
-        [
-          "Lorenzo, Marcos",
-          1,
-          0
-        ],
-        [
-          "Mediavilla, Lautaro",
-          13,
-          11
-        ],
-        [
-          "Nudi, Nahuel",
-          1,
-          0
-        ],
-        [
-          "Pérez, Francisco",
-          12,
-          4
-        ],
-        [
-          "Reyes, Jazmín",
-          4,
-          0
-        ],
-        [
-          "Rossi, Bautista",
-          27,
-          0
-        ]
-      ],
-      "2011": [
-        [
-          "Aguirre, Máximo",
-          13,
-          9
-        ],
-        [
-          "Artacho, Benjamín",
-          17,
-          1
-        ],
-        [
-          "Biragnet, Gonzalo",
-          14,
-          10
-        ],
-        [
-          "Cerqueira, Valentino",
-          7,
-          2
-        ],
-        [
-          "Colaianni, Antonella",
-          14,
-          9
-        ],
-        [
-          "Cuneo, Mateo",
-          17,
-          41
-        ],
-        [
-          "De Seta, Laureano",
-          11,
-          5
-        ],
-        [
-          "Di Bella, Santiago",
-          31,
-          31
-        ],
-        [
-          "Dunn, Lucas",
-          1,
-          0
-        ],
-        [
-          "Espinillo, Uriel",
-          1,
-          0
-        ],
-        [
-          "Fernández, Juan Martín",
-          26,
-          12
-        ],
-        [
-          "Fica Millán, Thiago",
-          1,
-          1
-        ],
-        [
-          "Fionda, Thiago",
-          1,
-          0
-        ],
-        [
-          "Gaglio, Joaquín",
-          2,
-          0
-        ],
-        [
-          "Iturrioz, Imanol",
-          7,
-          0
-        ],
-        [
-          "Lediuk, Thomas",
-          8,
-          2
-        ],
-        [
-          "Lening, Máximo",
-          30,
-          9
-        ],
-        [
-          "Liporace, Valentino",
-          8,
-          3
-        ],
-        [
-          "Nudi, Nahuel",
-          24,
-          15
-        ],
-        [
-          "Reyes, Jazmín",
-          10,
-          2
-        ],
-        [
-          "Risso, Benjamín",
-          8,
-          2
-        ],
-        [
-          "Rondinelli, Gianfranco",
-          18,
-          28
-        ],
-        [
-          "Sordó, Benjamín",
-          6,
-          4
-        ],
-        [
-          "Soto, Federico",
-          17,
-          3
-        ],
-        [
-          "Sposito, Benjamín",
-          1,
-          0
-        ],
-        [
-          "Vertíz, Bautista",
-          1,
-          0
-        ],
-        [
-          "Videla, Juan Cruz",
-          2,
-          0
         ]
       ]
     },
