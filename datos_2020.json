@@ -77,41 +77,46 @@
     "blanco": {},
     "negro": {},
     "rojo": {
-      "2007": [
+      "2011": [
         [
-          "Binaghi, Ezequiel",
+          "Artacho, Benjamín",
           1,
           0
         ],
         [
-          "Cano, Dylan",
+          "Carrizo, Tadeo",
           1,
-          2
+          0
         ],
         [
-          "Fernández, Leandro",
+          "Cuneo, Mateo",
           1,
-          2
+          0
         ],
         [
-          "Hansen, Thiago",
+          "Di Bella, Santiago",
+          1,
+          0
+        ],
+        [
+          "Fernández, Juan Martín",
           1,
           1
         ],
         [
-          "Mazzini, Valentín",
-          1,
-          2
-        ],
-        [
-          "Pérez Ferrer, Santiago",
+          "Lening, Máximo",
           1,
           0
         ],
         [
-          "Villamanga, Pedro",
+          "Reyes, Jazmín",
           1,
           0
+        ],
+        [
+          "Sordó, Benjamín",
+          1,
+          1
         ]
       ],
       "2008": [
@@ -164,6 +169,90 @@
           "Torres, Theo",
           1,
           0
+        ]
+      ],
+      "2007": [
+        [
+          "Binaghi, Ezequiel",
+          1,
+          0
+        ],
+        [
+          "Cano, Dylan",
+          1,
+          2
+        ],
+        [
+          "Fernández, Leandro",
+          1,
+          2
+        ],
+        [
+          "Hansen, Thiago",
+          1,
+          1
+        ],
+        [
+          "Mazzini, Valentín",
+          1,
+          2
+        ],
+        [
+          "Pérez Ferrer, Santiago",
+          1,
+          0
+        ],
+        [
+          "Villamanga, Pedro",
+          1,
+          0
+        ]
+      ],
+      "2012": [
+        [
+          "Biragnet, Gonzalo",
+          1,
+          0
+        ],
+        [
+          "Chiodi, Benjamín",
+          1,
+          0
+        ],
+        [
+          "Cruz Videla, Juan",
+          1,
+          0
+        ],
+        [
+          "De Seta Pereira, Laureano",
+          1,
+          0
+        ],
+        [
+          "Dunn, Lucas",
+          1,
+          0
+        ],
+        [
+          "Pané Tajan, Pedro",
+          1,
+          0
+        ],
+        [
+          "Quiroga, Santino",
+          1,
+          0
+        ],
+        [
+          "Risso, Benjamín",
+          1,
+          0
+        ],
+        [
+          "Rondinelli, Gianfranco",
+          1,
+          2
         ]
       ],
       "2009": [
@@ -225,7 +314,7 @@
           0
         ],
         [
-          "De Seta, Ramiro",
+          "De Seta Pereira, Ramiro",
           1,
           0
         ],
@@ -253,95 +342,6 @@
           "Rossi, Bautista",
           1,
           0
-        ]
-      ],
-      "2011": [
-        [
-          "Artacho, Benjamín",
-          1,
-          0
-        ],
-        [
-          "Carrizo, Tadeo",
-          1,
-          0
-        ],
-        [
-          "Cuneo, Mateo",
-          1,
-          0
-        ],
-        [
-          "Di Bella, Santiago",
-          1,
-          0
-        ],
-        [
-          "Fernández, Juan Martín",
-          1,
-          1
-        ],
-        [
-          "Lening, Máximo",
-          1,
-          0
-        ],
-        [
-          "Reyes, Jazmín",
-          1,
-          0
-        ],
-        [
-          "Sordó, Benjamín",
-          1,
-          1
-        ]
-      ],
-      "2012": [
-        [
-          "Biragnet, Gonzalo",
-          1,
-          0
-        ],
-        [
-          "Chiodi, Benjamín",
-          1,
-          0
-        ],
-        [
-          "Cruz Videla, Juan",
-          1,
-          0
-        ],
-        [
-          "De Seta, Laureano",
-          1,
-          0
-        ],
-        [
-          "Dunn, Lucas",
-          1,
-          0
-        ],
-        [
-          "Pané Tajan, Pedro",
-          1,
-          0
-        ],
-        [
-          "Quiroga, Santino",
-          1,
-          0
-        ],
-        [
-          "Risso, Benjamín",
-          1,
-          0
-        ],
-        [
-          "Rondinelli, Gianfranco",
-          1,
-          2
         ]
       ],
       "2013": [
