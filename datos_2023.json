@@ -4128,7 +4128,7 @@
           0
         ],
         [
-          "Fernández, Thiago",
+          "Fernández Medeiros, Thiago",
           4,
           0
         ],
@@ -4143,7 +4143,7 @@
           0
         ],
         [
-          "Genassi, Tiziano",
+          "Gennasi, Tiziano",
           10,
           2
         ],
@@ -4168,7 +4168,7 @@
           0
         ],
         [
-          "López, Luis Angel",
+          "López, Luis Ángel",
           1,
           0
         ],
@@ -4240,7 +4240,7 @@
           0
         ],
         [
-          "López, Luis Angel",
+          "López, Luis Ángel",
           8,
           0
         ],
@@ -4269,7 +4269,7 @@
     "blanco": {
       "2015": [
         [
-          "Azzinaro, Dante",
+          "Azzinaro Superti, Dante",
           1,
           0
         ],
@@ -4289,19 +4289,19 @@
           0
         ],
         [
-          "De Lorenzo, Thiago",
-          3,
-          2
-        ],
-        [
-          "Deramo, Ramiro",
+          "D' Eramo, Ramiro",
           9,
           1
         ],
         [
-          "Deramo, Vicente",
+          "D' Eramo, Vicente",
           1,
           0
+        ],
+        [
+          "De Lorenzo, Thiago",
+          3,
+          2
         ],
         [
           "Di Meglio, Valentino",
@@ -4319,7 +4319,7 @@
           2
         ],
         [
-          "Genassi, Tiziano",
+          "Gennasi, Tiziano",
           1,
           0
         ],
@@ -4426,7 +4426,7 @@
           0
         ],
         [
-          "Guevara, Thiago",
+          "Guevara Lorenzo, Thiago",
           8,
           0
         ],
@@ -4488,11 +4488,6 @@
           1
         ],
         [
-          "Caramés, Isaias",
-          1,
-          1
-        ],
-        [
           "Fernández Rusailh, Martín",
           3,
           0
@@ -4543,7 +4538,7 @@
           0
         ],
         [
-          "Roldan, Joaquín",
+          "Roldán, Joaquín",
           1,
           0
         ],
@@ -4559,6 +4554,11 @@
         ],
         [
           "Torres Caramés, Isaias",
+          1,
+          1
+        ],
+        [
+          "Torres Caramés, Isaías",
           1,
           0
         ],
@@ -4672,7 +4672,7 @@
           0
         ],
         [
-          "Deramo, Vicente",
+          "D' Eramo, Vicente",
           6,
           0
         ],
@@ -4823,7 +4823,7 @@
           0
         ],
         [
-          "Azzinaro, Dante",
+          "Azzinaro Superti, Dante",
           6,
           2
         ],
@@ -4883,7 +4883,7 @@
           0
         ],
         [
-          "Fernández, Thiago",
+          "Fernández Medeiros, Thiago",
           5,
           0
         ],
@@ -5219,7 +5219,7 @@
           29
         ],
         [
-          "Guevara, Thiago",
+          "Guevara Lorenzo, Thiago",
           4,
           1
         ],
@@ -5398,7 +5398,7 @@
           0
         ],
         [
-          "Fernández, Gonzalo",
+          "Fernández Calçada, Gonzalo",
           1,
           0
         ],
@@ -5654,7 +5654,7 @@
           0
         ],
         [
-          "Fernández, Gonzalo",
+          "Fernández Calçada, Gonzalo",
           1,
           3
         ],
@@ -5674,7 +5674,7 @@
           6
         ],
         [
-          "Pane Tajan, Pedro",
+          "Pane Taján, Pedro",
           4,
           4
         ],
@@ -5699,7 +5699,7 @@
           0
         ],
         [
-          "Sordo, Benjamín",
+          "Sordó, Benjamín",
           25,
           27
         ],
@@ -5868,7 +5868,7 @@
           27
         ],
         [
-          "Fortunato, Marco",
+          "Fortunato Tobio, Marco",
           26,
           13
         ],
@@ -6005,7 +6005,7 @@
           0
         ],
         [
-          "Sordo, Benjamín",
+          "Sordó, Benjamín",
           6,
           10
         ]
@@ -6032,7 +6032,7 @@
           19
         ],
         [
-          "Fortunato, Marco",
+          "Fortunato Tobio, Marco",
           10,
           0
         ],
@@ -6042,7 +6042,7 @@
           0
         ],
         [
-          "Liporace, Valentino",
+          "Liporace Vahedzian, Valentino",
           25,
           1
         ],
@@ -6062,7 +6062,7 @@
           1
         ],
         [
-          "Pane Tajan, Pedro",
+          "Pane Taján, Pedro",
           27,
           13
         ],
@@ -6374,5 +6374,5 @@
     "verde": {},
     "adultas": {}
   },
-  "actualizado_en": "2026-12-23T16:53:48+00:00"
+  "actualizado_en": "2026-12-24T13:01:55+00:00"
 }
