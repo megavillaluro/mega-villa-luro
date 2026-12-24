@@ -258,6 +258,21 @@ tbody tr:hover td{background:var(--bg3)}
 <style>
 .hist-wrap{max-width:1180px;margin:0 auto;padding:18px 12px 50px}.hist-hero{background:linear-gradient(120deg,#9c1727,#2a1018);color:#fff;border-radius:20px;padding:28px 30px;box-shadow:0 8px 25px #0002}.hist-hero h2{font-size:clamp(28px,4vw,42px);margin:10px 0}.hist-hero p{color:#fff;opacity:.9}.hist-eyebrow{font-size:11px;font-weight:800;letter-spacing:2px}.hist-filters{display:flex;flex-wrap:wrap;gap:14px;align-items:end;margin:20px 0;padding:18px;background:var(--card,#fff);border:1px solid var(--border,#ddd);border-radius:16px}.hist-filters label{display:flex;flex:1 1 190px;flex-direction:column;gap:7px;font-size:12px;font-weight:700}.hist-filters input,.hist-filters select{padding:11px;border:1px solid #aaa;border-radius:9px;max-width:100%;background:var(--card,#fff);color:inherit}.hist-filters button,.hist-more{border:0;background:#a21b2c;color:white;border-radius:9px;padding:11px 17px;font-weight:700;cursor:pointer}.hist-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.hist-card{min-width:0;background:var(--card,#fff);border:1px solid var(--border,#ddd);border-radius:18px;padding:20px;box-shadow:0 5px 18px #0001}.hist-card h3{font-size:21px;margin:0 0 6px}.hist-card>p{font-size:12px;opacity:.7;margin-bottom:15px}.hist-scroll{overflow:auto;max-height:650px}.hist-card table{width:100%;border-collapse:collapse;font-size:13px}.hist-card th{position:sticky;top:0;background:#851927;color:white;text-align:left;padding:12px 9px}.hist-card td{padding:10px 9px;border-bottom:1px solid #9993}.hist-card tr:nth-child(even){background:#8881}.hist-score{font-weight:800;font-size:16px;color:#bc2638}.hist-rank{display:inline-flex;align-items:center;justify-content:center;min-width:27px;height:27px;border-radius:50%;font-weight:800}.hist-top{background:#f4c95d;color:#392c08}.hist-more{display:block;margin:18px auto 0}.hist-more[hidden]{display:none}@media(max-width:800px){.hist-grid{grid-template-columns:1fr}.hist-card{padding:12px}.hist-hero{padding:22px}.hist-card table{font-size:12px}}
 </style>
+<style>
+/* HISTÓRICO: contraste accesible en ambos temas */
+.hist-filters,.hist-card{background:var(--bg2);color:var(--tx);border-color:var(--brd)}
+.hist-filters label,.hist-card h3{color:var(--tx)}
+.hist-card>p,.hist-card td,.hist-card strong{color:var(--tx)}
+.hist-filters input,.hist-filters select{background:var(--bg);color:var(--tx);border-color:var(--brd)}
+.hist-filters input::placeholder{color:var(--mu);opacity:1}
+.hist-card tbody tr:nth-child(even){background:var(--bg3)}
+.hist-card tbody tr:nth-child(odd){background:var(--bg2)}
+.hist-card tbody tr:hover{background:var(--bg3)}
+.hist-card th{background:#851927;color:#fff}
+.hist-card .hist-score{color:var(--loss)}
+.hist-card .hist-rank{color:var(--tx)}
+.hist-card .hist-rank.hist-top{color:#392c08}
+</style>
 </head>
 <body>
 
