@@ -586,11 +586,28 @@ function lastUpdate(){if(YEAR!==2026)return 'Archivo histórico · temporada '+Y
     return `<div class="stt">Evolución del jugador</div><div class="player-charts">${chart('Goles por temporada',annual('goles'),'#14804A',true)}${chart('Partidos por temporada',annual('pj'),'#3988ca')}${chart('Promedio G/PJ por temporada',annual('avg'),'#b7791f')}${categoryChart}</div>`;
   }
 
+
+  function playerMilestones(p,byYear){
+    const seasons=[...byYear].map(([year,v])=>({year,...v}));
+    const bestGoals=seasons.slice().sort((a,b)=>b.goles-a.goles||b.year-a.year)[0];
+    const bestPJ=seasons.slice().sort((a,b)=>b.pj-a.pj||b.year-a.year)[0];
+    const ranking=allPlayerIndex.filter(x=>x.pj>0).slice().sort((a,b)=>b.goles-a.goles||a.name.localeCompare(b.name,'es'));
+    const key=canonicalName(p.name),index=ranking.findIndex(x=>canonicalName(x.name)===key);
+    const position=index<0?'Sin posición':(1+ranking.filter(x=>x.goles>p.goles).length)+'° de '+ranking.length;
+    const cats=new Map();for(const e of p.history){const c=String(e.cat);cats.set(c,(cats.get(c)||0)+e.goles);}
+    const catRank=[...cats].map(([cat,goles])=>{
+      const values=allPlayerIndex.map(x=>({name:x.name,goles:x.history.filter(e=>String(e.cat)===cat).reduce((a,e)=>a+e.goles,0),pj:x.history.filter(e=>String(e.cat)===cat).reduce((a,e)=>a+e.pj,0)})).filter(x=>x.pj>0);
+      return {cat,goles,pos:1+values.filter(x=>x.goles>goles).length,total:values.length};
+    }).sort((a,b)=>b.goles-a.goles||a.cat.localeCompare(b.cat,'es'));
+    const card=(title,value,sub)=>`<div class="cat-kpi"><div class="kl">${title}</div><div class="kv" style="font-size:clamp(21px,2.4vw,32px)">${value}</div><div class="ks">${sub}</div></div>`;
+    return `<div class="stt" style="margin-top:20px">Destacados del jugador</div><div class="cat-kpis">${card('Mejor temporada goleadora',bestGoals?bestGoals.year:'—',bestGoals?bestGoals.goles+' goles':'Sin datos')}${card('Temporada con más partidos',bestPJ?bestPJ.year:'—',bestPJ?bestPJ.pj+' PJ':'Sin datos')}${card('Ranking histórico de goleadores',position,p.goles+' goles acumulados')}${card('Ranking por categoría',catRank.length?catRank[0].pos+'°':'—',catRank.length?esc(catRank[0].cat)+' · '+catRank[0].goles+' goles':'Sin categorías')}</div>${catRank.length?`<div class="card" style="padding:14px;margin-bottom:22px"><strong>Posición goleadora por categoría</strong><div class="tw"><table><thead><tr><th>Categoría</th><th>Goles</th><th>Posición</th></tr></thead><tbody>${catRank.map(c=>`<tr><td>${esc(c.cat)}</td><td>${c.goles}</td><td>${c.pos}° de ${c.total}</td></tr>`).join('')}</tbody></table></div></div>`:''}`;
+  }
+
   function showPlayer(p){
     if(p.history){
       const byYear=new Map();for(const e of p.history){const v=byYear.get(e.year)||{pj:0,goles:0,entries:[]};v.pj+=e.pj;v.goles+=e.goles;v.entries.push(e);byYear.set(e.year,v);}
       const cards=[...byYear.entries()].sort((a,b)=>b[0]-a[0]).map(([year,v])=>`<div class="history-card"><h3>Temporada ${year}</h3><p><b>${v.pj}</b> partidos · <b>${v.goles}</b> goles · <b>${golesPorPartido(v.goles,v.pj)}</b> G/PJ</p>${v.entries.map(e=>`<p>${esc((historicalTeams[e.year]?.[e.team]||BASE.teams[e.team]||{}).title||e.team)} · ${esc(e.cat)}: ${e.pj} PJ, ${e.goles} goles</p>`).join('')}<button class="home-back" onclick="changeSeason('${year}')">Ver temporada ${year}</button></div>`).join('');
-      document.getElementById('player-profile').innerHTML=`<div class="stt">${esc(p.name)} · Historial 2019–2026</div><div class="cat-kpis"><div class="cat-kpi"><div class="kl">Partidos totales</div><div class="kv">${p.pj}</div></div><div class="cat-kpi"><div class="kl">Goles totales</div><div class="kv">${p.goles}</div></div><div class="cat-kpi"><div class="kl">Promedio G/PJ</div><div class="kv">${golesPorPartido(p.goles,p.pj)}</div></div><div class="cat-kpi"><div class="kl">Temporadas</div><div class="kv">${byYear.size}</div></div></div>${playerCharts(byYear,p)}<div class="history-grid">${cards}</div>`;return;
+      document.getElementById('player-profile').innerHTML=`<div class="stt">${esc(p.name)} · Historial 2019–2026</div><div class="cat-kpis"><div class="cat-kpi"><div class="kl">Partidos totales</div><div class="kv">${p.pj}</div></div><div class="cat-kpi"><div class="kl">Goles totales</div><div class="kv">${p.goles}</div></div><div class="cat-kpi"><div class="kl">Promedio G/PJ</div><div class="kv">${golesPorPartido(p.goles,p.pj)}</div></div><div class="cat-kpi"><div class="kl">Temporadas</div><div class="kv">${byYear.size}</div></div></div>${playerMilestones(p,byYear)}${playerCharts(byYear,p)}<div class="history-grid">${cards}</div>`;return;
     }
 
     const byTeam=new Map();p.entries.forEach(e=>{
