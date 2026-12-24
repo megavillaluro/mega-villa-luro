@@ -550,6 +550,7 @@ function lastUpdate(){if(YEAR!==2026)return 'Archivo histórico · temporada '+Y
     });
     if(q&&!matches.length)document.getElementById('player-profile').innerHTML='<div class="card cb">No se encontraron jugadores con ese nombre.</div>';
   }
+  const golesPorPartido=(goles,pj)=>pj?(goles/pj).toFixed(2).replace(".",","):"0,00";
   function showPlayer(p){
     if(p.history){
       const byYear=new Map();for(const e of p.history){const v=byYear.get(e.year)||{pj:0,goles:0,entries:[]};v.pj+=e.pj;v.goles+=e.goles;v.entries.push(e);byYear.set(e.year,v);}
