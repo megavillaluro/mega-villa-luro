@@ -273,6 +273,14 @@ tbody tr:hover td{background:var(--bg3)}
 .hist-card .hist-rank{color:var(--tx)}
 .hist-card .hist-rank.hist-top{color:#392c08}
 </style>
+<style>
+  .player-charts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0 24px}
+  .player-chart{min-width:0;background:var(--bg2);border:1px solid var(--brd);border-radius:12px;padding:16px}
+  .player-chart h3{font-size:15px;margin-bottom:5px}.player-chart small{color:var(--mu)}
+  .player-chart svg{display:block;width:100%;height:auto;margin-top:10px;overflow:visible}
+  .player-chart svg text{fill:var(--mu);font:11px system-ui,sans-serif}
+  @media(max-width:700px){.player-charts{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 
@@ -551,11 +559,38 @@ function lastUpdate(){if(YEAR!==2026)return 'Archivo histórico · temporada '+Y
     if(q&&!matches.length)document.getElementById('player-profile').innerHTML='<div class="card cb">No se encontraron jugadores con ese nombre.</div>';
   }
   const golesPorPartido=(goles,pj)=>pj?(goles/pj).toFixed(2).replace(".",","):"0,00";
+
+  function playerCharts(byYear,p){
+    const years=[...byYear.keys()].sort((a,b)=>a-b);
+    const series=years.map(y=>({year:y,...byYear.get(y),avg:golesPorPartido(byYear.get(y).goles,byYear.get(y).pj)}));
+    const category=new Map();
+    for(const e of p.history){const key=String(e.cat);category.set(key,(category.get(key)||0)+e.goles);}
+    const cats=[...category].sort((a,b)=>b[1]-a[1]);
+    function chart(title,items,color,line=false){
+      const w=500,h=230,L=38,R=12,T=27,B=35,plotW=w-L-R,plotH=h-T-B;
+      const vals=items.map(x=>Number(x.value)||0),max=Math.max(1,...vals)*1.12;
+      const x=i=>L+(items.length===1?plotW/2:(i+.5)*plotW/items.length);
+      const y=v=>T+plotH-(v/max)*plotH;
+      let svg=`<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="${esc(title)}"><line x1="${L}" y1="${T+plotH}" x2="${w-R}" y2="${T+plotH}" stroke="var(--brd)"/>`;
+      for(let i=0;i<=3;i++){const v=max*i/3,yy=y(v);svg+=`<line x1="${L}" y1="${yy}" x2="${w-R}" y2="${yy}" stroke="var(--brd)" stroke-dasharray="3 4"/><text x="${L-5}" y="${yy+4}" text-anchor="end">${v.toFixed(max<4?1:0)}</text>`;}
+      if(line){const pts=vals.map((v,i)=>`${x(i)},${y(v)}`).join(' ');svg+=`<polyline points="${pts}" fill="none" stroke="${color}" stroke-width="3" stroke-linejoin="round"/>`;}
+      items.forEach((it,i)=>{const xx=x(i),yy=y(vals[i]);if(line){svg+=`<circle cx="${xx}" cy="${yy}" r="5" fill="${color}"/>`;}else{const bw=Math.min(45,plotW/items.length*.65);svg+=`<rect x="${xx-bw/2}" y="${yy}" width="${bw}" height="${T+plotH-yy}" rx="4" fill="${color}"/>`;}
+        svg+=`<text x="${xx}" y="${Math.max(13,yy-8)}" text-anchor="middle">${esc(it.display)}</text><text x="${xx}" y="${h-13}" text-anchor="middle">${esc(it.label)}</text>`;
+      });
+      return `<section class="player-chart"><h3>${esc(title)}</h3>${svg}</svg></section>`;
+    }
+    const annual=(field)=>series.map(v=>({label:String(v.year),value:field==='avg'?v.goles/(v.pj||1):v[field],display:field==='avg'?v.avg:String(v[field])}));
+    const catItems=cats.map(([label,value])=>({label,value,display:String(value)}));
+    // For many categories use horizontal bars with readable labels.
+    const categoryChart=`<section class="player-chart"><h3>Goles por categoría</h3>${cats.length?cats.map(([label,value])=>`<div style="margin-top:12px"><div style="display:flex;justify-content:space-between;gap:10px;font-size:12px"><span>${esc(label)}</span><b>${value}</b></div><div style="height:9px;background:var(--bg3);border-radius:6px;overflow:hidden"><div style="height:100%;width:${cats[0][1]?value/cats[0][1]*100:0}%;background:var(--acc);border-radius:6px"></div></div></div>`).join(''):'<p>Sin goles registrados</p>'}</section>`;
+    return `<div class="stt">Evolución del jugador</div><div class="player-charts">${chart('Goles por temporada',annual('goles'),'#14804A',true)}${chart('Partidos por temporada',annual('pj'),'#3988ca')}${chart('Promedio G/PJ por temporada',annual('avg'),'#b7791f')}${categoryChart}</div>`;
+  }
+
   function showPlayer(p){
     if(p.history){
       const byYear=new Map();for(const e of p.history){const v=byYear.get(e.year)||{pj:0,goles:0,entries:[]};v.pj+=e.pj;v.goles+=e.goles;v.entries.push(e);byYear.set(e.year,v);}
       const cards=[...byYear.entries()].sort((a,b)=>b[0]-a[0]).map(([year,v])=>`<div class="history-card"><h3>Temporada ${year}</h3><p><b>${v.pj}</b> partidos · <b>${v.goles}</b> goles · <b>${golesPorPartido(v.goles,v.pj)}</b> G/PJ</p>${v.entries.map(e=>`<p>${esc((historicalTeams[e.year]?.[e.team]||BASE.teams[e.team]||{}).title||e.team)} · ${esc(e.cat)}: ${e.pj} PJ, ${e.goles} goles</p>`).join('')}<button class="home-back" onclick="changeSeason('${year}')">Ver temporada ${year}</button></div>`).join('');
-      document.getElementById('player-profile').innerHTML=`<div class="stt">${esc(p.name)} · Historial 2019–2026</div><div class="cat-kpis"><div class="cat-kpi"><div class="kl">Partidos totales</div><div class="kv">${p.pj}</div></div><div class="cat-kpi"><div class="kl">Goles totales</div><div class="kv">${p.goles}</div></div><div class="cat-kpi"><div class="kl">Promedio G/PJ</div><div class="kv">${golesPorPartido(p.goles,p.pj)}</div></div><div class="cat-kpi"><div class="kl">Temporadas</div><div class="kv">${byYear.size}</div></div></div><div class="history-grid">${cards}</div>`;return;
+      document.getElementById('player-profile').innerHTML=`<div class="stt">${esc(p.name)} · Historial 2019–2026</div><div class="cat-kpis"><div class="cat-kpi"><div class="kl">Partidos totales</div><div class="kv">${p.pj}</div></div><div class="cat-kpi"><div class="kl">Goles totales</div><div class="kv">${p.goles}</div></div><div class="cat-kpi"><div class="kl">Promedio G/PJ</div><div class="kv">${golesPorPartido(p.goles,p.pj)}</div></div><div class="cat-kpi"><div class="kl">Temporadas</div><div class="kv">${byYear.size}</div></div></div>${playerCharts(byYear,p)}<div class="history-grid">${cards}</div>`;return;
     }
 
     const byTeam=new Map();p.entries.forEach(e=>{
