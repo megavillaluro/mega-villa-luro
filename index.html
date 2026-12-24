@@ -293,7 +293,7 @@ tbody tr:hover td{background:var(--bg3)}
     </div>
   </div>
   <button class="nav-search" id="tab-buscar" onclick="showPg('buscar')" aria-label="Buscar jugadores de todas las temporadas">🔎 Jugadores</button>
-  <label class="season-picker" for="season-select">Temporada <select id="season-select" aria-label="Seleccionar temporada" onchange="changeSeason(this.value)"><option>2026</option><option>2025</option><option>2024</option><option>2023</option><option>2022</option><option>2021</option><option>2020</option><option>2019</option><option value="historico">HISTÓRICO</option></select></label>
+  <label class="season-picker" for="season-select">Temporada <select id="season-select" aria-label="Seleccionar temporada" onchange="changeSeason(this.value)"><option>2026</option><option>2025</option><option>2024</option><option>2023</option><option>2022</option><option>2021</option><option>2020</option><option>2019</option><option value="historico">HISTÓRICO</option><option value="records">🏆 RÉCORDS</option></select></label>
   <div class="theme-toggle" id="theme-toggle" onclick="toggleTheme()" title="Cambiar tema" role="button" aria-label="Cambiar tema claro u oscuro">
     <span class="toggle-icon" id="toggle-icon">🌙</span>
   </div>
@@ -828,7 +828,51 @@ async function cargarHistorico(){
  document.getElementById('hist-status').textContent=rows.size+' registros de jugador y categoría · '+(8-errors.length)+' temporadas cargadas'+(errors.length?' · No se pudieron cargar: '+errors.join(', '):'');
 }
 
+async function cargarRecords(){
+ const app=document.getElementById('app');
+ app.innerHTML=`<div class="pg on" id="pg-inicio"><div class="hist-wrap"><div class="hist-hero"><span class="hist-eyebrow">MEGA VILLA LURO · 2019–2026</span><h2>🏆 RÉCORDS HISTÓRICOS</h2><p>Top 10 de cada estadística · Datos de las planillas por temporada</p><p id="rec-status">Cargando…</p></div><div class="hist-filters"><label>Categoría<select id="rec-cat"><option value="">Todas las categorías</option></select></label></div><div id="rec-grid" class="hist-grid"></div></div></div>`+searchPage();
+ const years=[2019,2020,2021,2022,2023,2024,2025,2026];
+ const results=await Promise.allSettled(years.map(async y=>{const r=await fetch('./'+(y===2026?'datos.json':`datos_${y}.json`)+'?v='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error(y);return {year:y,data:await r.json()};}));
+ const catNorm=c=>{c=String(c||'').trim();if(/^(Adultas|Primera|Reserva|Tercera)$/i.test(c))return 'Femenino adultas';if(/^FF(?:\s|$)/i.test(c)||/^(Femenino|Infantiles|Cadetas)$/i.test(c))return 'Femenino infantiles';if(/^(4ta|5ta)$/i.test(c))return 'Juveniles';return c;};
+ const players=new Map(),cats=new Set(),failed=[];
+ results.forEach((r,i)=>{if(r.status!=='fulfilled'){failed.push(years[i]);return;}const {year,data}=r.value;
+ for(const group of Object.values(data.roster||{}))for(const [originalCat,rows] of Object.entries(group||{})){
+  if(!Array.isArray(rows))continue;const cat=catNorm(originalCat);cats.add(cat);
+  for(const row of rows){if(!Array.isArray(row)||!row[0])continue;const name=String(row[0]).trim(),key=canonicalName(name);if(!key)continue;
+   const pj=Number(row[1])||0,goles=Number(row[2])||0;
+   if(!players.has(key))players.set(key,{name,entries:[]});players.get(key).entries.push({cat,year,pj,goles});
+  }
+ }
+ });
+ const selector=document.getElementById('rec-cat');[...cats].sort((a,b)=>a.localeCompare(b,'es',{numeric:true})).forEach(c=>{const o=document.createElement('option');o.value=c;o.textContent=c;selector.appendChild(o);});
+ const titles=[['goles','⚽ Máximos goleadores históricos','Goles'],['catGoles','⚽ Máximos goleadores por categoría','Goles'],['pj','🏅 Más partidos jugados','PJ'],['catPJ','🏅 Más partidos por categoría','PJ'],['avg','🎯 Mejor promedio G/PJ','G/PJ'],['season','🔥 Más goles en una temporada','Goles'],['years','📅 Más temporadas disputadas','Temporadas']];
+ function draw(){const cat=selector.value,totals=[],perCats=[],seasons=[];
+ for(const p of players.values()){
+  const entries=p.entries.filter(e=>!cat||e.cat===cat);if(!entries.length)continue;
+  const pj=entries.reduce((a,e)=>a+e.pj,0),goles=entries.reduce((a,e)=>a+e.goles,0),years=new Set(entries.filter(e=>e.pj>0).map(e=>e.year)).size;
+  totals.push({name:p.name,pj,goles,years,avg:pj?goles/pj:0});
+  const byCat=new Map(),byYear=new Map();
+  for(const e of entries){const c=byCat.get(e.cat)||{pj:0,goles:0};c.pj+=e.pj;c.goles+=e.goles;byCat.set(e.cat,c);
+   const y=byYear.get(e.year)||{pj:0,goles:0};y.pj+=e.pj;y.goles+=e.goles;byYear.set(e.year,y);}
+  for(const [c,v] of byCat)perCats.push({name:p.name,cat:c,...v});
+  for(const [year,v] of byYear)seasons.push({name:p.name,year,...v});
+ }
+ const lists={goles:totals.filter(x=>x.pj>0).map(x=>({...x,value:x.goles})),catGoles:perCats.filter(x=>x.pj>0).map(x=>({...x,value:x.goles,detail:x.cat})),pj:totals.map(x=>({...x,value:x.pj})),catPJ:perCats.map(x=>({...x,value:x.pj,detail:x.cat})),avg:totals.filter(x=>x.pj>=10).map(x=>({...x,value:x.avg,detail:`${x.pj} PJ · ${x.goles} goles`})),season:seasons.filter(x=>x.pj>0).map(x=>({...x,value:x.goles,detail:`Temporada ${x.year}`})),years:totals.map(x=>({...x,value:x.years}))};
+ document.getElementById('rec-grid').innerHTML=titles.map(([id,title,label])=>{const sorted=lists[id].sort((a,b)=>b.value-a.value||a.name.localeCompare(b.name,'es')).slice(0,10);return `<section class="hist-card"><h3>${title}</h3>${id==='avg'?'<p>Mínimo 10 partidos jugados</p>':''}<div class="hist-scroll"><table><thead><tr><th>#</th><th>Jugador</th><th>Detalle</th><th>${label}</th></tr></thead><tbody>${sorted.map((x,i)=>`<tr><td><span class="hist-rank ${i<3?'hist-top':''}">${i+1}</span></td><td><strong>${esc(x.name)}</strong></td><td>${esc(x.detail||'')}</td><td class="hist-score">${id==='avg'?golesPorPartido(x.goles,x.pj):x.value}</td></tr>`).join('')||'<tr><td colspan="4">Sin registros</td></tr>'}</tbody></table></div></section>`;}).join('');
+ }
+ selector.addEventListener('change',draw);draw();
+ document.getElementById('rec-status').textContent=failed.length?'Datos parciales. No se pudieron cargar: '+failed.join(', '):'8 temporadas cargadas';
+}
+
 window.addEventListener('DOMContentLoaded',async()=>{
+    if(new URLSearchParams(location.search).get('temporada')==='records'){
+      document.getElementById('season-select').value='records';document.getElementById('nav-season').textContent='RÉCORDS';
+      BASE={teams:{}};let saved='light';try{saved=localStorage.getItem('mvl-theme')||'light';}catch(e){}
+      if(saved==='dark'){document.documentElement.setAttribute('data-theme','dark');document.getElementById('toggle-icon').textContent='☀️';}
+      const fab=document.querySelector('.fab');if(fab)fab.hidden=true;
+      await cargarRecords();loadHistoricalPlayers().catch(console.error);return;
+    }
+
   if(new URLSearchParams(location.search).get("temporada")==="historico"){
     document.getElementById("season-select").value="historico";
     document.getElementById("nav-season").textContent="HISTÓRICO";
