@@ -281,6 +281,12 @@ tbody tr:hover td{background:var(--bg3)}
   .player-chart svg text{fill:var(--mu);font:11px system-ui,sans-serif}
   @media(max-width:700px){.player-charts{grid-template-columns:1fr}}
 </style>
+<style>
+@media(max-width:700px){.hist-wrap{padding:12px 6px 40px}.hist-filters{padding:12px;gap:10px}.hist-card{min-width:0}.hist-scroll{max-width:100%}.cat-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.cat-kpi .kv{font-size:clamp(20px,6vw,32px)}.history-grid{grid-template-columns:1fr}.player-chart{padding:12px}.player-chart svg{max-width:100%}}
+.sortable-table thead th{cursor:pointer;user-select:none}.sortable-table thead th:hover{color:var(--acc)}.sortable-table thead th:focus-visible{outline:2px solid var(--acc)}
+.chart-tip{position:fixed;z-index:500;pointer-events:none;background:var(--tx);color:var(--bg);padding:6px 10px;border-radius:7px;font-size:12px;box-shadow:0 4px 12px #0004;max-width:230px}
+.share-player{border:1px solid var(--brd);background:var(--bg2);color:var(--tx);padding:9px 14px;border-radius:9px;font-weight:700;cursor:pointer;margin:0 0 15px}
+</style>
 </head>
 <body>
 
@@ -574,7 +580,7 @@ function lastUpdate(){if(YEAR!==2026)return 'Archivo histórico · temporada '+Y
       let svg=`<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="${esc(title)}"><line x1="${L}" y1="${T+plotH}" x2="${w-R}" y2="${T+plotH}" stroke="var(--brd)"/>`;
       for(let i=0;i<=3;i++){const v=max*i/3,yy=y(v);svg+=`<line x1="${L}" y1="${yy}" x2="${w-R}" y2="${yy}" stroke="var(--brd)" stroke-dasharray="3 4"/><text x="${L-5}" y="${yy+4}" text-anchor="end">${v.toFixed(max<4?1:0)}</text>`;}
       if(line){const pts=vals.map((v,i)=>`${x(i)},${y(v)}`).join(' ');svg+=`<polyline points="${pts}" fill="none" stroke="${color}" stroke-width="3" stroke-linejoin="round"/>`;}
-      items.forEach((it,i)=>{const xx=x(i),yy=y(vals[i]);if(line){svg+=`<circle cx="${xx}" cy="${yy}" r="5" fill="${color}"/>`;}else{const bw=Math.min(45,plotW/items.length*.65);svg+=`<rect x="${xx-bw/2}" y="${yy}" width="${bw}" height="${T+plotH-yy}" rx="4" fill="${color}"/>`;}
+      items.forEach((it,i)=>{const xx=x(i),yy=y(vals[i]);if(line){svg+=`<circle cx="${xx}" cy="${yy}" r="5" fill="${color}"><title>${esc(it.label)}: ${esc(it.display)}</title></circle>`;}else{const bw=Math.min(45,plotW/items.length*.65);svg+=`<rect x="${xx-bw/2}" y="${yy}" width="${bw}" height="${T+plotH-yy}" rx="4" fill="${color}"><title>${esc(it.label)}: ${esc(it.display)}</title></rect>`;}
         svg+=`<text x="${xx}" y="${Math.max(13,yy-8)}" text-anchor="middle">${esc(it.display)}</text><text x="${xx}" y="${h-13}" text-anchor="middle">${esc(it.label)}</text>`;
       });
       return `<section class="player-chart"><h3>${esc(title)}</h3>${svg}</svg></section>`;
@@ -603,11 +609,34 @@ function lastUpdate(){if(YEAR!==2026)return 'Archivo histórico · temporada '+Y
     return `<div class="stt" style="margin-top:20px">Destacados del jugador</div><div class="cat-kpis">${card('Mejor temporada goleadora',bestGoals?bestGoals.year:'—',bestGoals?bestGoals.goles+' goles':'Sin datos')}${card('Temporada con más partidos',bestPJ?bestPJ.year:'—',bestPJ?bestPJ.pj+' PJ':'Sin datos')}${card('Ranking histórico de goleadores',position,p.goles+' goles acumulados')}${card('Ranking por categoría',catRank.length?catRank[0].pos+'°':'—',catRank.length?esc(catRank[0].cat)+' · '+catRank[0].goles+' goles':'Sin categorías')}</div>${catRank.length?`<div class="card" style="padding:14px;margin-bottom:22px"><strong>Posición goleadora por categoría</strong><div class="tw"><table><thead><tr><th>Categoría</th><th>Goles</th><th>Posición</th></tr></thead><tbody>${catRank.map(c=>`<tr><td>${esc(c.cat)}</td><td>${c.goles}</td><td>${c.pos}° de ${c.total}</td></tr>`).join('')}</tbody></table></div></div>`:''}`;
   }
 
+
+  // Ordenación accesible de tablas estadísticas sin modificar las bases.
+  document.addEventListener('click',e=>{const th=e.target.closest('table.sortable-table thead th');if(!th)return;sortStatsTable(th);});
+  document.addEventListener('keydown',e=>{const th=e.target.closest('table.sortable-table thead th');if(th&&(e.key==='Enter'||e.key===' ')){e.preventDefault();sortStatsTable(th);}});
+  function sortStatsTable(th){const table=th.closest('table'),body=table.tBodies[0];if(!body)return;const col=th.cellIndex,asc=th.dataset.sortDir!=='asc';
+   table.querySelectorAll('thead th').forEach(h=>{h.removeAttribute('data-sort-dir');h.setAttribute('aria-sort','none');});th.dataset.sortDir=asc?'asc':'desc';th.setAttribute('aria-sort',asc?'ascending':'descending');
+   const value=row=>row.cells[col]?.textContent.trim()||'';
+   const number=v=>{const cleaned=v.replace(/\s/g,'').replace(/%/g,'').replace(/\./g,'').replace(',','.');return /^-?\d+(?:\.\d+)?$/.test(cleaned)?Number(cleaned):null;};
+   [...body.rows].sort((a,b)=>{const x=value(a),y=value(b),nx=number(x),ny=number(y),d=nx!==null&&ny!==null?nx-ny:x.localeCompare(y,'es',{numeric:true});return asc?d:-d;}).forEach(r=>body.appendChild(r));
+  }
+  function enhanceStats(){document.querySelectorAll('table').forEach(t=>{if(t.classList.contains('sortable-table'))return;t.classList.add('sortable-table');t.querySelectorAll('thead th').forEach(th=>{th.tabIndex=0;th.title='Ordenar por esta columna';th.setAttribute('aria-sort','none');});});}
+  const uiObserver=new MutationObserver(()=>{if(!document.body)return;enhanceStats();});
+  window.addEventListener('DOMContentLoaded',()=>{uiObserver.observe(document.getElementById('app'),{childList:true,subtree:true});enhanceStats();});
+  function sharePlayer(name){const u=new URL(location.href);u.searchParams.set('jugador',name);u.searchParams.delete('temporada');const url=u.href;
+   if(navigator.share){navigator.share({title:'Ficha histórica · '+name,url}).catch(()=>{});return;}
+   if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(url).then(()=>toast('Enlace de la ficha copiado')).catch(()=>window.prompt('Copiá el enlace:',url));}
+   else window.prompt('Copiá el enlace:',url);
+  }
+  function openSharedPlayer(){const name=new URLSearchParams(location.search).get('jugador');if(!name||!historyLoaded)return;
+   const p=allPlayerIndex.find(x=>canonicalName(x.name)===canonicalName(name));if(!p)return;
+   showPg('buscar',false);const input=document.getElementById('player-search');if(input){input.value=p.name;selectedPlayer=normName(p.name);filterPlayers();}showPlayer(p);
+  }
+
   function showPlayer(p){
     if(p.history){
       const byYear=new Map();for(const e of p.history){const v=byYear.get(e.year)||{pj:0,goles:0,entries:[]};v.pj+=e.pj;v.goles+=e.goles;v.entries.push(e);byYear.set(e.year,v);}
       const cards=[...byYear.entries()].sort((a,b)=>b[0]-a[0]).map(([year,v])=>`<div class="history-card"><h3>Temporada ${year}</h3><p><b>${v.pj}</b> partidos · <b>${v.goles}</b> goles · <b>${golesPorPartido(v.goles,v.pj)}</b> G/PJ</p>${v.entries.map(e=>`<p>${esc((historicalTeams[e.year]?.[e.team]||BASE.teams[e.team]||{}).title||e.team)} · ${esc(e.cat)}: ${e.pj} PJ, ${e.goles} goles</p>`).join('')}<button class="home-back" onclick="changeSeason('${year}')">Ver temporada ${year}</button></div>`).join('');
-      document.getElementById('player-profile').innerHTML=`<div class="stt">${esc(p.name)} · Historial 2019–2026</div><div class="cat-kpis"><div class="cat-kpi"><div class="kl">Partidos totales</div><div class="kv">${p.pj}</div></div><div class="cat-kpi"><div class="kl">Goles totales</div><div class="kv">${p.goles}</div></div><div class="cat-kpi"><div class="kl">Promedio G/PJ</div><div class="kv">${golesPorPartido(p.goles,p.pj)}</div></div><div class="cat-kpi"><div class="kl">Temporadas</div><div class="kv">${byYear.size}</div></div></div>${playerMilestones(p,byYear)}${playerCharts(byYear,p)}<div class="history-grid">${cards}</div>`;return;
+      document.getElementById('player-profile').innerHTML=`<div class="stt">${esc(p.name)} · Historial 2019–2026</div><button type="button" class="share-player" id="share-current-player">🔗 Compartir ficha</button><div class="cat-kpis"><div class="cat-kpi"><div class="kl">Partidos totales</div><div class="kv">${p.pj}</div></div><div class="cat-kpi"><div class="kl">Goles totales</div><div class="kv">${p.goles}</div></div><div class="cat-kpi"><div class="kl">Promedio G/PJ</div><div class="kv">${golesPorPartido(p.goles,p.pj)}</div></div><div class="cat-kpi"><div class="kl">Temporadas</div><div class="kv">${byYear.size}</div></div></div>${playerMilestones(p,byYear)}${playerCharts(byYear,p)}<div class="history-grid">${cards}</div>`;document.getElementById("share-current-player")?.addEventListener("click",()=>sharePlayer(p.name));return;
     }
 
     const byTeam=new Map();p.entries.forEach(e=>{
@@ -883,7 +912,7 @@ async function cargarRecords(){
 
 async function cargarEvolucion(){
  const app=document.getElementById('app');
- app.innerHTML=`<div class="pg on" id="pg-inicio"><div class="hist-wrap"><div class="hist-hero"><span class="hist-eyebrow">MEGA VILLA LURO · 2019–2026</span><h2>📈 EVOLUCIÓN DE EQUIPOS</h2><p>Partidos, resultados, goles y porcentaje de victorias por temporada</p><p id="ev-status">Cargando datos…</p></div><div class="hist-filters"><label>Equipo<select id="ev-team"></select></label><label>Torneo<select id="ev-torneo"><option value="">Todos los torneos</option></select></label><label>Categoría<select id="ev-cat"><option value="">Todas las categorías</option></select></label></div><div id="ev-summary" class="cat-kpis"></div><div id="ev-charts" class="player-charts"></div><section class="hist-card"><h3>Detalle anual</h3><div class="hist-scroll"><table><thead><tr><th>Año</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>%V</th></tr></thead><tbody id="ev-table"></tbody></table></div></section></div></div>`+searchPage();
+ app.innerHTML=`<div class="pg on" id="pg-inicio"><div class="hist-wrap"><div class="hist-hero"><span class="hist-eyebrow">MEGA VILLA LURO · 2019–2026</span><h2>📈 EVOLUCIÓN DE EQUIPOS</h2><p>Partidos, resultados, goles y porcentaje de victorias por temporada</p><p id="ev-status">Cargando datos…</p></div><div class="hist-filters"><label>Equipo<select id="ev-team"></select></label><label>Desde<select id="ev-from"></select></label><label>Hasta<select id="ev-to"></select></label><label>Torneo<select id="ev-torneo"><option value="">Todos los torneos</option></select></label><label>Categoría<select id="ev-cat"><option value="">Todas las categorías</option></select></label></div><div id="ev-summary" class="cat-kpis"></div><div id="ev-charts" class="player-charts"></div><section class="hist-card"><h3>Detalle anual</h3><div class="hist-scroll"><table><thead><tr><th>Año</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>%V</th></tr></thead><tbody id="ev-table"></tbody></table></div></section></div></div>`+searchPage();
  const years=[2019,2020,2021,2022,2023,2024,2025,2026];
  const results=await Promise.allSettled(years.map(async year=>{const url=year===2026?'datos.json':`datos_${year}.json`;const r=await fetch('./'+url+'?v='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error(url);return {year,data:await r.json()};}));
  const teams=new Map(),failed=[];
@@ -897,6 +926,7 @@ async function cargarEvolucion(){
  }
  });
  const sel=document.getElementById('ev-team');for(const [key,t] of teams){const o=document.createElement('option');o.value=key;o.textContent=t.title;sel.appendChild(o);}
+ const fromSel=document.getElementById('ev-from'),toSel=document.getElementById('ev-to');for(const year of years){fromSel.add(new Option(year,year));toSel.add(new Option(year,year));}fromSel.value='2019';toSel.value='2026';
  const torneoSel=document.getElementById('ev-torneo'),catSel=document.getElementById('ev-cat');
  function fillFilters(){const t=teams.get(sel.value);if(!t)return;const previousT=torneoSel.value,previousC=catSel.value;
   const torneos=[...new Set(t.rows.map(r=>r.torneo))].sort((a,b)=>a.localeCompare(b,'es'));
@@ -913,11 +943,11 @@ async function cargarEvolucion(){
   const vals=series.flatMap(s=>fields.map(f=>percent?(s.pj?s.g/s.pj*100:0):s[f]));const max=Math.max(percent?100:1,...vals)*1.08;
   const y=v=>T+H-v/max*H;let svg=`<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="${esc(title)}">`;
   for(let k=0;k<=4;k++){const v=max*k/4,yy=y(v);svg+=`<line x1="${L}" y1="${yy}" x2="${w-R}" y2="${yy}" stroke="var(--brd)" stroke-dasharray="3 4"/><text x="${L-5}" y="${yy+4}" text-anchor="end">${Math.round(v)}${percent?'%':''}</text>`;}
-  series.forEach((s,i)=>{const groupW=W/series.length,barW=Math.min(24,groupW/(fields.length+1));fields.forEach((f,j)=>{const v=percent?(s.pj?s.g/s.pj*100:0):s[f],xx=L+i*groupW+groupW/2+(j-(fields.length-1)/2)*barW,yy=y(v);svg+=`<rect x="${xx-barW*.43}" y="${yy}" width="${barW*.86}" height="${T+H-yy}" rx="2" fill="${colors[j]}"/>`;});svg+=`<text x="${L+(i+.5)*groupW}" y="${h-13}" text-anchor="middle">${s.year}</text>`;});
+  series.forEach((s,i)=>{const groupW=W/series.length,barW=Math.min(24,groupW/(fields.length+1));fields.forEach((f,j)=>{const v=percent?(s.pj?s.g/s.pj*100:0):s[f],xx=L+i*groupW+groupW/2+(j-(fields.length-1)/2)*barW,yy=y(v);svg+=`<rect x="${xx-barW*.43}" y="${yy}" width="${barW*.86}" height="${T+H-yy}" rx="2" fill="${colors[j]}"><title>${s.year}: ${percent?fmt(v)+"%":v} · ${esc(title)}</title></rect>`;});svg+=`<text x="${L+(i+.5)*groupW}" y="${h-13}" text-anchor="middle">${s.year}</text>`;});
   svg+='</svg>';return `<section class="player-chart"><h3>${esc(title)}</h3>${svg}<div class="offline-legend">${fields.map((f,i)=>`<span><i style="background:${colors[i]}"></i>${esc(percent?'Victorias':({pj:'Partidos',g:'Victorias',e:'Empates',p:'Derrotas',gf:'A favor',gc:'En contra'}[f]))}</span>`).join('')}</div></section>`;
  }
  function draw(){const t=teams.get(sel.value);if(!t)return;const series=years.map(year=>({year,pj:0,g:0,e:0,p:0,gf:0,gc:0}));
-  for(const r of t.rows){if(torneoSel.value&&r.torneo!==torneoSel.value)continue;if(catSel.value&&r.cat!==catSel.value)continue;
+  for(const r of t.rows){if(r.year<Number(fromSel.value)||r.year>Number(toSel.value))continue;if(torneoSel.value&&r.torneo!==torneoSel.value)continue;if(catSel.value&&r.cat!==catSel.value)continue;
    const s=series[r.year-2019];if(!s)continue;s.pj++;s.gf+=r.gf;s.gc+=r.gc;
    if(r.res==='G'||(!r.res&&r.gf>r.gc))s.g++;else if(r.res==='P'||(!r.res&&r.gf<r.gc))s.p++;else s.e++;
   }
@@ -926,7 +956,7 @@ async function cargarEvolucion(){
   document.getElementById('ev-charts').innerHTML=chart('Partidos disputados por año',series,['pj'],['#3988ca'])+chart('Victorias, empates y derrotas',series,['g','e','p'],['#14804a','#b7791f','#c8312b'])+chart('Goles a favor y en contra',series,['gf','gc'],['#14804a','#c8312b'])+chart('Porcentaje de victorias',series,['g'],['#3988ca'],true);
   document.getElementById('ev-table').innerHTML=series.map(s=>`<tr><td>${s.year}</td><td>${s.pj}</td><td>${s.g}</td><td>${s.e}</td><td>${s.p}</td><td>${s.gf}</td><td>${s.gc}</td><td>${s.pj?fmt(s.g/s.pj*100):'0,0'}%</td></tr>`).join('');
  }
- sel.addEventListener('change',()=>{torneoSel.value='';catSel.value='';fillFilters();draw();});torneoSel.addEventListener('change',()=>{fillFilters();draw();});catSel.addEventListener('change',draw);fillFilters();draw();document.getElementById('ev-status').textContent=failed.length?'Datos parciales. Faltan temporadas: '+failed.join(', '):'Datos de 8 temporadas cargados';
+ sel.addEventListener('change',()=>{torneoSel.value='';catSel.value='';fillFilters();draw();});torneoSel.addEventListener('change',()=>{fillFilters();draw();});catSel.addEventListener('change',draw);fromSel.addEventListener('change',draw);toSel.addEventListener('change',draw);fillFilters();draw();document.getElementById('ev-status').textContent=failed.length?'Datos parciales. Faltan temporadas: '+failed.join(', '):'Datos de 8 temporadas cargados';
 }
 
 window.addEventListener('DOMContentLoaded',async()=>{
