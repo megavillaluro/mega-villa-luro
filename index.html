@@ -759,7 +759,9 @@ async function cargarHistorico(){
  // Solo para el filtro HISTÓRICO: las categorías femeninas se agrupan.
  const categoriaHistorica = valor => {
    const c=String(valor||'').trim();
-   if (/^FF(?:\s|$)/i.test(c) || /^(Adultas|Cadetas|Femenino|Infantiles|Primera|Reserva|Tercera)$/i.test(c)) return 'Fútbol Femenino';
+   if (/^(Adultas|Primera|Reserva|Tercera)$/i.test(c)) return 'Femenino adultas';
+   if (/^FF(?:\s|$)/i.test(c) || /^(Femenino|Infantiles|Cadetas)$/i.test(c)) return 'Femenino infantiles';
+   if (/^(4ta|5ta)$/i.test(c)) return 'Juveniles';
    return c;
  };
  const rows=new Map(),categories=new Set(),errors=[];
